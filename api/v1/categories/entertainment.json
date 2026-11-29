@@ -1728,7 +1728,8 @@
       "name": "Central TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/CentralTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd",
+        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -9906,6 +9907,7 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
+        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
         "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
       ],
       "country": "MN",
@@ -10554,16 +10556,6 @@
       "languages": []
     },
     {
-      "id": "ApnaPunjabTV.ca",
-      "name": "Apna Punjab TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/ApnaPunjabTV.ca.png",
-      "streamUrls": [
-        "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "Canal21Huancayo.pe",
       "name": "Canal 21 Huancayo",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/Canal21Huancayo.pe.png",
@@ -10612,18 +10604,6 @@
       "streamUrls": [
         "http://tvsen5.aynascope.net/atnbangla/index.m3u8",
         "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "RTV.bd",
-      "name": "RTV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bd/RTV.bd.png",
-      "streamUrls": [
-        "http://tvsen5.aynascope.net/RtvHD/index.m3u8",
-        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
-        "https://tvsen5.aynaott.com/RtvHD/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -12755,16 +12735,6 @@
       "languages": []
     },
     {
-      "id": "viaTelePaese.fr",
-      "name": "viaTelePaese",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/viaTelePaese.fr.png",
-      "streamUrls": [
-        "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "LoretoTV.ec",
       "name": "Loreto TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/LoretoTV.ec.png",
@@ -14339,7 +14309,6 @@
       "name": "AsianBox",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/AsianBox.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd",
         "https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8"
       ],
       "country": "MN",
@@ -14526,16 +14495,6 @@
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/UNIFE.jpg/330px-UNIFE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "CiudadTVResistencia.ar",
-      "name": "Ciudad TV Resistencia",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CiudadTVResistencia.ar.png",
-      "streamUrls": [
-        "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -18353,16 +18312,6 @@
       "languages": []
     },
     {
-      "id": "NMMediaChannelHD.in",
-      "name": "NM Media Channel HD",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://live.skystream.in/live/newmedia2924/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "NTVUAEHD.ae",
       "name": "NTV UAE HD",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ntvuae.tv",
@@ -18984,8 +18933,19 @@
       ],
       "category": "Entertainment",
       "languages": []
+    },
+    {
+      "id": "WataVision.ve",
+      "name": "Wata Vision",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8"
+      ],
+      "country": "VE",
+      "category": "Entertainment",
+      "languages": []
     }
   ],
-  "count": 1846,
-  "generated_at": "2026-11-29T12:57:37.015162"
+  "count": 1842,
+  "generated_at": "2026-11-29T22:28:49.909726"
 }
