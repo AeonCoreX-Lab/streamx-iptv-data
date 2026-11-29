@@ -157,9 +157,9 @@
       "name": "TOP Barca",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TOPBarca.pl.png",
       "streamUrls": [
-        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
         "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
-        "https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8"
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+        "https://jmp2.uk/plu-6793ac47f5c74bff95d18a99.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -282,8 +282,8 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "http://92.114.85.87:8018/play/a009/index.m3u8",
-        "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8",
-        "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8"
+        "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
+        "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -293,9 +293,9 @@
       "name": "FILMBOX+ Hits",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
+        "http://92.114.85.87:8008/play/a00a/index.m3u8",
         "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
-        "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
-        "https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8"
+        "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -305,8 +305,8 @@
       "name": "FILMBOX+ Love & Crime",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
         "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
+        "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
         "http://213.91.179.28:8000/play/a066"
       ],
       "category": "Poland",
@@ -350,8 +350,8 @@
       "name": "Twoja.TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TwojaTV.pl.png",
       "streamUrls": [
-        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8",
-        "https://stream.twoja.tv/ttv_hls/live.m3u8"
+        "https://stream.twoja.tv/ttv_hls/live.m3u8",
+        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
@@ -814,8 +814,8 @@
       "name": "NewTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/NewTV.pl.png",
       "streamUrls": [
-        "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8",
-        "https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8"
+        "https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8",
+        "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
@@ -892,8 +892,88 @@
       "country": "PL",
       "category": "Poland",
       "languages": []
+    },
+    {
+      "id": "DiscoveryChannel.pl",
+      "name": "Discovery Channel",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/DiscoveryChannel.pl.png",
+      "streamUrls": [
+        "http://46.149.222.219:18002/discoverychannel"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "MTV.pl",
+      "name": "MTV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/MTV.pl.png",
+      "streamUrls": [
+        "http://46.149.222.219:18002/mtvpolskahd"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TTV.pl",
+      "name": "TTV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TTV.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/TTV/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TVN7.pl",
+      "name": "TVN 7",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVN7.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/tvn7/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TVNFabula.pl",
+      "name": "TVN Fabula",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVNFabula.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/tvnfabula/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TVNStyle.pl",
+      "name": "TVN Style",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVNStyle.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/tvnstyle/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TVNTurbo.pl",
+      "name": "TVN Turbo",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVNTurbo.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/tvnturbo/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "TVN24.pl",
+      "name": "TVN24",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVN24.pl.png",
+      "streamUrls": [
+        "http://91.226.96.110:5555/tvn24/index.m3u8"
+      ],
+      "category": "Poland",
+      "languages": []
     }
   ],
-  "count": 85,
-  "generated_at": "2026-11-29T01:01:54.062024"
+  "count": 93,
+  "generated_at": "2026-11-29T12:57:36.979414"
 }
