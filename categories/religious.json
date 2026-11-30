@@ -378,8 +378,8 @@
       "name": "Amigos TV Chiquimula",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/AmigosTVChiquimula.gt.png",
       "streamUrls": [
-        "http://45.166.93.156:9999/play/a0j2/index.m3u8",
-        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8"
+        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
+        "http://45.166.93.156:9999/play/a0j2/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -942,9 +942,9 @@
       "name": "Enlace",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/Enlace.cr.png",
       "streamUrls": [
-        "http://181.78.106.127:5000/play/ca042/index.m3u8",
         "http://45.5.118.152:8000/play/a026/index.m3u8",
-        "http://138.121.15.230:9002/ENLACE/index.m3u8"
+        "http://181.78.106.127:5000/play/ca042/index.m3u8",
+        "http://45.5.117.57:8999/play/a01c/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -1720,7 +1720,9 @@
       "name": "MISA TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/MISATV.ro.png",
       "streamUrls": [
-        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+        "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8",
+        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8",
+        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -3587,8 +3589,8 @@
       "name": "ADA TV",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ada_Nicodemou_%2824990407747%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "streamUrls": [
-        "https://v4.tustreaming.cl/adatvchile/index.m3u8",
-        "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+        "https://v4.tustreaming.cl/adatvchile/index.m3u8"
       ],
       "country": "CL",
       "category": "Religious",
@@ -4184,8 +4186,8 @@
       "name": "Canal Mas",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uy/CanalMas.uy.png",
       "streamUrls": [
-        "https://canalmasuruguay.com/hls/720p/index.m3u8",
-        "https://canalmasuruguay.com/hls/master-abr.m3u8"
+        "https://canalmasuruguay.com/hls/master-abr.m3u8",
+        "https://canalmasuruguay.com/hls/720p/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -5403,6 +5405,36 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pt/WayTV.pt.png",
       "streamUrls": [
         "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "ArkTV.ug",
+      "name": "Ark TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ug/ArkTV.ug.png",
+      "streamUrls": [
+        "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "HarvestTVKeralam.in",
+      "name": "Harvest TV Keralam",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/HarvestTVKeralam.in.png",
+      "streamUrls": [
+        "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "JTBSClassic.in",
+      "name": "JTBS Classic",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://jtbsclassic.dpdns.org/live.m3u8"
       ],
       "category": "Religious",
       "languages": []
