@@ -107,8 +107,8 @@
       "name": "Canal 7 TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal7TV.ar.png",
       "streamUrls": [
-        "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8",
-        "https://k-fra32.x10.network/Clrs/test/hls/1158394/playlist.m3u8"
+        "https://k-fra32.x10.network/Clrs/test/hls/1158394/playlist.m3u8",
+        "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -343,8 +343,8 @@
       "name": "Cosmos Tv",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CosmosTv.ar.png",
       "streamUrls": [
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -354,9 +354,9 @@
       "name": "El Gourmet",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ElGourmet.ar.png",
       "streamUrls": [
-        "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
         "http://190.61.101.11:7050/play/a09s/index.m3u8?hls",
-        "http://138.121.15.230:9002/EL-GOURMET/index.m3u8"
+        "http://138.121.15.230:9002/EL-GOURMET/index.m3u8",
+        "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -384,7 +384,7 @@
     {
       "id": "TVCanal72.ar",
       "name": "TV Canal 72",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=tvcanal72.com.ar",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Canal_7_Argentina.JPG/330px-Canal_7_Argentina.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8"
       ],
@@ -498,7 +498,7 @@
       "streamUrls": [
         "http://45.226.205.96:48000/play/a09p/index.m3u8",
         "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
-        "http://45.134.141.161:2200/ARG/Net_TV/index.m3u8"
+        "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8"
       ],
       "country": "AR",
       "category": "Argentina",
@@ -745,8 +745,8 @@
       "name": "NG Federal",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/NGFederal.ar.png",
       "streamUrls": [
-        "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-        "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8",
+        "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8"
       ],
       "country": "AR",
       "category": "Argentina",
@@ -807,7 +807,6 @@
       "name": "ESPN Premium",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ESPNPremium.ar.png",
       "streamUrls": [
-        "http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8",
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8"
       ],
       "country": "AR",
@@ -1025,8 +1024,18 @@
       ],
       "category": "Argentina",
       "languages": []
+    },
+    {
+      "id": "CanalShowsport.ar",
+      "name": "Canal Showsport",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CanalShowsport.ar.png",
+      "streamUrls": [
+        "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
+      ],
+      "category": "Argentina",
+      "languages": []
     }
   ],
-  "count": 100,
-  "generated_at": "2026-11-30T20:51:16.597482"
+  "count": 101,
+  "generated_at": "2026-12-01T14:26:01.605348"
 }

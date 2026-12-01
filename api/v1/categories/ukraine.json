@@ -90,7 +90,8 @@
       "name": "Inter+",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/InterPlus.ua.png",
       "streamUrls": [
-        "https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8"
+        "https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8",
+        "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -160,8 +161,8 @@
       "name": "SK 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/SK1.ua.png",
       "streamUrls": [
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8"
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8",
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -422,8 +423,8 @@
       "name": "Pervyy gorodskoy. Odessa",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/PervyygorodskoyOdessa.ua.png",
       "streamUrls": [
-        "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8",
-        "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8"
+        "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8",
+        "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8"
       ],
       "country": "UA",
       "category": "Ukraine",
@@ -590,8 +591,18 @@
       ],
       "category": "Ukraine",
       "languages": []
+    },
+    {
+      "id": "TV7Kharkiv.ua",
+      "name": "TV7 Kharkiv",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
+      ],
+      "category": "Ukraine",
+      "languages": []
     }
   ],
-  "count": 57,
-  "generated_at": "2026-11-30T20:51:16.571927"
+  "count": 58,
+  "generated_at": "2026-12-01T14:26:01.604519"
 }
