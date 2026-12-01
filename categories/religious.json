@@ -378,8 +378,8 @@
       "name": "Amigos TV Chiquimula",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/AmigosTVChiquimula.gt.png",
       "streamUrls": [
-        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
-        "http://45.166.93.156:9999/play/a0j2/index.m3u8"
+        "http://45.166.93.156:9999/play/a0j2/index.m3u8",
+        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -1719,9 +1719,9 @@
       "name": "MISA TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/MISATV.ro.png",
       "streamUrls": [
-        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8",
         "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8",
-        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8",
+        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -2815,7 +2815,8 @@
       "name": "Nuevo Tiempo TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/NuevoTiempoTV.cl.png",
       "streamUrls": [
-        "https://streamtv.novotempo.com/CDN-TV-ES/smil:tvnuevotiempo.smil/playlist.m3u8"
+        "https://streamtv.novotempo.com/CDN-TV-ES/smil:tvnuevotiempo.smil/playlist.m3u8",
+        "http://190.181.61.93:8000/play/a00o/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -4965,8 +4966,8 @@
       "name": "Divya Darshan TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/np/DivyaDarshanTV.np.png",
       "streamUrls": [
-        "https://live.divyadarshantv.com/hls/0/stream.m3u8",
-        "http://live.divyadarshantv.com/hls/stream.m3u8"
+        "http://live.divyadarshantv.com/hls/stream.m3u8",
+        "https://live.divyadarshantv.com/hls/0/stream.m3u8"
       ],
       "country": "NP",
       "category": "Religious",
@@ -5433,6 +5434,27 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://jtbsclassic.dpdns.org/live.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "MissionTV.us",
+      "name": "Mission TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/MissionTV.us.png",
+      "streamUrls": [
+        "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8",
+        "http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "TheNowNetwork.us",
+      "name": "The Now Network",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/TheNowNetwork.us.png",
+      "streamUrls": [
+        "https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8"
       ],
       "category": "Religious",
       "languages": []
