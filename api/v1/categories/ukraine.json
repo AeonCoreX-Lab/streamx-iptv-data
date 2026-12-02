@@ -57,8 +57,8 @@
       "name": "Espreso TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/EspresoTV.ua.png",
       "streamUrls": [
-        "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
         "https://dash2.antik.sk/live/test_espresso/playlist.m3u8",
+        "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
         "https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8"
       ],
       "category": "Ukraine",
@@ -161,8 +161,8 @@
       "name": "SK 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/SK1.ua.png",
       "streamUrls": [
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8",
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -288,8 +288,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/TVA.ua.png",
       "streamUrls": [
         "http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
-        "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8",
-        "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8"
+        "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
+        "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8"
       ],
       "country": "UA",
       "category": "Ukraine",
@@ -601,8 +601,18 @@
       ],
       "category": "Ukraine",
       "languages": []
+    },
+    {
+      "id": "PravdaTUTLviv.ua",
+      "name": "PravdaTUT Lviv",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/PravdaTUTLviv.ua.png",
+      "streamUrls": [
+        "http://138.201.201.47//playlist.php?id=pravda_lviv"
+      ],
+      "category": "Ukraine",
+      "languages": []
     }
   ],
-  "count": 58,
-  "generated_at": "2026-12-01T14:26:01.604519"
+  "count": 59,
+  "generated_at": "2026-12-02T13:35:11.054091"
 }

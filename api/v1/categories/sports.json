@@ -57,9 +57,9 @@
       "name": "Belarus-5",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/by/Belarus5.by.png",
       "streamUrls": [
-        "https://streaming.thestream.cyou/live/7001.m3u8",
         "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
-        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
+        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -303,8 +303,8 @@
       "name": "MNB Sport",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/MNBSport.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/MNBSport/DASH-FTA/MNBSport.mpd",
-        "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
+        "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/MNBSport/DASH-FTA/MNBSport.mpd"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -483,9 +483,9 @@
       "name": "Red Bull TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/at/RedBullTV.at.png",
       "streamUrls": [
-        "https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8",
         "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
-        "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+        "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
+        "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -635,8 +635,8 @@
       "name": "Turkmenistan Sport",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/TurkmenistanSport.tm.png",
       "streamUrls": [
-        "https://alpha.tv.online.tm/hls/ch004.m3u8",
-        "https://alpha.tv.online.tm/legacyhls/ch004.m3u8"
+        "https://alpha.tv.online.tm/legacyhls/ch004.m3u8",
+        "https://alpha.tv.online.tm/hls/ch004.m3u8"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -1028,9 +1028,9 @@
       "name": "Strongman Champions League",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/StrongmanChampionsLeague.uk.png",
       "streamUrls": [
-        "https://rightsboosterltd-scl-1-se.samsung.wurl.tv/playlist.m3u8",
-        "https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8",
-        "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8"
+        "https://cb4748b76e2c4b11bb5790666256964b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_StrongmanChampionsLeague/playlist.m3u8",
+        "https://rightsboosterltd-scl-1-no.samsung.wurl.tv/playlist.m3u8",
+        "https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8"
       ],
       "category": "Sports",
       "languages": []
@@ -1347,86 +1347,6 @@
       "languages": []
     },
     {
-      "id": "CanalPlusSport2SK.sk",
-      "name": "Canal+ Sport 2 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport3SK.sk",
-      "name": "Canal+ Sport 3 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport4SK.sk",
-      "name": "Canal+ Sport 4 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport5SK.sk",
-      "name": "Canal+ Sport 5 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport6SK.sk",
-      "name": "Canal+ Sport 6 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport7SK.sk",
-      "name": "Canal+ Sport 7 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSport8SK.sk",
-      "name": "Canal+ Sport 8 SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "CanalPlusSportSK.sk",
-      "name": "Canal+ Sport SK",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
       "id": "ESPN.us",
       "name": "ESPN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ESPN.us.png",
@@ -1496,8 +1416,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/FIFAPlus.uk.png",
       "streamUrls": [
         "https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8",
-        "https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8",
-        "https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8"
+        "https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8",
+        "https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8"
       ],
       "country": "UK",
       "category": "Sports",
@@ -1508,9 +1428,9 @@
       "name": "Pluto TV Snooker 900",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8",
         "https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8",
-        "https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8"
+        "https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8",
+        "https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8"
       ],
       "country": "SE",
       "category": "Sports",
@@ -1815,9 +1735,9 @@
       "name": "Pluto TV Sport",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8",
+        "https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8",
         "https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
-        "https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8"
+        "https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8"
       ],
       "country": "SE",
       "category": "Sports",
@@ -1829,17 +1749,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/HBCUGOSports.us.png",
       "streamUrls": [
         "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "TNTSports.cl",
-      "name": "TNT Sports",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/TNTSports.cl.png",
-      "streamUrls": [
-        "http://205.235.6.29:8000/play/a0xa/index.m3u8",
-        "http://209.45.101.130:8040/play/a03s/index.m3u8"
       ],
       "category": "Sports",
       "languages": []
@@ -1860,7 +1769,8 @@
       "name": "TNT Sports Premium",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "http://181.78.79.131:8000/play/a0q9"
+        "http://181.78.79.131:8000/play/a0q9",
+        "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
       ],
       "category": "Sports",
       "languages": []
@@ -1970,9 +1880,9 @@
       "name": "AntenaPlay Events",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/330px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8",
         "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8",
-        "https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8"
+        "https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8",
+        "https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8"
       ],
       "country": "RO",
       "category": "Sports",
@@ -2005,26 +1915,6 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "http://181.78.106.127:5000/play/a009/index.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "Sport1.sk",
-      "name": "Sport 1",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "Sport2.sk",
-      "name": "Sport 2",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TV_2_Sport_2023.svg/330px-TV_2_Sport_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "streamUrls": [
-        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd"
       ],
       "category": "Sports",
       "languages": []
@@ -2249,8 +2139,7 @@
       "name": "Prima Sport 4",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/PrimaSport4.ro.png",
       "streamUrls": [
-        "http://91.235.165.117:8001/play/a080/index.m3u8",
-        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm"
+        "http://91.235.165.117:8001/play/a080/index.m3u8"
       ],
       "country": "RO",
       "category": "Sports",
@@ -2334,26 +2223,6 @@
       "languages": []
     },
     {
-      "id": "BoksTV.ru",
-      "name": "Boks TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/BoksTV.ru.png",
-      "streamUrls": [
-        "http://s7.merlive.am/BoxTV/index.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "MatchStrana.ru",
-      "name": "Match! Strana",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/MatchStrana.ru.png",
-      "streamUrls": [
-        "http://s7.merlive.am/matchstrana/index.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
       "id": "ONSports.vn",
       "name": "ON Sports",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/vn/ONSports.vn.png",
@@ -2366,7 +2235,7 @@
     {
       "id": "ONSportsPlus.vn",
       "name": "ON Sports+",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/One_Sports_logo.svg/330px-One_Sports_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vtvcab.vn",
       "streamUrls": [
         "http://antm.dynu.net:14285/rtp/232.84.1.220:9294"
       ],
@@ -2417,7 +2286,7 @@
     {
       "id": "ONGolf.vn",
       "name": "ON Golf",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vtvcab.vn",
       "streamUrls": [
         "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
       ],
@@ -2450,46 +2319,6 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "ESPN3LatinAmerica.us",
-      "name": "ESPN 3 Latin America",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ESPN3LatinAmerica.us.png",
-      "streamUrls": [
-        "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "ESPN4LatinAmerica.us",
-      "name": "ESPN 4 Latin America",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ESPN4LatinAmerica.us.png",
-      "streamUrls": [
-        "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "ESPN6LatinAmerica.us",
-      "name": "ESPN 6 Latin America",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ESPN6LatinAmerica.us.png",
-      "streamUrls": [
-        "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8"
-      ],
-      "category": "Sports",
-      "languages": []
-    },
-    {
-      "id": "ESPN7LatinAmerica.us",
-      "name": "ESPN 7 Latin America",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ESPN7LatinAmerica.us.png",
-      "streamUrls": [
-        "https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8"
       ],
       "category": "Sports",
       "languages": []
@@ -2534,8 +2363,18 @@
       ],
       "category": "Sports",
       "languages": []
+    },
+    {
+      "id": "LacrosseTV.us",
+      "name": "Lacrosse TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/LacrosseTV.us.png",
+      "streamUrls": [
+        "https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8"
+      ],
+      "category": "Sports",
+      "languages": []
     }
   ],
-  "count": 238,
-  "generated_at": "2026-12-01T14:26:01.569781"
+  "count": 222,
+  "generated_at": "2026-12-02T13:35:11.021538"
 }
