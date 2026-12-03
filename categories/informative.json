@@ -101,8 +101,8 @@
       "name": "BBC Earth",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
-        "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
-        "https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8",
+        "https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8",
+        "http://88.212.7.14/live/bbce_hun/index.m3u8",
         "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8"
       ],
       "category": "Informative",
@@ -1016,8 +1016,8 @@
       "name": "Yaslyk",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/Yaslyk.tm.png",
       "streamUrls": [
-        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8",
-        "https://alpha.tv.online.tm/hls/ch002.m3u8"
+        "https://alpha.tv.online.tm/hls/ch002.m3u8",
+        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1223,24 +1223,13 @@
       "genre": "Informative"
     },
     {
-      "id": "TotalCrime.ca",
-      "name": "Total Crime",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/TotalCrime.ca.png",
-      "streamUrls": [
-        "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8"
-      ],
-      "category": "Informative",
-      "languages": [],
-      "genre": "Informative"
-    },
-    {
       "id": "Wonder.uk",
       "name": "Wonder",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/Wonder.uk.png",
       "streamUrls": [
         "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
-        "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
-        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8"
+        "https://wonder-samsung-uk.amagi.tv/playlist.m3u8",
+        "https://lds-wonder-plex.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1251,8 +1240,8 @@
       "name": "History Hit",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/HistoryHit.uk.png",
       "streamUrls": [
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+        "https://lds-timeline-vizio.amagi.tv/playlist.m3u8",
         "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
@@ -1466,16 +1455,6 @@
       "languages": []
     },
     {
-      "id": "WedoBigStories.ch",
-      "name": "Wedo Big Stories",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
-      "streamUrls": [
-        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "VyasChannel.in",
       "name": "Vyas Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/VyasChannel.in.png",
@@ -1550,6 +1529,7 @@
       "name": "HTV4",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/330px-TeenNick_logo_2023_%28outline%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
+        "https://dethich.pw/htv4/index.m3u8",
         "https://freem3u.xyz/api/live/play.m3u8?vid=9"
       ],
       "category": "Informative",
@@ -1794,8 +1774,8 @@
       "name": "Pluto TV Dokumentar",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8",
-        "https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8"
+        "https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8",
+        "https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8"
       ],
       "country": "SE",
       "category": "Informative",
@@ -2236,16 +2216,6 @@
       "languages": []
     },
     {
-      "id": "InvestigationDiscovery.fr",
-      "name": "Investigation Discovery",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/InvestigationDiscovery.fr.png",
-      "streamUrls": [
-        "http://192.99.186.30/stream/81/index.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "Vive.ve",
       "name": "Vive",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/Vive.ve.png",
@@ -2402,8 +2372,8 @@
       "name": "wedotv Big Stories",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
       "streamUrls": [
-        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8",
-        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": []
