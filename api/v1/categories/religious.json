@@ -379,8 +379,8 @@
       "name": "Amigos TV Chiquimula",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/AmigosTVChiquimula.gt.png",
       "streamUrls": [
-        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
-        "http://45.166.93.156:9999/play/a0j2/index.m3u8"
+        "http://45.166.93.156:9999/play/a0j2/index.m3u8",
+        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -1720,7 +1720,9 @@
       "name": "MISA TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/MISATV.ro.png",
       "streamUrls": [
-        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8",
+        "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8",
+        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -2782,8 +2784,8 @@
       "name": "JBN TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/JBNTV.hn.png",
       "streamUrls": [
-        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
         "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
+        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
         "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
       ],
       "category": "Religious",
@@ -4923,8 +4925,8 @@
       "name": "Divya Darshan TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/np/DivyaDarshanTV.np.png",
       "streamUrls": [
-        "http://live.divyadarshantv.com/hls/stream.m3u8",
-        "https://live.divyadarshantv.com/hls/0/stream.m3u8"
+        "https://live.divyadarshantv.com/hls/0/stream.m3u8",
+        "http://live.divyadarshantv.com/hls/stream.m3u8"
       ],
       "country": "NP",
       "category": "Religious",
@@ -5184,16 +5186,6 @@
       "languages": []
     },
     {
-      "id": "Canal63TVCatolicoCorinto.sv",
-      "name": "Canal 63 TV Catolico Corinto",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal63TVCatolicoCorinto.sv.png",
-      "streamUrls": [
-        "http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8"
-      ],
-      "category": "Religious",
-      "languages": []
-    },
-    {
       "id": "AmozhgaryTV.iq",
       "name": "Amozhgary TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/AmozhgaryTV.iq.png",
@@ -5291,16 +5283,6 @@
       "streamUrls": [
         "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
         "http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8"
-      ],
-      "category": "Religious",
-      "languages": []
-    },
-    {
-      "id": "CapuchinTV.ke",
-      "name": "Capuchin TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ke/CapuchinTV.ke.png",
-      "streamUrls": [
-        "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -5445,8 +5427,20 @@
       ],
       "category": "Religious",
       "languages": []
+    },
+    {
+      "id": "GodStandsKidsClubTV.pk",
+      "name": "God Stands Kids Club TV",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=godstands.tv",
+      "streamUrls": [
+        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
+        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8",
+        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
     }
   ],
-  "count": 534,
-  "generated_at": "2026-12-02T13:35:11.003510"
+  "count": 533,
+  "generated_at": "2026-12-03T17:51:56.192572"
 }

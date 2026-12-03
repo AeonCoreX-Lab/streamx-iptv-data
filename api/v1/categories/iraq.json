@@ -316,8 +316,8 @@
       "name": "AVA Media",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ava.news",
       "streamUrls": [
-        "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
-        "https://ava002.xyz/upload/images/1080.m3u8"
+        "https://ava002.xyz/upload/images/1080.m3u8",
+        "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8"
       ],
       "category": "Iraq",
       "languages": []
@@ -397,7 +397,6 @@
       "name": "Samarra TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/SamarraTV.iq.png",
       "streamUrls": [
-        "https://samarra.tv/proxy.php/hls/main3/playlist.m3u8",
         "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8"
       ],
       "country": "IQ",
@@ -413,8 +412,18 @@
       ],
       "category": "Iraq",
       "languages": []
+    },
+    {
+      "id": "AlghadeerTV.iq",
+      "name": "Alghadeer TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/AlghadeerTV.iq.png",
+      "streamUrls": [
+        "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8"
+      ],
+      "category": "Iraq",
+      "languages": []
     }
   ],
-  "count": 40,
-  "generated_at": "2026-12-02T13:35:11.008927"
+  "count": 41,
+  "generated_at": "2026-12-03T17:51:56.197954"
 }

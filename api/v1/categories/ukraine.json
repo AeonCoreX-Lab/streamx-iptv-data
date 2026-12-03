@@ -69,8 +69,8 @@
       "name": "FREEDOM",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/FREEDOM.ua.png",
       "streamUrls": [
-        "https://dash4.antik.sk/live/test_uatv/playlist.m3u8",
-        "https://dash2.antik.sk/live/test_uatv/playlist.m3u8"
+        "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
+        "https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -161,8 +161,8 @@
       "name": "SK 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/SK1.ua.png",
       "streamUrls": [
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8"
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8",
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -287,9 +287,9 @@
       "name": "TVA",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/TVA.ua.png",
       "streamUrls": [
-        "http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
+        "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8",
         "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
-        "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8"
+        "http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8"
       ],
       "country": "UA",
       "category": "Ukraine",
@@ -423,8 +423,8 @@
       "name": "Pervyy gorodskoy. Odessa",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/PervyygorodskoyOdessa.ua.png",
       "streamUrls": [
-        "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8",
-        "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8"
+        "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8",
+        "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8"
       ],
       "country": "UA",
       "category": "Ukraine",
@@ -611,8 +611,28 @@
       ],
       "category": "Ukraine",
       "languages": []
+    },
+    {
+      "id": "AvtoradioUkraine.ua",
+      "name": "Avtoradio Ukraine",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/AvtoradioUkraine.ua.png",
+      "streamUrls": [
+        "http://138.201.201.47//playlist.php?id=avtoradio_fm"
+      ],
+      "category": "Ukraine",
+      "languages": []
+    },
+    {
+      "id": "UTravel.ua",
+      "name": "U Travel",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/330px-2018_Travel_Channel_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "streamUrls": [
+        "http://194.213.121.1:4321/udp/228.0.0.42:1234"
+      ],
+      "category": "Ukraine",
+      "languages": []
     }
   ],
-  "count": 59,
-  "generated_at": "2026-12-02T13:35:11.054091"
+  "count": 61,
+  "generated_at": "2026-12-03T17:51:56.255871"
 }
