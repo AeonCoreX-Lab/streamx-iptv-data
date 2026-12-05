@@ -35,7 +35,7 @@
     {
       "id": "EWTNUkraine.ua",
       "name": "EWTN Ukraine",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ewtn.org.ua",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/330px-Fox_News_Channel_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8"
       ],
@@ -47,8 +47,8 @@
       "name": "Espreso TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/EspresoTV.ua.png",
       "streamUrls": [
-        "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
         "https://dash2.antik.sk/live/test_espresso/playlist.m3u8",
+        "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
         "https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8"
       ],
       "category": "Ukraine",
@@ -59,8 +59,8 @@
       "name": "FREEDOM",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/FREEDOM.ua.png",
       "streamUrls": [
-        "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
-        "https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_uatv/playlist.m3u8",
+        "https://dash2.antik.sk/live/test_uatv/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -80,7 +80,8 @@
       "name": "Inter+",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/InterPlus.ua.png",
       "streamUrls": [
-        "https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8"
+        "https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8",
+        "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -150,8 +151,8 @@
       "name": "SK 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/SK1.ua.png",
       "streamUrls": [
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
-        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8"
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8",
+        "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
       ],
       "category": "Ukraine",
       "languages": []
@@ -276,8 +277,8 @@
       "name": "TVA",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/TVA.ua.png",
       "streamUrls": [
-        "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
         "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8",
+        "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
         "http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8"
       ],
       "country": "UA",
@@ -482,16 +483,6 @@
       "languages": []
     },
     {
-      "id": "AvtoradioUkraine.ua",
-      "name": "Avtoradio Ukraine",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/AvtoradioUkraine.ua.png",
-      "streamUrls": [
-        "http://138.201.201.47//playlist.php?id=avtoradio_fm"
-      ],
-      "category": "Ukraine",
-      "languages": []
-    },
-    {
       "id": "UTravel.ua",
       "name": "U Travel",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/330px-2018_Travel_Channel_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -510,8 +501,19 @@
       ],
       "category": "Ukraine",
       "languages": []
+    },
+    {
+      "id": "Channel7Ukraine.ua",
+      "name": "Channel 7 Ukraine",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/Channel7Ukraine.ua.png",
+      "streamUrls": [
+        "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
+      ],
+      "country": "UA",
+      "category": "Ukraine",
+      "languages": []
     }
   ],
   "count": 49,
-  "generated_at": "2026-12-05T06:09:59.879936"
+  "generated_at": "2026-12-05T16:49:43.202387"
 }
