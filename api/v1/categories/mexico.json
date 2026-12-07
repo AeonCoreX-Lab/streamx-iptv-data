@@ -99,7 +99,7 @@
       "streamUrls": [
         "http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8",
         "http://168.196.127.137:6001/play/a06y/index.m3u8",
-        "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8"
+        "http://138.121.15.230:9002/GOLDEN/index.m3u8"
       ],
       "category": "Mexico",
       "languages": []
@@ -369,7 +369,7 @@
     {
       "id": "ZAZ.mx",
       "name": "ZAZ",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=zaztv.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Logotipo-jpg-1-.jpg/330px-Logotipo-jpg-1-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8"
       ],
@@ -459,8 +459,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/DistritoComedia.mx.png",
       "streamUrls": [
         "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8",
-        "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8",
-        "http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8"
+        "http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8",
+        "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8"
       ],
       "category": "Mexico",
       "languages": []
@@ -480,6 +480,7 @@
       "name": "Azteca Deportes Network",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aztecadeporteslogo.png/330px-Aztecadeporteslogo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
+        "http://186.33.57.100:8000/play/a1x4/index.m3u8",
         "https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8"
       ],
       "country": "MX",
@@ -529,7 +530,7 @@
     {
       "id": "Telemax.mx",
       "name": "Telemax",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Telemax_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=telemax.com.mx",
       "streamUrls": [
         "https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8"
       ],
@@ -561,9 +562,9 @@
       "name": "Golden Edge",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/GoldenEdge.mx.png",
       "streamUrls": [
+        "http://181.78.12.119:16123/play/ch47/index.m3u8",
         "http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
-        "http://181.224.200.5:2277/play/a0bd/index.m3u8",
-        "http://181.78.12.119:16123/play/ch47/index.m3u8"
+        "http://181.224.200.5:2277/play/a0bd/index.m3u8"
       ],
       "country": "MX",
       "category": "Mexico",
@@ -659,7 +660,7 @@
       "name": "Claro Cinema",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/ClaroCinema.mx.png",
       "streamUrls": [
-        "http://158.172.217.18:8000/play/a00d/index.m3u8"
+        "http://45.171.64.30:6060/play/a039/index.m3u8"
       ],
       "category": "Mexico",
       "languages": []
@@ -722,8 +723,8 @@
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/330px-FOX_wordmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "http://181.78.106.127:5000/play/a009/index.m3u8",
-        "http://186.33.57.100:8000/play/a2po/index.m3u8",
-        "http://186.33.57.100:8000/play/a2on/index.m3u8"
+        "http://186.33.57.100:8000/play/a2om/index.m3u8",
+        "http://186.33.57.100:8000/play/a2po/index.m3u8"
       ],
       "category": "Mexico",
       "languages": []
@@ -814,6 +815,7 @@
       "name": "Discovery Home & Health Latin America",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/DiscoveryHomeHealthLatinAmerica.mx.png",
       "streamUrls": [
+        "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8",
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8"
       ],
       "country": "MX",
@@ -840,8 +842,18 @@
       ],
       "category": "Mexico",
       "languages": []
+    },
+    {
+      "id": "ILCECanal15SummaSaberes.mx",
+      "name": "ILCE Canal 15 Summa Saberes",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/ILCECanal15SummaSaberes.mx.png",
+      "streamUrls": [
+        "https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8"
+      ],
+      "category": "Mexico",
+      "languages": []
     }
   ],
-  "count": 81,
-  "generated_at": "2026-12-07T06:24:04.251219"
+  "count": 82,
+  "generated_at": "2026-12-07T21:26:41.181167"
 }

@@ -103,7 +103,7 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
         "https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8",
-        "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
+        "https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8",
         "http://88.212.7.14/live/bbce_hun/index.m3u8"
       ],
       "category": "Informative",
@@ -1042,8 +1042,8 @@
       "name": "CNA Originals",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sg/CNAOriginals.sg.png",
       "streamUrls": [
-        "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8"
+        "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1219,8 +1219,8 @@
       "name": "Wonder",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/Wonder.uk.png",
       "streamUrls": [
-        "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
         "https://lds-wonder-plex.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
@@ -1233,8 +1233,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/HistoryHit.uk.png",
       "streamUrls": [
         "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
-        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8",
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8"
+        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
+        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -2300,16 +2300,6 @@
       "languages": []
     },
     {
-      "id": "M3UWorld4K.bd",
-      "name": "M3U World 4K",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "CrimePlusInvestigation.ro",
       "name": "Crime + Investigation",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2379,8 +2369,38 @@
       ],
       "category": "Informative",
       "languages": []
+    },
+    {
+      "id": "6eren.dk",
+      "name": "6'eren",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dk/6eren.dk.png",
+      "streamUrls": [
+        "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "CCTVWorldGeography.cn",
+      "name": "CCTV-World Geography",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CCTVWorldGeography.cn.png",
+      "streamUrls": [
+        "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "ILCECanal15SummaSaberes.mx",
+      "name": "ILCE Canal 15 Summa Saberes",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/ILCECanal15SummaSaberes.mx.png",
+      "streamUrls": [
+        "https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
     }
   ],
-  "count": 226,
-  "generated_at": "2026-12-07T06:24:04.113657"
+  "count": 228,
+  "generated_at": "2026-12-07T21:26:41.157654"
 }
