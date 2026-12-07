@@ -95,8 +95,7 @@
       "name": "Bloomberg HT",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/BloombergHT.tr.png",
       "streamUrls": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
-        "http://193.123.61.120:3000/kanal/bloomberght"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -246,8 +245,8 @@
       "name": "Haber61 TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/Haber61TV.tr.png",
       "streamUrls": [
-        "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8",
-        "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8"
+        "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
+        "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -580,8 +579,8 @@
       "name": "PowerTurk TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/PowerTurkTV.tr.png",
       "streamUrls": [
-        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
-        "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8"
+        "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
+        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -752,8 +751,8 @@
       "name": "TRT Turk",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/TRTTurk.tr.png",
       "streamUrls": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8",
-        "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+        "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -765,7 +764,7 @@
       "streamUrls": [
         "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
         "https://cdn.pishow.tv/ott/live/266/master.m3u8",
-        "https://fta.ektv.in/live/416/master.m3u8"
+        "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -1136,9 +1135,40 @@
       "name": "ATV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/ATV.tr.png",
       "streamUrls": [
-        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
+        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
       ],
       "country": "TR",
+      "category": "Turkey",
+      "languages": []
+    },
+    {
+      "id": "ANews.tr",
+      "name": "A News",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/ANews.tr.png",
+      "streamUrls": [
+        "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
+      ],
+      "category": "Turkey",
+      "languages": []
+    },
+    {
+      "id": "DMAX.tr",
+      "name": "DMAX",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/DMAX.tr.png",
+      "streamUrls": [
+        "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8"
+      ],
+      "category": "Turkey",
+      "languages": []
+    },
+    {
+      "id": "TivibuSpor.tr",
+      "name": "Tivibu Spor",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/TivibuSpor.tr.png",
+      "streamUrls": [
+        "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8"
+      ],
       "category": "Turkey",
       "languages": []
     }

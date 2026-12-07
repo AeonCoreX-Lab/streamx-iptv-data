@@ -101,9 +101,9 @@
       "name": "BBC Earth",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
+        "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
         "https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8",
-        "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
-        "http://88.212.7.14/live/bbce_hun/index.m3u8"
+        "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1041,8 +1041,8 @@
       "name": "CNA Originals",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sg/CNAOriginals.sg.png",
       "streamUrls": [
-        "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8"
+        "https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1218,9 +1218,9 @@
       "name": "Wonder",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/Wonder.uk.png",
       "streamUrls": [
+        "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
         "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
-        "https://wonder-samsung-uk.amagi.tv/playlist.m3u8",
-        "https://lds-wonder-plex.amagi.tv/playlist.m3u8"
+        "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1520,7 +1520,6 @@
       "name": "HTV4",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/330px-TeenNick_logo_2023_%28outline%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "https://dethich.pw/htv4/index.m3u8",
         "https://freem3u.xyz/api/live/play.m3u8?vid=9"
       ],
       "category": "Informative",
@@ -1733,8 +1732,8 @@
       "name": "Pluto TV Verdenskrigene",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8",
-        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8"
+        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8",
+        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8"
       ],
       "country": "SE",
       "category": "Informative",
@@ -2299,16 +2298,6 @@
       "languages": []
     },
     {
-      "id": "M3UWorld4K.bd",
-      "name": "M3U World 4K",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "CrimePlusInvestigation.ro",
       "name": "Crime + Investigation",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2375,6 +2364,36 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/UCTV.us.png",
       "streamUrls": [
         "https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "6eren.dk",
+      "name": "6'eren",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dk/6eren.dk.png",
+      "streamUrls": [
+        "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "CCTVWorldGeography.cn",
+      "name": "CCTV-World Geography",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CCTVWorldGeography.cn.png",
+      "streamUrls": [
+        "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "ILCECanal15SummaSaberes.mx",
+      "name": "ILCE Canal 15 Summa Saberes",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/ILCECanal15SummaSaberes.mx.png",
+      "streamUrls": [
+        "https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": []
