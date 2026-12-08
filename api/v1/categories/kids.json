@@ -277,8 +277,8 @@
       "name": "KiKA",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/KiKA.de.png",
       "streamUrls": [
-        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
         "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
         "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
       ],
       "category": "Kids",
@@ -476,6 +476,7 @@
       "name": "Pooya TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ir/PooyaTV.ir.png",
       "streamUrls": [
+        "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8",
         "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8"
       ],
       "category": "Kids",
@@ -528,7 +529,8 @@
       "name": "RiC",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/RiC.de.png",
       "streamUrls": [
-        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8"
+        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8",
+        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8"
       ],
       "category": "Kids",
       "genre": "Kids"
@@ -916,10 +918,11 @@
     {
       "id": "PlutoTVTeen.de",
       "name": "Pluto TV Teen",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pluto_TV_logo_2024_black.svg/330px-Pluto_TV_logo_2024_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
-        "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8"
+        "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8",
+        "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
+        "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8"
       ],
       "category": "Kids",
       "languages": []
@@ -2636,8 +2639,38 @@
       ],
       "category": "Kids",
       "languages": []
+    },
+    {
+      "id": "BotflixKids.us",
+      "name": "Botflix Kids",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=botflixkids.com",
+      "streamUrls": [
+        "https://hls.botflix.tv/kids/index.m3u8"
+      ],
+      "category": "Kids",
+      "languages": []
+    },
+    {
+      "id": "DisneyTV.de",
+      "name": "Disney TV",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://wer.hopslan.com/disneyX/index.m3u8"
+      ],
+      "category": "Kids",
+      "languages": []
+    },
+    {
+      "id": "TooncastBrasil.br",
+      "name": "Tooncast Brasil",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
+      ],
+      "category": "Kids",
+      "languages": []
     }
   ],
-  "count": 252,
-  "generated_at": "2026-12-07T21:26:41.222094"
+  "count": 255,
+  "generated_at": "2026-12-08T09:56:05.817530"
 }

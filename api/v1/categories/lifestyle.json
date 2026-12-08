@@ -80,8 +80,8 @@
       "name": "Autentic Travel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/AutenticTravel.de.png",
       "streamUrls": [
-        "https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8",
-        "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8"
+        "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8",
+        "https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -713,8 +713,7 @@
       "name": "KaufBei TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/KaufBeiTV.de.png",
       "streamUrls": [
-        "https://elephant.t62a.com/hls/8103/index.m3u8",
-        "https://api.alpaca.t62a.com/hls/9103/index.m3u8"
+        "https://elephant.t62a.com/hls/8103/index.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -795,9 +794,9 @@
       "name": "Motorvision",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/Motorvision.de.png",
       "streamUrls": [
-        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=535",
-        "http://hls127.freeott.top:8080/Motorvision/video.m3u8",
-        "https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8"
+        "https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8",
+        "https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8",
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=535"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1401,7 +1400,7 @@
     {
       "id": "PlutoTVCuisine.de",
       "name": "Pluto TV Cuisine",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "streamUrls": [
         "https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8"
       ],
@@ -1668,7 +1667,9 @@
       "name": "CVR Health",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/CVRHealth.in.png",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/395/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/395/master.m3u8",
+        "https://mumt04.tangotv.in/m18aqlK4CVRHEALTH/index.m3u8",
+        "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -2100,7 +2101,7 @@
     {
       "id": "PlutoTVCucina.de",
       "name": "Pluto TV Cucina",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/One_Astor_Plaza_%2855283615616%29.jpg/330px-One_Astor_Plaza_%2855283615616%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8"
       ],
@@ -2480,8 +2481,38 @@
       ],
       "category": "Lifestyle",
       "languages": []
+    },
+    {
+      "id": "DMAX.de",
+      "name": "DMAX",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/DMAX.de.png",
+      "streamUrls": [
+        "https://wer.hopslan.com/dmaxX/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "TLC.de",
+      "name": "TLC",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/TLC.de.png",
+      "streamUrls": [
+        "https://wer.hopslan.com/tlcX/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "iHypnosisTV.uk",
+      "name": "iHypnosis TV",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ihypnosis.org.uk",
+      "streamUrls": [
+        "https://tv.ihypnosis.org.uk/live/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
     }
   ],
-  "count": 240,
-  "generated_at": "2026-12-07T21:26:41.226128"
+  "count": 243,
+  "generated_at": "2026-12-08T09:56:05.821770"
 }
