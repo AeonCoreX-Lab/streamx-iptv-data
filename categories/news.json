@@ -350,9 +350,8 @@
       "name": "Al Ekhbariya",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AlEkhbariya.sa.png",
       "streamUrls": [
-        "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8",
         "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
-        "https://aloula-redirect.vercel.app/4/playlist.m3u8"
+        "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -586,8 +585,8 @@
       "name": "Asharq News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AsharqNews.sa.png",
       "streamUrls": [
-        "https://live-news.asharq.com/asharq.m3u8",
         "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8",
+        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd",
         "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
       ],
       "category": "News",
@@ -3298,8 +3297,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/SkyNewsArabia.ae.png",
       "streamUrls": [
         "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-        "https://stream.skynewsarabia.com/hls/sna.m3u8",
-        "https://stream.skynewsarabia.com/ott/ott.m3u8"
+        "https://stream.skynewsarabia.com/ott/ott.m3u8",
+        "https://stream.skynewsarabia.com/hls/sna.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -3478,7 +3477,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/TRTWorld.tr.png",
       "streamUrls": [
         "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
-        "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/266/master.m3u8",
+        "https://fta.ektv.in/live/416/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4781,7 +4781,9 @@
       "name": "Prime9 News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Prime9News.in.png",
       "streamUrls": [
-        "https://mumt01.tangotv.in/O5aw8Zn3PRIME9NEWS/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
+        "https://mumt01.tangotv.in/O5aw8Zn3PRIME9NEWS/index.m3u8",
+        "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4791,7 +4793,8 @@
       "name": "6 TV Telugu",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/6TVTelugu.in.png",
       "streamUrls": [
-        "https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+        "https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+        "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4811,6 +4814,8 @@
       "name": "Suvarna News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/SuvarnaNews.in.png",
       "streamUrls": [
+        "https://cdn.pishow.tv/ott/live/445/master.m3u8",
+        "https://mumt04.tangotv.in/m18aqlK4SUVARNANEWS/index.m3u8",
         "https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8"
       ],
       "category": "News",
@@ -4821,7 +4826,9 @@
       "name": "Aaj Ki Khabar",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://stream.ottlive.co.in/aajkikhabar/index.m3u8"
+        "https://mumt04.tangotv.in/m18aqlK4AAJKIKHABAR/index.m3u8",
+        "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
+        "https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4871,7 +4878,9 @@
       "name": "Daily Post TV",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8"
+        "https://stream.ottlive.co.in/dailypost/index.m3u8",
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8",
+        "https://streams.tangotv.in/DAILYPOST/ORIGIN/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4881,7 +4890,9 @@
       "name": "World Punjabi TV",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8",
+        "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8",
+        "https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -4933,7 +4944,9 @@
       "name": "News Live Bangla",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8"
+        "https://cdn.pishow.tv/ott/live/10003/master.m3u8",
+        "https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8",
+        "https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVEBANGLA/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5004,6 +5017,8 @@
       "name": "10 TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/10TV.in.png",
       "streamUrls": [
+        "https://cdn.pishow.tv/ott/live/391/master.m3u8",
+        "https://fta.ektv.in/live/686/master.m3u8",
         "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8"
       ],
       "category": "News",
@@ -5034,8 +5049,8 @@
       "name": "Live Times",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://mumt01.tangotv.in/O5aw8Zn3LIVETIMES/index.m3u8",
-        "https://stream.ottlive.co.in/livetimetv/index.m3u8"
+        "https://stream.ottlive.co.in/livetimetv/index.m3u8",
+        "https://mumt01.tangotv.in/O5aw8Zn3LIVETIMES/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5045,6 +5060,8 @@
       "name": "News Live",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NewsLive.in.png",
       "streamUrls": [
+        "https://cdn.pishow.tv/ott/live/10011/master.m3u8",
+        "https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8",
         "https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8"
       ],
       "category": "News",
@@ -5056,7 +5073,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NewsDaily24.in.png",
       "streamUrls": [
         "https://cdn.pishow.tv/ott/live/10009/master.m3u8",
-        "https://mumt01.tangotv.in/O5aw8Zn3NEWSDAILY24/index.m3u8"
+        "https://mumt01.tangotv.in/O5aw8Zn3NEWSDAILY24/index.m3u8",
+        "https://fta.ektv.in/live/316/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5126,7 +5144,8 @@
       "name": "Asian News",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://stream.ottlive.co.in/asiannews/index.m3u8"
+        "https://stream.ottlive.co.in/asiannews/index.m3u8",
+        "https://fta.ektv.in/live/449/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5136,7 +5155,9 @@
       "name": "BIG TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/BIGTV.in.png",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/1059/master.m3u8"
+        "https://yuppnimresmum.akamaized.net/120723/smil:bigtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+        "https://cdn.pishow.tv/ott/live/1059/master.m3u8",
+        "https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5146,7 +5167,9 @@
       "name": "HMTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/HMTV.in.png",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/280/master.m3u8"
+        "https://yuppnimresmum.akamaized.net/28072023/smil:hmtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+        "https://cdn.pishow.tv/ott/live/280/master.m3u8",
+        "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5156,7 +5179,9 @@
       "name": "News India 24x7",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NewsIndia24x7.in.png",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/273/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/273/master.m3u8",
+        "https://fta.ektv.in/live/453/master.m3u8",
+        "https://samitaorigin.tangotv.in/NEWSINDIA24X7/SAMITAORIGIN/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5176,6 +5201,7 @@
       "name": "TV27 News",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nick_Jr._logo_2023.svg/330px-Nick_Jr._logo_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
+        "https://stream.ottlive.co.in/tv27/index.m3u8",
         "https://mumt04.tangotv.in/m18aqlK4TV27/index.m3u8"
       ],
       "category": "News",
@@ -5196,7 +5222,8 @@
       "name": "TV45",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://server.livelegitpro.in/bnews24/bnews24/video.m3u8"
+        "https://server.livelegitpro.in/bnews24/bnews24/video.m3u8",
+        "https://stream.ottlive.co.in/tv45/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5216,6 +5243,7 @@
       "name": "Top News Marathi",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
+        "https://stream.ottlive.co.in/topnewsmarathi/index.m3u8",
         "https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8"
       ],
       "category": "News",
@@ -5224,7 +5252,7 @@
     {
       "id": "FlashHaberTV.tr",
       "name": "Flash Haber TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/WCPO_9_%282020%2C_with_2021_ABC_logo%29.svg/330px-WCPO_9_%282020%2C_with_2021_ABC_logo%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=flashhabertv.com",
       "streamUrls": [
         "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
       ],
@@ -5296,7 +5324,8 @@
       "name": "News Marathi 24x7",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8"
+        "https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8",
+        "https://stream.ottlive.co.in/newsmarathi/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5306,6 +5335,8 @@
       "name": "News State MP & CHG",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NewsStateMPCHG.in.png",
       "streamUrls": [
+        "https://fta.ektv.in/live/305/master.m3u8",
+        "https://prasarbharti-nn.vidgyor.com/nntv/nnmp/index.m3u8",
         "https://jmp2.uk/stvp-IN4000012ML"
       ],
       "category": "News",
@@ -5316,6 +5347,8 @@
       "name": "News State Punjab Haryana Himachal",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=newsnationtv.com",
       "streamUrls": [
+        "https://fta.ektv.in/live/732/master.m3u8",
+        "https://prasarbharti-nn.vidgyor.com/nntv/nnpunj/index.m3u8",
         "https://jmp2.uk/stvp-IN300083R1"
       ],
       "category": "News",
@@ -5326,6 +5359,8 @@
       "name": "News State UP & UK",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NewsStateUPUK.in.png",
       "streamUrls": [
+        "https://fta.ektv.in/live/302/master.m3u8",
+        "https://prasarbharti-nn.vidgyor.com/nntv/nnup/index.m3u8",
         "https://jmp2.uk/stvp-IN3000846P"
       ],
       "category": "News",
@@ -5357,7 +5392,8 @@
       "name": "Chardikla Gurbaani TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ChardiklaGurbaaniTV.in.png",
       "streamUrls": [
-        "https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8"
+        "https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8",
+        "https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5367,7 +5403,8 @@
       "name": "Chardikla Time TV North America",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ChardiklaTimeTVNorthAmerica.in.png",
       "streamUrls": [
-        "https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8"
+        "https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8",
+        "https://chardiklatimestvna.akamaized.net/chardiklatimetvna/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5458,7 +5495,7 @@
     {
       "id": "NewsLeader.in",
       "name": "News Leader",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/OneNewsPH_logo.svg/330px-OneNewsPH_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=newsleaderlive.com",
       "streamUrls": [
         "https://stream.ottlive.co.in/newsleader/index.m3u8"
       ],
@@ -5520,7 +5557,7 @@
       "name": "Al Mashhad",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlMashhad.ae.png",
       "streamUrls": [
-        "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appversion=[APP_VERSION]&ads.devicemodel=[DEVICE_MODEL]&ads.lat=[LMT]&ads.bundleid=[APP_BUNDLE]&ads.donotsell=[DNS]&ads.ifa=[IFA]&ads.targetad=[TARGETAD_ALLOWED]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicetype=[DEVICE_TYPE]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.appname=[APP_NAME]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.givn=[NONCE]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&ads.coppa=0&ads.ic=[IC]&ads.network_name=[networkname]"
+        "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]"
       ],
       "category": "News",
       "languages": []
@@ -5570,8 +5607,8 @@
       "name": "Dongguan Comprehensive News Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/DongguanComprehensiveNewsChannel.cn.png",
       "streamUrls": [
-        "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
-        "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
+        "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+        "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5774,8 +5811,10 @@
     {
       "id": "BSTV.in",
       "name": "BSTV",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=bstvnews.com",
       "streamUrls": [
+        "https://zkpywwqbybeg-hls-live.5centscdn.com/bstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+        "https://mumt07.tangotv.in/zHjX9OFlBSTV/index.m3u8",
         "https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8"
       ],
       "category": "News",
@@ -5916,7 +5955,9 @@
       "name": "NDTV",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/315/master.m3u8"
+        "https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8",
+        "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8",
+        "https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5936,6 +5977,8 @@
       "name": "DNN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/DNN.in.png",
       "streamUrls": [
+        "https://stream.ottlive.co.in/dnnnews/index.m3u8",
+        "https://fta.ektv.in/live/592/master.m3u8",
         "https://samitaorigin.tangotv.in/DNN/SAMITAORIGIN/index.m3u8"
       ],
       "category": "News",
@@ -5994,9 +6037,11 @@
     {
       "id": "NewsMalayalam24x7.in",
       "name": "News Malayalam 24x7",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=newsmalayalam.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/News-Malayalam-24x7logo.jpg/330px-News-Malayalam-24x7logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "https://cdn.pishow.tv/ott/live/1629/master.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1629/master.m3u8",
+        "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6046,7 +6091,8 @@
       "name": "TV7 National",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://stream.ottlive.co.in/tv7national/index.m3u8"
+        "https://stream.ottlive.co.in/tv7national/index.m3u8",
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/05ceedc9-7ebd-4417-ba99-654f805a6b9a/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6169,7 +6215,8 @@
       "name": "Media9",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://media9news.akamaized.net/media9/hls/media9tv.m3u8"
+        "https://media9news.akamaized.net/media9/hls/media9tv.m3u8",
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6199,8 +6246,8 @@
       "name": "The Unmute",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
-        "https://unmute.akamaized.net/unmute/index.m3u8",
-        "https://stream.ottlive.co.in/unmute/index.m3u8"
+        "https://stream.ottlive.co.in/unmute/index.m3u8",
+        "https://unmute.akamaized.net/unmute/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6230,6 +6277,7 @@
       "name": "Karnataka News Beat",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
+        "https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8",
         "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d0f1a078-3293-4f87-80ac-34cff3279b0d/index.m3u8"
       ],
       "category": "News",
@@ -6423,8 +6471,8 @@
       "name": "HNN 24x7",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/HNN24x7.in.png",
       "streamUrls": [
-        "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8",
-        "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8"
+        "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
+        "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6701,16 +6749,6 @@
       "languages": []
     },
     {
-      "id": "ME24Tamil.in",
-      "name": "ME24 Tamil",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "RepublikaNewsTV.ro",
       "name": "RepublikaNews TV",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=republikanews.ro",
@@ -6807,6 +6845,26 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/TelevisiondelEste.do.png",
       "streamUrls": [
         "https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8"
+      ],
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "BotflixNewsNetwork.us",
+      "name": "Botflix News Network",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=botflix.tv",
+      "streamUrls": [
+        "https://hls.botflix.tv/bnn/index.m3u8"
+      ],
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "PTV.ua",
+      "name": "PTV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/PTV.ua.png",
+      "streamUrls": [
+        "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8"
       ],
       "category": "News",
       "languages": []
