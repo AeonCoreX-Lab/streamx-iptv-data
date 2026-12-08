@@ -37,9 +37,9 @@
       "name": "Asharq News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AsharqNews.sa.png",
       "streamUrls": [
-        "https://live-news.asharq.com/asharq.m3u8",
         "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8",
-        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd"
+        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd",
+        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8"
       ],
       "category": "Business",
       "languages": []
@@ -80,7 +80,8 @@
       "name": "Bloomberg HT",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/BloombergHT.tr.png",
       "streamUrls": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
+        "http://193.123.61.120:3000/kanal/bloomberght"
       ],
       "category": "Business",
       "languages": []
@@ -114,7 +115,6 @@
       "name": "Bloomberg TV Mongolia",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/BloombergTVMongolia.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8",
         "https://cdn4.skygo.mn/live/disk1/BloombergMon/DASH-FTA/BloombergMon.mpd"
       ],
       "category": "Business",
@@ -135,7 +135,6 @@
       "name": "CGTN Global Biz",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CGTNGlobalBiz.cn.png",
       "streamUrls": [
-        "https://amg01314-amg01314c6-distrotv-us-10220.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnglobalbiz-distrotvus/playlist.m3u8",
         "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8"
       ],
       "category": "Business",
@@ -250,8 +249,9 @@
       "name": "NDTV Profit",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/NDTVProfit.in.png",
       "streamUrls": [
-        "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
-        "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8"
+        "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8",
+        "https://cdn.pishow.tv/ott/live/1287/master.m3u8",
+        "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8"
       ],
       "category": "Business",
       "languages": []
@@ -306,8 +306,9 @@
       "name": "Zee Business",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/ZeeBusiness.in.png",
       "streamUrls": [
-        "https://dwby15d04agvq.cloudfront.net/index_1.m3u8",
-        "https://dwby15d04agvq.cloudfront.net/index_5.m3u8"
+        "https://dwby15d04agvq.cloudfront.net/index_5.m3u8",
+        "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8",
+        "https://dwby15d04agvq.cloudfront.net/index_1.m3u8"
       ],
       "category": "Business",
       "languages": []
@@ -337,7 +338,8 @@
       "name": "Tevex",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/Tevex.cl.png",
       "streamUrls": [
-        "https://v4.tustreaming.cl/tevexinter/index.m3u8"
+        "https://v4.tustreaming.cl/tevexinter/index.m3u8",
+        "https://v2.tustreaming.cl/tevex/index.m3u8"
       ],
       "country": "CL",
       "category": "Business",
@@ -470,8 +472,8 @@
       "name": "JOB TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/JOBTV.ro.png",
       "streamUrls": [
-        "https://jobtvserver.eu/hls/stream_src/index.m3u8",
-        "https://jobtvserver.eu/hls/stream.m3u8"
+        "https://jobtvserver.eu/hls/stream.m3u8",
+        "https://jobtvserver.eu/hls/stream_src/index.m3u8"
       ],
       "country": "RO",
       "category": "Business",
@@ -509,5 +511,5 @@
     }
   ],
   "count": 48,
-  "generated_at": "2026-12-08T09:56:05.761000"
+  "generated_at": "2026-12-08T23:08:45.728851"
 }
