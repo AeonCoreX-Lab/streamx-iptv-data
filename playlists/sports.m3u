@@ -69,8 +69,6 @@ https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/om/OmanSportsTV.om.png" group-title="Sports [FHD]",Oman Sports TV [FHD]
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="OvacionTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/OvacionTV.pe.png" group-title="Sports [FHD]",Ovacion TV [FHD]
-http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PGATour.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/PGATour.us.png" group-title="Sports [FHD]",PGA Tour [FHD]
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaFight.fr" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=persianagroup.tv" group-title="Sports",Persiana Fight
@@ -353,6 +351,8 @@ https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium3.pe" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Sports [FHD]",Bicolor+ Premium 3 [FHD]
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ge/SetantaSportsPlusGeorgia.ge.png" group-title="Sports [FHD]",Setanta Sports+ Georgia [FHD]
+http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVPSport.pl.png" group-title="Sports",TVP Sport
 rtsp://213.189.46.75/wmt-14963-1.sdp
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=antenaplay.ro" group-title="Sports [HD]",NBA AntenaPlay [HD]
@@ -425,7 +425,7 @@ http://38.250.174.39:8199/play/a03i/index.m3u8
 http://38.250.174.39:8199/play/a01a/index.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/FUTV.cr.png" group-title="Sports",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="EuropeanRacingChannel.uk" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Sports",European Racing Channel
+#EXTINF:-1 tvg-id="EuropeanRacingChannel.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/330px-History_%282021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Sports",European Racing Channel
 http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0
 #EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/beINSportsEnglish1.qa.png" group-title="Sports [SD]",beIN Sports English 1 [SD]
 http://27.124.71.27/beIN_Sports_1/index.m3u8
@@ -433,11 +433,21 @@ http://27.124.71.27/beIN_Sports_1/index.m3u8
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsEnglish3.qa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/beINSportsEnglish3.qa.png" group-title="Sports [SD]",beIN Sports English 3 [SD]
 http://27.124.71.27/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/330px-TBS_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Sports",NHL AntenaPlay
+https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport1.ro.png" group-title="Sports",Digi Sport 1
+http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport2.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport2.ro.png" group-title="Sports",Digi Sport 2
+http://92.83.151.161:8808/play/a046/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport4.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport4.ro.png" group-title="Sports",Digi Sport 4
+http://92.83.151.161:8808/play/a04d/index.m3u8
+#EXTINF:-1 tvg-id="WSport.za" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/za/WSport.za.png" group-title="Sports",W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
+#EXTINF:-1 tvg-id="OvacionTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/OvacionTV.pe.png" group-title="Sports [FHD]",Ovacion TV [FHD]
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Oneplay_2026_Logo_SocialMedia_1x1.jpg/330px-Oneplay_2026_Logo_SocialMedia_1x1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Sports",Voyo Sport 1
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Oneplay_2026_Logo_SocialMedia_1x1.jpg/330px-Oneplay_2026_Logo_SocialMedia_1x1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Sports [FHD]",Voyo Events [FHD]
 http://89.45.22.101:8011/play/a002/index.m3u8
-#EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ge/SetantaSportsPlusGeorgia.ge.png" group-title="Sports [FHD]",Setanta Sports+ Georgia [FHD]
-http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport3.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport3.ro.png" group-title="Sports",Digi Sport 3
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
+http://92.83.151.161:8808/play/a048/index.m3u8
