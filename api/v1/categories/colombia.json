@@ -129,9 +129,9 @@
       "name": "RCN Mas",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/RCNMas.co.png",
       "streamUrls": [
-        "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8",
-        "http://45.224.96.220:18000/play/a098/index.m3u8",
-        "https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8"
+        "https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8",
+        "https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8",
+        "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8"
       ],
       "category": "Colombia",
       "languages": []
@@ -254,9 +254,9 @@
       "name": "Canal RCN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/CanalRCN.co.png",
       "streamUrls": [
-        "http://181.205.130.194:4000/play/a0dl",
         "http://38.134.250.110:8000/play/a00i/index.m3u8",
-        "http://138.121.15.230:9002/RCN/index.m3u8"
+        "http://181.78.79.131:8000/play/a0sc",
+        "http://181.205.130.194:4000/play/a0dl"
       ],
       "category": "Colombia",
       "languages": []
@@ -268,7 +268,7 @@
       "streamUrls": [
         "http://45.166.93.156:9999/play/a0f5/index.m3u8",
         "http://38.211.118.56:50002/play/a0gq/index.m3u8",
-        "http://45.188.229.33:8000/play/a1iq/index.m3u8"
+        "http://45.188.229.33:8000/play/a0vh/index.m3u8"
       ],
       "category": "Colombia",
       "languages": []
@@ -299,9 +299,9 @@
       "name": "NTN24",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/NTN24.co.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a227/index.m3u8",
         "http://181.78.8.199:8000/play/a0a6/index.m3u8",
-        "http://181.224.200.5:2277/play/a026/index.m3u8"
+        "http://181.224.200.5:2277/play/a026/index.m3u8",
+        "http://186.33.57.100:8000/play/a227/index.m3u8"
       ],
       "category": "Colombia",
       "languages": []
@@ -323,8 +323,8 @@
       "name": "RCN Novelas",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/RCNNovelas.co.png",
       "streamUrls": [
-        "http://45.171.64.30:8800/play/a01z",
         "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
+        "http://45.171.64.30:8800/play/a01z",
         "http://181.78.8.199:8000/play/a0a7/index.m3u8"
       ],
       "category": "Colombia",
@@ -482,8 +482,8 @@
       "name": "Cablenoticias",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/Cablenoticias.co.png",
       "streamUrls": [
-        "http://181.78.211.244:8005/play/a09u/index.m3u8",
-        "http://186.33.57.100:8000/play/a27o/index.m3u8"
+        "http://186.33.57.100:8000/play/a27o/index.m3u8",
+        "http://181.78.211.244:8005/play/a09u/index.m3u8"
       ],
       "category": "Colombia",
       "languages": []
@@ -493,8 +493,8 @@
       "name": "Teleislas",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/Teleislas.co.png",
       "streamUrls": [
-        "http://181.78.211.244:8005/play/a08d/index.m3u8",
-        "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8"
+        "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8",
+        "http://181.78.211.244:8005/play/a08d/index.m3u8"
       ],
       "country": "CO",
       "category": "Colombia",
@@ -815,8 +815,108 @@
       ],
       "category": "Colombia",
       "languages": []
+    },
+    {
+      "id": "Canal55TelemoriscoTV.co",
+      "name": "Canal 55 Telemorisco TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/Canal55TelemoriscoTV.co.png",
+      "streamUrls": [
+        "https://canal.mediaserver.com.co/live/telemorisco.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasTVClassic.co",
+      "name": "Memorias TV Classic",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasTVClassic.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a050/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasTVFilm.co",
+      "name": "Memorias TV Film",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasTVFilm.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a052/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasTVSeries.co",
+      "name": "Memorias TV Series",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasTVSeries.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a053/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasTVToons.co",
+      "name": "Memorias TV Toons",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasTVToons.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a054/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasTVTropical.co",
+      "name": "Memorias TV Tropical",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasTVTropical.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a055/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "MemoriasdelCorazon.co",
+      "name": "Memorias del Corazon",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MemoriasdelCorazon.co.png",
+      "streamUrls": [
+        "http://190.60.41.52:25000/play/a051/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "Radionica.co",
+      "name": "Radionica",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/Radionica.co.png",
+      "streamUrls": [
+        "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "TDIColombia.co",
+      "name": "TDI Colombia",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/TDIColombia.co.png",
+      "streamUrls": [
+        "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
+    },
+    {
+      "id": "TVIpiales.co",
+      "name": "TV Ipiales",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/TVIpiales.co.png",
+      "streamUrls": [
+        "https://server.asilivehd.com/live/tvipiale.m3u8"
+      ],
+      "category": "Colombia",
+      "languages": []
     }
   ],
-  "count": 77,
-  "generated_at": "2026-12-10T19:15:09.337975"
+  "count": 87,
+  "generated_at": "2026-12-11T09:59:01.688523"
 }
