@@ -156,9 +156,9 @@
       "name": "TOP Barca",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TOPBarca.pl.png",
       "streamUrls": [
+        "https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8",
         "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
-        "https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8"
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -269,8 +269,8 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "http://92.114.85.87:8008/play/a008/index.m3u8",
-        "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
-        "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8"
+        "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+        "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -281,8 +281,8 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "http://92.114.85.87:8018/play/a009/index.m3u8",
-        "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
-        "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
+        "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8",
+        "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -292,8 +292,8 @@
       "name": "FILMBOX+ Hits",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "http://92.114.85.87:8008/play/a00a/index.m3u8",
         "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
+        "http://92.114.85.87:8008/play/a00a/index.m3u8",
         "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8"
       ],
       "category": "Poland",
@@ -304,8 +304,8 @@
       "name": "FILMBOX+ Love & Crime",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
         "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
+        "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
         "http://213.91.179.28:8000/play/a066"
       ],
       "category": "Poland",
@@ -349,8 +349,8 @@
       "name": "Twoja.TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TwojaTV.pl.png",
       "streamUrls": [
-        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8",
-        "https://stream.twoja.tv/ttv_hls/live.m3u8"
+        "https://stream.twoja.tv/ttv_hls/live.m3u8",
+        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
@@ -529,8 +529,8 @@
       "name": "4 Fun Kids",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/4FunKids.pl.png",
       "streamUrls": [
-        "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-        "https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8"
+        "https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8",
+        "https://stream.4fun.tv:8889/hls/4fk.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
@@ -708,19 +708,6 @@
       "languages": []
     },
     {
-      "id": "BTBInfo.pl",
-      "name": "BTB Info",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/BTBInfo.pl.png",
-      "streamUrls": [
-        "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8",
-        "https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8",
-        "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8"
-      ],
-      "country": "PL",
-      "category": "Poland",
-      "languages": []
-    },
-    {
       "id": "HBO2.pl",
       "name": "HBO 2",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/HBO2.pl.png",
@@ -803,7 +790,8 @@
       "name": "TVN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVN.pl.png",
       "streamUrls": [
-        "http://91.226.96.110:5555/tvn/index.m3u8"
+        "http://91.226.96.110:5555/tvn/index.m3u8",
+        "https://bingbang.kotmiuaczek.workers.dev/?id=3342"
       ],
       "category": "Poland",
       "languages": []
@@ -858,26 +846,6 @@
         "http://46.149.222.219:18002/tvp2hd"
       ],
       "country": "PL",
-      "category": "Poland",
-      "languages": []
-    },
-    {
-      "id": "DiscoveryChannel.pl",
-      "name": "Discovery Channel",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/DiscoveryChannel.pl.png",
-      "streamUrls": [
-        "http://46.149.222.219:18002/discoverychannel"
-      ],
-      "category": "Poland",
-      "languages": []
-    },
-    {
-      "id": "MTV.pl",
-      "name": "MTV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/MTV.pl.png",
-      "streamUrls": [
-        "http://46.149.222.219:18002/mtvpolskahd"
-      ],
       "category": "Poland",
       "languages": []
     },
