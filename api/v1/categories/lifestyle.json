@@ -1114,7 +1114,7 @@
       "streamUrls": [
         "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
         "https://jmp2.uk/plu-69b16e2b65c1df7564fc750b.m3u8",
-        "https://jmp2.uk/plu-69b1489b5828e7c242d83064.m3u8"
+        "https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1134,8 +1134,8 @@
       "name": "TJC",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/TJC.uk.png",
       "streamUrls": [
-        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8",
-        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
+        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1665,8 +1665,8 @@
       "name": "Chefi.ro",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=chefi.ro",
       "streamUrls": [
-        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8",
-        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1757,9 +1757,9 @@
       "name": "Pluto TV Motor",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8",
+        "https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8",
         "https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8",
-        "https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8"
+        "https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8"
       ],
       "country": "SE",
       "category": "Lifestyle",
@@ -1831,8 +1831,8 @@
       "name": "Canal Motor",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/no/CanalMotor.no.png",
       "streamUrls": [
-        "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
-        "https://digicom.hls.iptvdc.com/motorstv/index.m3u8"
+        "https://digicom.hls.iptvdc.com/motorstv/index.m3u8",
+        "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8"
       ],
       "country": "NO",
       "category": "Lifestyle",
@@ -2315,21 +2315,12 @@
       "languages": []
     },
     {
-      "id": "HGTV.de",
-      "name": "HGTV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/HGTV.de.png",
-      "streamUrls": [
-        "http://46.244.99.71:8181/stream/18/index.m3u8"
-      ],
-      "category": "Lifestyle",
-      "languages": []
-    },
-    {
       "id": "FoodNetwork.ro",
       "name": "Food Network",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/FoodNetwork.ro.png",
       "streamUrls": [
-        "http://92.83.151.161:8808/play/a050/index.m3u8"
+        "http://92.83.151.161:8808/play/a050/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -2505,8 +2496,38 @@
       ],
       "category": "Lifestyle",
       "languages": []
+    },
+    {
+      "id": "Beautyz.il",
+      "name": "Beautyz",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "ExtraProNews.gr",
+      "name": "Extra ProNews",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gr/ExtraProNews.gr.png",
+      "streamUrls": [
+        "http://62.1.176.18:8888/extra/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "Fatafeat.ae",
+      "name": "Fatafeat",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Fatafeat.ae.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
     }
   ],
-  "count": 242,
-  "generated_at": "2026-12-12T23:42:31.546300"
+  "count": 244,
+  "generated_at": "2026-12-13T11:48:39.586293"
 }

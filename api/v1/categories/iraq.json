@@ -223,8 +223,8 @@
       "name": "Zagros TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/ZagrosTV.iq.png",
       "streamUrls": [
-        "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8",
-        "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8"
+        "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8",
+        "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8"
       ],
       "category": "Iraq",
       "languages": []
@@ -316,7 +316,6 @@
       "name": "AVA Media",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ava.news",
       "streamUrls": [
-        "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
         "https://ava002.xyz/upload/images/1080.m3u8"
       ],
       "category": "Iraq",
@@ -397,6 +396,7 @@
       "name": "Samarra TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/SamarraTV.iq.png",
       "streamUrls": [
+        "https://samarra.tv/proxy.php/hls/main3/playlist.m3u8",
         "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8"
       ],
       "country": "IQ",
@@ -432,18 +432,8 @@
       ],
       "category": "Iraq",
       "languages": []
-    },
-    {
-      "id": "Mixkurdy.iq",
-      "name": "Mixkurdy",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/Mixkurdy.iq.png",
-      "streamUrls": [
-        "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8"
-      ],
-      "category": "Iraq",
-      "languages": []
     }
   ],
-  "count": 43,
-  "generated_at": "2026-12-12T23:42:31.151303"
+  "count": 42,
+  "generated_at": "2026-12-13T11:48:39.186058"
 }
