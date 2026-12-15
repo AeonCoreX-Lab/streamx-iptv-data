@@ -149,7 +149,7 @@
       "streamUrls": [
         "http://190.14.10.19:16000/play/a02d/index.m3u8",
         "http://181.78.14.26:4000/play/a073/index.m3u8",
-        "http://45.185.163.75:8000/play/a016/index.m3u8"
+        "http://190.93.224.42/DISNEY-JR/index.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -331,8 +331,8 @@
       "name": "Cosmos Tv",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CosmosTv.ar.png",
       "streamUrls": [
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -342,9 +342,9 @@
       "name": "El Gourmet",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ElGourmet.ar.png",
       "streamUrls": [
+        "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
         "http://190.61.101.11:7050/play/a09s/index.m3u8?hls",
-        "http://138.121.15.230:9002/EL-GOURMET/index.m3u8",
-        "http://38.250.174.39:8199/play/a01e/index.m3u8"
+        "http://138.121.15.230:9002/EL-GOURMET/index.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -372,7 +372,7 @@
     {
       "id": "TVCanal72.ar",
       "name": "TV Canal 72",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=tvcanal72.com.ar",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Canal_7_Argentina.JPG/330px-Canal_7_Argentina.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8"
       ],
@@ -432,7 +432,7 @@
     {
       "id": "La100.ar",
       "name": "La 100",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/330px-Logo_M6_%282020%2C_fond_clair%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=la100.cienradios.com",
       "streamUrls": [
         "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8"
       ],
@@ -452,7 +452,7 @@
     {
       "id": "Retroclub.ar",
       "name": "Retroclub",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=retroclub.xyz",
       "streamUrls": [
         "https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8"
       ],
@@ -588,8 +588,8 @@
       "name": "5tv",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/5tv.ar.png",
       "streamUrls": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
-        "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8"
+        "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
       ],
       "country": "AR",
       "category": "Argentina",
@@ -602,7 +602,7 @@
       "streamUrls": [
         "http://200.115.120.1:8000/play/ca091/index.m3u8",
         "http://45.70.168.162:1503/play/a02a/index.m3u8",
-        "http://186.148.196.100:8000/play/a00d"
+        "http://38.250.174.39:8199/play/a03l/index.m3u8"
       ],
       "category": "Argentina",
       "languages": []
@@ -836,16 +836,6 @@
       "languages": []
     },
     {
-      "id": "RadioYguazuTV.ar",
-      "name": "Radio Yguazu TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/RadioYguazuTV.ar.png",
-      "streamUrls": [
-        "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8"
-      ],
-      "category": "Argentina",
-      "languages": []
-    },
-    {
       "id": "ElNueve.ar",
       "name": "El Nueve",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ElNueve.ar.png",
@@ -979,14 +969,24 @@
     {
       "id": "CNMNoticias.ar",
       "name": "CNM Noticias",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=centraldenoticiasmadariaga.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
+      ],
+      "category": "Argentina",
+      "languages": []
+    },
+    {
+      "id": "Canal99Miramar.ar",
+      "name": "Canal 99 Miramar",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal99Miramar.ar.png",
+      "streamUrls": [
+        "https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8"
       ],
       "category": "Argentina",
       "languages": []
     }
   ],
   "count": 96,
-  "generated_at": "2026-12-14T20:26:30.247972"
+  "generated_at": "2026-12-15T18:27:22.730656"
 }
