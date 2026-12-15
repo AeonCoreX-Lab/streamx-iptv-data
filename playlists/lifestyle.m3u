@@ -131,6 +131,8 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3
 https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
 #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/KaufBeiTV.de.png" group-title="Lifestyle [SD]",KaufBei TV [SD]
 https://elephant.t62a.com/hls/8103/index.m3u8
+#EXTINF:-1 tvg-id="LSTV.la" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/la/LSTV.la.png" group-title="Lifestyle [HD]",LS TV [HD]
+https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="LaoThaiTV.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/LaoThaiTV.us.png" group-title="Lifestyle [HD]",Lao-Thai TV [HD]
 https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Leomax24.ru" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/Leomax24.ru.png" group-title="Lifestyle [FHD]",Leomax 24 [FHD]
@@ -293,8 +295,6 @@ https://live.salira.tv/p/3870/hybrid/play.m3u8
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="FortunaTV.tr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/FortunaTV.tr.png" group-title="Lifestyle [FHD]",Fortuna TV [FHD]
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/GuangxiVarietyTravelChannel.cn.png" group-title="Lifestyle",Guangxi Variety & Travel Channel
-http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="MasterChefsAcademyTV.uk" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Lifestyle",Master Chefs Academy TV
 https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
 #EXTINF:-1 tvg-id="FierroaFondoTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/Ale_Fantino.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" group-title="Lifestyle",Fierro a Fondo TV
@@ -334,13 +334,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="TopGear.uk" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/TopGear.uk.png" group-title="Lifestyle",Top Gear
 https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMotor.se" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Lifestyle",Pluto TV Motor
-https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8
-#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/CanalPlusKuchnia.pl.png" group-title="Lifestyle",Canal+ Kuchnia
-http://92.114.85.87:8019/play/a009/index.m3u8
+https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Lifestyle [FHD]",Discovery Turbo [FHD]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TravelChannel.pl.png" group-title="Lifestyle",Travel Channel
-http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=globalradio.lu" group-title="Lifestyle [HD]",Luxembourg Global Radio TV [HD]
 https://stream.globalradio.lu/lgr/index.m3u8
 #EXTINF:-1 tvg-id="TravelMix.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/TravelMix.ro.png" group-title="Lifestyle [HD]",Travel Mix [HD]
@@ -348,13 +344,15 @@ https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVEstilodeVida.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/PlutoTVEstilodeVida.us.png" group-title="Lifestyle",Pluto TV Estilo de Vida
 https://jmp2.uk/plu-5dcde0657444a40009cd2422.m3u8
 #EXTINF:-1 tvg-id="CanalMotor.no" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/no/CanalMotor.no.png" group-title="Lifestyle [SD]",Canal Motor [SD]
-https://digicom.hls.iptvdc.com/motorstv/index.m3u8
+https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 tvg-id="Boligkjopiblinde.se" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Lifestyle",Boligkjop i blinde
 https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 #EXTINF:-1 tvg-id="AntenaMonden.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/AntenaMonden.ro.png" group-title="Lifestyle [SD]",Antena Monden [SD]
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/HogarTV.co.png" group-title="Lifestyle",Hogar TV
 http://190.61.47.54:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-id="ONO2TV.vn" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/O2tvlogo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" group-title="Lifestyle [SD]",ON O2TV [SD]
+https://freem3u.xyz/api/live/play.m3u8?vid=136
 #EXTINF:-1 tvg-id="366TV.ua" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/366TV.ua.png" group-title="Lifestyle [HD]",36.6 TV [HD]
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/FashionBox.nl.png" group-title="Lifestyle",FashionBox
@@ -417,6 +415,8 @@ https://cdn.vegasplus.us/vegas/lac/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AyushNextCommunicationNetwork.in" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Lifestyle [SD]",Ayush Next Communication Network [SD]
 https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
+#EXTINF:-1 tvg-id="CanalGuapa.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" group-title="Lifestyle [FHD]",Canal Guapa [FHD]
+https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/FoodNetwork.us.png" group-title="Lifestyle [FHD]",Food Network [FHD]
 http://212.5.144.156:8080/foodnetwork/index.m3u8
 #EXTINF:-1 tvg-id="WIMNTV.pr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pr/WIMNTV.pr.png" group-title="Lifestyle [FHD]",WIMN-TV [FHD]
@@ -453,6 +453,8 @@ http://168.196.127.137:6001/play/a09v/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="DMAX.tr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/DMAX.tr.png" group-title="Lifestyle [FHD]",DMAX [FHD]
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=htvc.vn" group-title="Lifestyle [SD]",HTVC Travel and Life [SD]
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=ihypnosis.org.uk" group-title="Lifestyle [SD]",iHypnosis TV [SD]
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="ChefChampion.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ChefChampion.us.png" group-title="Lifestyle [HD]",Chef Champion [HD]
@@ -479,13 +481,9 @@ http://62.1.176.18:8888/extra/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="beINGourmet.qa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/beINGourmet.qa.png" group-title="Lifestyle [HD]",beIN Gourmet [HD]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
-#EXTINF:-1 tvg-id="LSTV.la" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/la/LSTV.la.png" group-title="Lifestyle [HD]",LS TV [HD]
-https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ONO2TV.vn" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=vtvcab.vn" group-title="Lifestyle [SD]",ON O2TV [SD]
-https://freem3u.xyz/api/live/play.m3u8?vid=136
-#EXTINF:-1 tvg-id="CanalGuapa.py" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=canalguapa.tv" group-title="Lifestyle [FHD]",Canal Guapa [FHD]
-https://guapa-live.argosworkspace.com/guapa/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/CanalPlusKuchnia.pl.png" group-title="Lifestyle",Canal+ Kuchnia
+http://92.114.85.87:8019/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TravelChannel.pl.png" group-title="Lifestyle",Travel Channel
+http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="Teletur.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Teletur.do.png" group-title="Lifestyle",Teletur
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=htvc.vn" group-title="Lifestyle [SD]",HTVC Travel and Life [SD]
-https://freem3u.xyz/api/live/play.m3u8?vid=133
