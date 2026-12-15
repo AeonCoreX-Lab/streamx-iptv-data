@@ -101,8 +101,8 @@
       "name": "BBC Earth",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
-        "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
         "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
+        "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
         "http://88.212.7.14/live/bbce_hun/index.m3u8"
       ],
       "category": "Informative",
@@ -1174,9 +1174,9 @@
       "name": "History Hit",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/HistoryHit.uk.png",
       "streamUrls": [
-        "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://lds-timeline-vizio.amagi.tv/playlist.m3u8",
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8"
+        "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1546,7 +1546,7 @@
     {
       "id": "RChannel.th",
       "name": "R Channel",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=r-channel.net",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/330px-2024_Disney_Channel_text_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "http://180.180.243.239/streams/3/hls"
       ],
@@ -1658,8 +1658,8 @@
       "name": "Pluto TV Verdenskrigene",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8",
-        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8"
+        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8",
+        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8"
       ],
       "country": "SE",
       "category": "Informative",
@@ -2237,8 +2237,8 @@
       "name": "wedotv Big Stories",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
       "streamUrls": [
-        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8",
-        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": []
@@ -2349,6 +2349,57 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/UCSGTV.ec.png",
       "streamUrls": [
         "https://webcato.laouy.win/canal/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "History.br",
+      "name": "History",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/History.br.png",
+      "streamUrls": [
+        "http://170.83.16.50/HISTORY/index.m3u8",
+        "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "InvestigationDiscovery.br",
+      "name": "Investigation Discovery",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/InvestigationDiscovery.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "InvestigationDiscoveryEurope.us",
+      "name": "Investigation Discovery Europe",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/InvestigationDiscoveryEurope.us.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "NationalGeographicMiddleEast.uk",
+      "name": "National Geographic Middle East",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/NationalGeographicMiddleEast.uk.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "NationalGeographicWildMiddleEast.uk",
+      "name": "National Geographic Wild Middle East",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/NationalGeographicWildMiddleEast.uk.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8"
       ],
       "category": "Informative",
       "languages": []

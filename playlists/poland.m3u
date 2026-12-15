@@ -79,8 +79,6 @@ http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
 http://92.5.166.217:3000/direct/4044346484
 #EXTINF:-1 tvg-id="TelewizjaiTTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TelewizjaiTTV.pl.png" group-title="Poland [FHD]",Telewizja iTTV [FHD]
 https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/DisneyXD.pl.png" group-title="Poland [SD]",Disney XD [SD]
-http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/4FunKids.pl.png" group-title="Poland [SD]",4 Fun Kids [SD]
 https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 #EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVPPolonia.pl.png" group-title="Poland [SD]",TVP Polonia [SD]
@@ -97,6 +95,8 @@ https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
 http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVPSport.pl.png" group-title="Poland",TVP Sport
 rtsp://213.189.46.75/wmt-14963-1.sdp
+#EXTINF:-1 tvg-id="PolsatX.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/PolsatX.pl.png" group-title="Poland",Polsat X
+https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-id="TVN.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVN.pl.png" group-title="Poland [HD]",TVN [HD]
 http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:-1 tvg-id="NewTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/NewTV.pl.png" group-title="Poland [FHD]",NewTV [FHD]
@@ -127,24 +127,8 @@ https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285c
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/DisneyJunior.pl.png" group-title="Poland",Disney Junior
 http://111.88.7.92:8000/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="Fox.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/Fox.pl.png" group-title="Poland [FHD]",Fox [FHD]
-http://92.114.85.87:8015/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="4FunDance.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/4FunDance.pl.png" group-title="Poland",4 Fun Dance
-http://92.114.85.87:8018/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="FokusTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/FokusTV.pl.png" group-title="Poland",Fokus TV
-http://92.114.85.87:8018/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="PolsatMusic.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/PolsatMusic.pl.png" group-title="Poland",Polsat Music
-http://92.114.85.87:8001/play/a00z/index.m3u8
-#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/SuperPolsat.pl.png" group-title="Poland",Super Polsat
-http://92.114.85.87:8004/play/a00c/index.m3u8
-#EXTINF:-1 tvg-id="VOXMusicTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/VOXMusicTV.pl.png" group-title="Poland",VOX Music TV
-http://92.114.85.87:8016/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="EskaTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/EskaTV.pl.png" group-title="Poland [HD]",Eska TV [HD]
-http://92.114.85.87:8018/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/EskaTVExtra.pl.png" group-title="Poland [HD]",Eska TV Extra [HD]
-http://92.114.85.87:8016/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports1.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ElevenSports1.pl.png" group-title="Poland",Eleven Sports 1
-http://92.114.85.87:8002/play/a00e/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/DisneyXD.pl.png" group-title="Poland [SD]",Disney XD [SD]
+http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 tvg-id="AXNBlack.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/AXNBlack.pl.png" group-title="Poland",AXN Black
 http://92.114.85.87:8014/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/AXNWhite.pl.png" group-title="Poland",AXN White
@@ -153,18 +137,8 @@ http://92.114.85.87:8014/play/a004/index.m3u8
 http://92.114.85.87:8019/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusDomo.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/CanalPlusDomo.pl.png" group-title="Poland",Canal+ Domo
 http://92.114.85.87:8019/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/CanalPlusKuchnia.pl.png" group-title="Poland",Canal+ Kuchnia
-http://92.114.85.87:8019/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports2.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ElevenSports2.pl.png" group-title="Poland",Eleven Sports 2
-http://92.114.85.87:8002/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports3.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ElevenSports3.pl.png" group-title="Poland",Eleven Sports 3
-http://92.114.85.87:8002/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports4.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ElevenSports4.pl.png" group-title="Poland",Eleven Sports 4
-http://92.114.85.87:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/NatGeoPeople.pl.png" group-title="Poland",Nat Geo People
 http://92.114.85.87:8016/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="NowaTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/NowaTV.pl.png" group-title="Poland",Nowa TV
-http://92.114.85.87:8001/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="RomanceTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/RomanceTV.pl.png" group-title="Poland",Romance TV
 http://92.114.85.87:8009/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="SciFi.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/SciFi.pl.png" group-title="Poland",Sci Fi
@@ -173,18 +147,6 @@ http://92.114.85.87:8003/play/a007/index.m3u8
 http://92.114.85.87:8001/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="SundanceTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/SundanceTV.pl.png" group-title="Poland",Sundance TV
 http://92.114.85.87:8003/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TeletoonPlus.pl.png" group-title="Poland",Teletoon+
-http://92.114.85.87:8009/play/a006/index.m3u8
-#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TravelChannel.pl.png" group-title="Poland",Travel Channel
-http://92.114.85.87:8011/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="PolsatX.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/PolsatX.pl.png" group-title="Poland",Polsat X
-https://bingbang.kotmiuaczek.workers.dev/?id=1594464
-#EXTINF:-1 tvg-id="AntenaHD.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/AntenaHD.pl.png" group-title="Poland",Antena HD
-http://92.114.85.87:8010/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="SzlagierTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/SzlagierTV.pl.png" group-title="Poland",Szlagier TV
-http://92.114.85.87:8010/play/a00l/index.m3u8
-#EXTINF:-1 tvg-id="TeenNick.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TeenNick.pl.png" group-title="Poland",TeenNick
-http://92.114.85.87:8010/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="ActiveFamily.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ActiveFamily.pl.png" group-title="Poland",Active Family
 http://92.114.85.87:8010/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="TVC.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVC.pl.png" group-title="Poland",TVC
