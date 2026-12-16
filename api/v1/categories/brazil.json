@@ -188,7 +188,8 @@
       "name": "Record",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/Record.br.png",
       "streamUrls": [
-        "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
+        "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+        "https://streaming.sattvgo.com.br/RECORD/playlist.m3u8"
       ],
       "category": "Brazil",
       "languages": []
@@ -528,7 +529,7 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/SBTNacional.br.png",
       "streamUrls": [
         "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
-        "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
+        "https://streaming.sattvgo.com.br/SBT_HD/playlist.m3u8",
         "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8"
       ],
       "category": "Brazil",
@@ -549,7 +550,8 @@
       "name": "ESPN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/ESPN.br.png",
       "streamUrls": [
-        "http://181.78.197.59:8000/play/a07z/index.m3u8"
+        "http://181.78.197.59:8000/play/a07z/index.m3u8",
+        "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
       ],
       "category": "Brazil",
       "languages": []
@@ -559,7 +561,8 @@
       "name": "ESPN 3",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/ESPN3.br.png",
       "streamUrls": [
-        "http://181.78.197.59:8000/play/a081/index.m3u8"
+        "http://181.78.197.59:8000/play/a081/index.m3u8",
+        "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
       ],
       "category": "Brazil",
       "languages": []
@@ -569,7 +572,8 @@
       "name": "ESPN 4",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/ESPN4.br.png",
       "streamUrls": [
-        "http://181.78.197.59:8000/play/a07n/index.m3u8"
+        "http://181.78.197.59:8000/play/a07n/index.m3u8",
+        "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
       ],
       "category": "Brazil",
       "languages": []
@@ -747,8 +751,8 @@
       "name": "VEJA+ TV",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=veja.abril.com.br",
       "streamUrls": [
-        "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
-        "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
+        "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
+        "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8"
       ],
       "category": "Brazil",
       "languages": []
@@ -797,7 +801,7 @@
     {
       "id": "MBCBrasilTV.br",
       "name": "MBC Brasil TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=mbcbrasil.tv.br",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/DM2025_Crystal_Palace_Transmitter_with_the_Croydon_transmitter_in_the_distance.jpg/330px-DM2025_Crystal_Palace_Transmitter_with_the_Croydon_transmitter_in_the_distance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://play.mbcbrasil.tv.br/playlist.m3u8"
       ],
@@ -1290,16 +1294,6 @@
       "languages": []
     },
     {
-      "id": "TooncastBrasil.br",
-      "name": "Tooncast Brasil",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
-      ],
-      "category": "Brazil",
-      "languages": []
-    },
-    {
       "id": "PrimerTV.br",
       "name": "Primer TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/PrimerTV.br.png",
@@ -1319,8 +1313,172 @@
       "country": "BR",
       "category": "Brazil",
       "languages": []
+    },
+    {
+      "id": "AXN.br",
+      "name": "AXN",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/AXN.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8"
+      ],
+      "country": "BR",
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "BandSports.br",
+      "name": "Band Sports",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/BandSports.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8"
+      ],
+      "country": "BR",
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "SonyChannel.br",
+      "name": "Sony Channel",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/SonyChannel.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8"
+      ],
+      "country": "BR",
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "History.br",
+      "name": "History",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/History.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+      ],
+      "country": "BR",
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "Cinemax.br",
+      "name": "Cinemax",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/Cinemax.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "DiscoveryTheater.br",
+      "name": "Discovery Theater",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/DiscoveryTheater.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBO.br",
+      "name": "HBO",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBO.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBO2.br",
+      "name": "HBO 2",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBO2.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBOFamily.br",
+      "name": "HBO Family",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBOFamily.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBOMundi.br",
+      "name": "HBO Mundi",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBOMundi.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBOPop.br",
+      "name": "HBO Pop",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBOPop.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBOSignature.br",
+      "name": "HBO Signature",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBOSignature.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "HBOPlus.br",
+      "name": "HBO+",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/HBOPlus.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "InvestigationDiscovery.br",
+      "name": "Investigation Discovery",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/InvestigationDiscovery.br.png",
+      "streamUrls": [
+        "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "TVBrusque.br",
+      "name": "TV Brusque",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/TVBrusque.br.png",
+      "streamUrls": [
+        "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
+    },
+    {
+      "id": "TVVicosa.br",
+      "name": "TV Vicosa",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/TVVicosa.br.png",
+      "streamUrls": [
+        "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
+      ],
+      "category": "Brazil",
+      "languages": []
     }
   ],
-  "count": 129,
-  "generated_at": "2026-12-15T18:27:22.592302"
+  "count": 144,
+  "generated_at": "2026-12-16T09:06:46.648674"
 }
