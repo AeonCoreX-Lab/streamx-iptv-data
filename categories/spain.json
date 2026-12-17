@@ -88,8 +88,8 @@
       "name": "Bon Dia TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/BonDiaTV.es.png",
       "streamUrls": [
-        "https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8",
-        "https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8"
+        "https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8",
+        "https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -222,7 +222,7 @@
       "streamUrls": [
         "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
         "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620",
-        "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8"
+        "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -333,8 +333,8 @@
       "name": "Esport3",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Esport3.es.png",
       "streamUrls": [
-        "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-        "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
+        "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+        "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -385,7 +385,8 @@
       "name": "La 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/La1.es.png",
       "streamUrls": [
-        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D"
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
+        "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -395,6 +396,7 @@
       "name": "La 1 Canarias",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/La1Canarias.es.png",
       "streamUrls": [
+        "https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8",
         "https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8"
       ],
       "category": "Spain",
@@ -405,6 +407,7 @@
       "name": "La 1 Catalunya",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/La1Catalunya.es.png",
       "streamUrls": [
+        "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
         "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8"
       ],
       "category": "Spain",
@@ -435,8 +438,8 @@
       "name": "Love The Planet",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/LoveThePlanet.es.png",
       "streamUrls": [
-        "https://amg01821-lovetv-amg01821c8-xumo-us-3443.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8"
+        "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8",
+        "https://amg01821-lovetv-amg01821c8-xumo-us-3443.playouts.now.amagi.tv/playlist.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -547,8 +550,8 @@
       "name": "Real Madrid TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/RealMadridTV.es.png",
       "streamUrls": [
-        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "http://90.163.85.113:8093/stream/26/index.m3u8"
+        "http://90.163.85.113:8093/stream/26/index.m3u8",
+        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -598,9 +601,9 @@
       "name": "TVE Internacional America",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/TVEInternacionalAmerica.es.png",
       "streamUrls": [
-        "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
+        "https://cdnbarinas.tvzamora.com/tve/index.m3u8",
         "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8",
-        "https://cdnbarinas.tvzamora.com/tve/index.m3u8"
+        "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a"
       ],
       "category": "Spain",
       "languages": []
@@ -621,9 +624,9 @@
       "name": "TVE Internacional Europe",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/TVEInternacionalEurope.es.png",
       "streamUrls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
         "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_576.m3u8",
-        "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8",
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8"
+        "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -675,8 +678,8 @@
       "name": "Television Canaria",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/TelevisionCanaria.es.png",
       "streamUrls": [
-        "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
-        "https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8"
+        "https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8",
+        "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -788,9 +791,9 @@
       "name": "AXN CEE",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/AXNCEE.es.png",
       "streamUrls": [
+        "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
         "http://88.212.15.50/live/axn_hun/index.m3u8",
-        "http://88.212.15.50/live/test_axn/playlist.m3u8",
-        "http://92.83.151.161:8808/play/a049/index.m3u8"
+        "http://88.212.15.50/live/test_axn/playlist.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -823,8 +826,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/RealMadridTVEnglish.es.png",
       "streamUrls": [
         "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8",
-        "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
-        "http://88.212.15.50/live/real_madrid_tv/index.m3u8"
+        "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
+        "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -835,8 +838,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/24Horas.es.png",
       "streamUrls": [
         "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
-        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8",
-        "https://ztnr.rtve.es/ztnr/1694255.m3u8"
+        "https://ztnr.rtve.es/ztnr/1694255.m3u8",
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -957,9 +960,9 @@
       "name": "7TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/7TV.es.png",
       "streamUrls": [
-        "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
         "https://especial7tv.gestec-video.com/hls/regional.m3u8",
-        "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8"
+        "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
+        "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -969,8 +972,8 @@
       "name": "Trece",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Trece.es.png",
       "streamUrls": [
-        "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
-        "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8"
+        "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
+        "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -1454,7 +1457,8 @@
       "name": "12tv Alicante",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=12tv.es",
       "streamUrls": [
-        "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8"
+        "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8",
+        "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8"
       ],
       "category": "Spain",
       "languages": []
@@ -1462,7 +1466,7 @@
     {
       "id": "AhoraTVTenerife.es",
       "name": "Ahora TV Tenerife",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ahoratelevision.es",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8"
       ],
@@ -1502,7 +1506,7 @@
     {
       "id": "Canal56Castellon.es",
       "name": "Canal 56 Castellon",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=canal56.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/ESC_1970_Map_2.svg/330px-ESC_1970_Map_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://videos.canal56.com/directe/stream/index.m3u8"
       ],
@@ -1562,7 +1566,7 @@
     {
       "id": "SalTelevisionCadiz.es",
       "name": "Sal Television Cadiz",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cadiz_City_Park.jpg/330px-Cadiz_City_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=saltv.es",
       "streamUrls": [
         "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
       ],
