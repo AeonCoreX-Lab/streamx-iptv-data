@@ -157,9 +157,9 @@
       "name": "TOP Barca",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TOPBarca.pl.png",
       "streamUrls": [
-        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+        "https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8",
         "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8"
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -282,6 +282,7 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8",
+        "https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8",
         "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8"
       ],
       "category": "Poland",
@@ -306,7 +307,7 @@
       "streamUrls": [
         "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
         "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
-        "https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8"
+        "http://213.91.179.28:8000/play/a066"
       ],
       "category": "Poland",
       "languages": []
@@ -349,8 +350,8 @@
       "name": "Twoja.TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TwojaTV.pl.png",
       "streamUrls": [
-        "https://stream.twoja.tv/ttv_hls/live.m3u8",
-        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8"
+        "https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8",
+        "https://stream.twoja.tv/ttv_hls/live.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
@@ -675,14 +676,25 @@
     {
       "id": "MusicTVPL.pl",
       "name": "Music TV PL",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/330px-TBS_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8"
       ],
       "category": "Poland",
       "languages": []
+    },
+    {
+      "id": "ParamountNetwork.pl",
+      "name": "Paramount Network",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ParamountNetwork.pl.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8"
+      ],
+      "country": "PL",
+      "category": "Poland",
+      "languages": []
     }
   ],
-  "count": 65,
-  "generated_at": "2026-12-19T09:55:24.565342"
+  "count": 66,
+  "generated_at": "2026-12-19T16:34:03.442801"
 }
