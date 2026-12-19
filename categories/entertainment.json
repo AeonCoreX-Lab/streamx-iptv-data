@@ -1600,8 +1600,9 @@
       "name": "Central TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/CentralTV.mn.png",
       "streamUrls": [
+        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8",
         "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd",
-        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -2407,7 +2408,6 @@
       "name": "DreamTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/DreamTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd",
         "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8"
       ],
       "category": "Entertainment",
@@ -6711,8 +6711,8 @@
       "name": "TV 25",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV25.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/MN25/DASH-FTA/MN25.mpd",
-        "https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/MN25/DASH-FTA/MN25.mpd"
       ],
       "category": "Entertainment",
       "languages": []
@@ -9351,7 +9351,7 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd"
+        "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -12554,16 +12554,6 @@
       "languages": []
     },
     {
-      "id": "EliveTVBrescia.it",
-      "name": "Elive TV Brescia",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/EliveTVBrescia.it.png",
-      "streamUrls": [
-        "https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "LatinaTV.ve",
       "name": "Latina TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/LatinaTV.ve.png",
@@ -13178,17 +13168,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/BonchesLatinosTV.do.png",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "NGFederal.ar",
-      "name": "NG Federal",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/NGFederal.ar.png",
-      "streamUrls": [
-        "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-        "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -14637,7 +14616,7 @@
       "name": "SBN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/SBN.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/SBN/DASH-FTA/SBN.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -16234,7 +16213,6 @@
       "name": "TenGer TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TenGerTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8",
         "https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd"
       ],
       "country": "MN",
@@ -16346,7 +16324,7 @@
     {
       "id": "RetrovisionTV.do",
       "name": "Retro vision TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=retrovisionmia.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Compact_Vision_TV_Boy%2C_Gakken_01.png/330px-Compact_Vision_TV_Boy%2C_Gakken_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8"
       ],
@@ -16356,7 +16334,7 @@
     {
       "id": "TainoLiveTV.do",
       "name": "Taino Live TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/ICRT.svg/330px-ICRT.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
       "streamUrls": [
         "https://tainolivetv.com/hls/taino2026.m3u8"
       ],
@@ -17201,7 +17179,7 @@
     {
       "id": "AsContenidos.bo",
       "name": "As Contenidos",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ascontenidos.com.bo",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/UNIFE.jpg/330px-UNIFE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://master.tucableip.com/ascontenido/index.m3u8"
       ],
@@ -17304,16 +17282,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bg/TV1.bg.png",
       "streamUrls": [
         "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "TVShumen.bg",
-      "name": "TV Shumen",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bg/TVShumen.bg.png",
-      "streamUrls": [
-        "http://109.104.223.124/hls/stream1.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17578,8 +17546,8 @@
       "name": "Canal C del Zulia",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/CanalCdelZulia.ve.png",
       "streamUrls": [
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ],
       "country": "VE",
       "category": "Entertainment",
@@ -17601,17 +17569,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/vn/AnGiangTV1.vn.png",
       "streamUrls": [
         "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Channel7Ukraine.ua",
-      "name": "Channel 7 Ukraine",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/Channel7Ukraine.ua.png",
-      "streamUrls": [
-        "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8",
-        "https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17904,8 +17861,8 @@
       "name": "TC Television",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/TCTelevision.ec.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a2bn/index.m3u8",
-        "http://186.33.57.100:8000/play/a2bd/index.m3u8"
+        "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+        "http://186.33.57.100:8000/play/a2bn/index.m3u8"
       ],
       "country": "EC",
       "category": "Entertainment",
@@ -17928,7 +17885,6 @@
       "name": "Canal 10",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal10.sv.png",
       "streamUrls": [
-        "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
         "http://186.33.57.100:8000/play/a1xa/index.m3u8"
       ],
       "country": "SV",
@@ -17979,7 +17935,7 @@
     {
       "id": "TVN.do",
       "name": "TVN",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/TVN_logo_2024.svg/330px-TVN_logo_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8"
       ],
@@ -18958,7 +18914,7 @@
     {
       "id": "RadioAmericaEstereoIbarra.ec",
       "name": "Radio America Estereo Ibarra",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tiny_Desk_Concerts%2C_Logo.svg/330px-Tiny_Desk_Concerts%2C_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=americaestereo.com",
       "streamUrls": [
         "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8"
       ],
@@ -18983,16 +18939,6 @@
         "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8"
       ],
       "category": "Music",
-      "languages": []
-    },
-    {
-      "id": "RadioLaNueva977FMTulcan.ec",
-      "name": "Radio La Nueva 97.7 FM Tulcan",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=lanuevaradiotv.com",
-      "streamUrls": [
-        "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8"
-      ],
-      "category": "Entertainment",
       "languages": []
     },
     {
@@ -19252,8 +19198,8 @@
       "name": "Los Santos TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/LosSantosTV.cr.png",
       "streamUrls": [
-        "https://tiquiciatv.com/hls/lstv.m3u8",
-        "https://lstv.duckdns.org:449/hls/lstv.m3u8"
+        "https://lstv.duckdns.org:449/hls/lstv.m3u8",
+        "https://tiquiciatv.com/hls/lstv.m3u8"
       ],
       "country": "CR",
       "category": "Entertainment",
