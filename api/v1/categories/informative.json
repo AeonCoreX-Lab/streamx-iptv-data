@@ -102,9 +102,9 @@
       "name": "BBC Earth",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
-        "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
         "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
-        "https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8"
+        "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -945,8 +945,8 @@
       "name": "Yaslyk",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/Yaslyk.tm.png",
       "streamUrls": [
-        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8",
-        "https://alpha.tv.online.tm/hls/ch002.m3u8"
+        "https://alpha.tv.online.tm/hls/ch002.m3u8",
+        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1142,9 +1142,9 @@
       "name": "Wonder",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/Wonder.uk.png",
       "streamUrls": [
-        "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8",
-        "https://lds-wonder-plex.amagi.tv/playlist.m3u8"
+        "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
+        "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1157,7 +1157,7 @@
       "streamUrls": [
         "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
         "https://lds-timeline-vizio.amagi.tv/playlist.m3u8",
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8"
+        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1507,7 +1507,7 @@
     {
       "id": "RChannel.th",
       "name": "R Channel",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2025_Disney_Channel_logo.svg/330px-2025_Disney_Channel_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=r-channel.net",
       "streamUrls": [
         "http://180.180.243.239/streams/3/hls"
       ],
@@ -1619,8 +1619,8 @@
       "name": "Pluto TV Verdenskrigene",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8",
-        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8"
+        "https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8",
+        "https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8"
       ],
       "country": "SE",
       "category": "Informative",
@@ -1631,8 +1631,8 @@
       "name": "Pluto TV Dokumentar",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8",
-        "https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8"
+        "https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8",
+        "https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8"
       ],
       "country": "SE",
       "category": "Informative",
@@ -2428,8 +2428,68 @@
       ],
       "category": "Informative",
       "languages": []
+    },
+    {
+      "id": "CanalPlusDocs.fr",
+      "name": "Canal+ Docs",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/CanalPlusDocs.fr.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "DiscoveryScience.us",
+      "name": "Discovery Science",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/DiscoveryScience.us.png",
+      "streamUrls": [
+        "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "DiscoveryScience.in",
+      "name": "Discovery Science",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/DiscoveryScience.in.png",
+      "streamUrls": [
+        "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "History.mx",
+      "name": "History",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/History.mx.png",
+      "streamUrls": [
+        "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "NationalGeographic.se",
+      "name": "National Geographic",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/NationalGeographic.se.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
+    },
+    {
+      "id": "TV4Fakta.se",
+      "name": "TV4 Fakta",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/TV4Fakta.se.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
     }
   ],
-  "count": 231,
-  "generated_at": "2026-12-20T03:45:49.258347"
+  "count": 237,
+  "generated_at": "2026-12-20T09:55:50.794607"
 }
