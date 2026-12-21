@@ -2987,9 +2987,9 @@
       "name": "RVTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/RVTV.us.png",
       "streamUrls": [
-        "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8",
+        "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8",
         "https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8",
-        "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8"
+        "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8"
       ],
       "category": "USA"
     },
@@ -5824,9 +5824,9 @@
       "name": "UniMas",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/UniMas.us.png",
       "streamUrls": [
-        "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8",
-        "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
-        "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8"
+        "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
+        "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8",
+        "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
       ],
       "category": "USA",
       "languages": []
@@ -6922,7 +6922,7 @@
       "streamUrls": [
         "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
         "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
-        "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_2_1964000.m3u8"
+        "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_4_1064000.m3u8"
       ],
       "category": "USA",
       "languages": []
@@ -9155,9 +9155,9 @@
       "name": "TheGrio TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/TheGrioTV.us.png",
       "streamUrls": [
-        "https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8",
         "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8",
-        "https://blacknewschannel-vizio.amagi.tv/playlist.m3u8"
+        "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
+        "https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8"
       ],
       "country": "US",
       "category": "USA",
@@ -9266,7 +9266,7 @@
     {
       "id": "IONMystery.us",
       "name": "ION Mystery",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/330px-ION_Mystery_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ionmystery.com",
       "streamUrls": [
         "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8"
       ],
@@ -10788,7 +10788,7 @@
       "name": "American Heroes Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/AmericanHeroesChannel.us.png",
       "streamUrls": [
-        "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+        "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
       ],
       "category": "USA",
       "languages": []
@@ -10874,8 +10874,121 @@
       "country": "US",
       "category": "USA",
       "languages": []
+    },
+    {
+      "id": "NFLNetwork.us",
+      "name": "NFL Network",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/NFLNetwork.us.png",
+      "streamUrls": [
+        "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+      ],
+      "country": "US",
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "StarzComedy.us",
+      "name": "Starz Comedy",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/StarzComedy.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8"
+      ],
+      "country": "US",
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "Freeform.us",
+      "name": "Freeform",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/Freeform.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
+      ],
+      "country": "US",
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "BET.us",
+      "name": "BET",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/BET.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "HBOComedy.us",
+      "name": "HBO Comedy",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/HBOComedy.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "OxygenTrueCrime.us",
+      "name": "Oxygen True Crime",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oxygen_TV_%282017_Logo%29_%281%29.svg/330px-Oxygen_TV_%282017_Logo%29_%281%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "ShowtimeShowcase.us",
+      "name": "Showtime Showcase",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ShowtimeShowcase.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "StarzEdge.us",
+      "name": "Starz Edge",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/StarzEdge.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "StarzEncore.us",
+      "name": "Starz Encore",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/StarzEncore.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "TLC.us",
+      "name": "TLC",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/TLC.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
+    },
+    {
+      "id": "TheMovieChannel.us",
+      "name": "The Movie Channel",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/TheMovieChannel.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8"
+      ],
+      "category": "USA",
+      "languages": []
     }
   ],
-  "count": 1066,
-  "generated_at": "2026-12-20T23:04:41.082624"
+  "count": 1077,
+  "generated_at": "2026-12-21T04:04:59.607529"
 }
