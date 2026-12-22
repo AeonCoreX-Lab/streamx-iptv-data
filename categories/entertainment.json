@@ -1601,7 +1601,9 @@
       "name": "Central TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/CentralTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd",
+        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -2409,7 +2411,8 @@
       "name": "DreamTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/DreamTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd"
       ],
       "category": "Entertainment",
       "languages": []
@@ -7743,7 +7746,8 @@
       "name": "UBS",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UBS.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/UBSHD/DASH-FTA/UBSHD.mpd"
       ],
       "category": "Other",
       "languages": []
@@ -11178,7 +11182,7 @@
       "name": "Ulzii TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UlziiTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -11825,16 +11829,6 @@
       "streamUrls": [
         "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
         "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "AjmanTV.ae",
-      "name": "Ajman TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AjmanTV.ae.png",
-      "streamUrls": [
-        "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -13928,8 +13922,7 @@
       "name": "Star TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/StarTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd",
-        "https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -14755,16 +14748,6 @@
       "languages": []
     },
     {
-      "id": "Canal10Goya.ar",
-      "name": "Canal 10 Goya",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal10Goya.ar.png",
-      "streamUrls": [
-        "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "Canal3Arroyito.ar",
       "name": "Canal 3 Arroyito",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/El_doce_tv_cba_logo.png/330px-El_doce_tv_cba_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -14912,16 +14895,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=replicahd.ro",
       "streamUrls": [
         "https://netstreaming.eu/InfoHd.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "ONInfoTV.vn",
-      "name": "ON Info TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vtvcab.vn",
-      "streamUrls": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=189"
       ],
       "category": "Entertainment",
       "languages": []
@@ -16067,8 +16040,7 @@
       "name": "TenGer TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TenGerTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8",
-        "https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd"
+        "https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -16189,7 +16161,7 @@
     {
       "id": "TeleAzul.do",
       "name": "Tele Azul",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Telerebelde.png/330px-Telerebelde.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=dominicanchannels.com",
       "streamUrls": [
         "https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8"
       ],
@@ -16219,7 +16191,7 @@
     {
       "id": "RadioMir.by",
       "name": "Radio Mir",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg/330px-%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=radiomir.by",
       "streamUrls": [
         "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
       ],
@@ -17115,8 +17087,8 @@
       "name": "wedotv Amor",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
       "streamUrls": [
-        "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8",
-        "https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8"
+        "https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8",
+        "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17472,7 +17444,7 @@
       "name": "El Bilad TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/ElBiladTV.dz.png",
       "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8"
+        "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17570,7 +17542,7 @@
     {
       "id": "KTV.rs",
       "name": "KTV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ktv.rs",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "streamUrls": [
         "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8"
       ],
@@ -17678,8 +17650,8 @@
       "name": "Canal 10",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal10.sv.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a1xa/index.m3u8",
-        "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8"
+        "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
+        "http://186.33.57.100:8000/play/a1xa/index.m3u8"
       ],
       "country": "SV",
       "category": "Entertainment",
@@ -18756,16 +18728,6 @@
       "languages": []
     },
     {
-      "id": "MBCPlusVariety.ae",
-      "name": "MBC+ Variety",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBCPlusVariety.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "RTNBTV.bi",
       "name": "RTNB TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bi/RTNBTV.bi.png",
@@ -18985,16 +18947,6 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Fann.ae",
-      "name": "Fann",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Fann.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -19319,8 +19271,8 @@
       "name": "Antena 7",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Antena7.do.png",
       "streamUrls": [
-        "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
-        "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8"
+        "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8",
+        "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8"
       ],
       "country": "DO",
       "category": "Entertainment",
