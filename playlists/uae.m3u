@@ -12,7 +12,7 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlYaumTV.ae.png" group-title="UAE [SD]",Al Yaum TV [SD]
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Alarabiya.ae.png" group-title="UAE [FHD]",Alarabiya [FHD]
-https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="CNBCArabiya.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/CNBCArabiya.ae.png" group-title="UAE [FHD]",CNBC Arabiya [FHD]
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBC1.ae.png" group-title="UAE [FHD]",MBC 1 [FHD]
@@ -49,8 +49,6 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
 #EXTINF:-1 tvg-id="PMC.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/PMC.ae.png" group-title="UAE [SD]",PMC [SD]
 https://pmchls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AjmanTV.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AjmanTV.ae.png" group-title="UAE [HD]",Ajman TV [HD]
-https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlArabiyaPrograms.ae.png" group-title="UAE [FHD]",Al Arabiya Programs [FHD]
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlMashhad.ae.png" group-title="UAE [SD]",Al Mashhad [SD]
@@ -71,41 +69,37 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/StarWorldMiddleEast.ae.png" group-title="UAE [HD]",Star World Middle East [HD]
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
-#EXTINF:-1 tvg-id="NTVUAEHD.ae" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=ntvuae.tv" group-title="UAE",NTV UAE HD
-https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-id="MBC3.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBC3.ae.png" group-title="UAE [FHD]",MBC 3 [FHD]
 http://185.9.2.18/chid_376/index.m3u8
 #EXTINF:-1 tvg-id="NickJrArabia.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/NickJrArabia.ae.png" group-title="UAE [FHD]",Nick Jr. Arabia [FHD]
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/NicktoonsArabia.ae.png" group-title="UAE [FHD]",Nicktoons Arabia [FHD]
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNFamily.ae.png" group-title="UAE [FHD]",OSN Family [FHD]
-http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="MBC2.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBC2.ae.png" group-title="UAE [SD]",MBC 2 [SD]
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCAction.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBCAction.ae.png" group-title="UAE [HD]",MBC Action [HD]
 http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahala.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNYahala.ae.png" group-title="UAE [FHD]",OSN Yahala [FHD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="AjmanTV.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AjmanTV.ae.png" group-title="UAE [HD]",Ajman TV [HD]
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVUAEHD.ae" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=ntvuae.tv" group-title="UAE",NTV UAE HD
+https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Fatafeat.ae.png" group-title="UAE [HD]",Fatafeat [HD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="Cinema1.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Cinema1.ae.png" group-title="UAE [SD]",Cinema 1 [SD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Fann.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Fann.ae.png" group-title="UAE [FHD]",Fann [FHD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
-#EXTINF:-1 tvg-id="MBCPlusPower.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBCPlusPower.ae.png" group-title="UAE [FHD]",MBC+ Power [FHD]
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNFamily.ae.png" group-title="UAE [FHD]",OSN Family [FHD]
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlYawm.ae.png" group-title="UAE [HD]",Al Yawm [HD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Cinema2.ae.png" group-title="UAE [SD]",Cinema 2 [SD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/StarMoviesMiddleEast.ae.png" group-title="UAE [HD]",Star Movies Middle East [HD]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNMoviesHollywood.ae.png" group-title="UAE [FHD]",OSN Movies Hollywood [FHD]
-http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNMoviesPremiere.ae.png" group-title="UAE [FHD]",OSN Movies Premiere [FHD]
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
-#EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNSeriesPrime.ae.png" group-title="UAE [HD]",OSN Series Prime [HD]
-http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNYahalaBilArabi.ae.png" group-title="UAE [FHD]",OSN Yahala Bil Arabi [FHD]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8

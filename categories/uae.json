@@ -59,8 +59,8 @@
       "name": "Alarabiya",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/Alarabiya.ae.png",
       "streamUrls": [
-        "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
         "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
+        "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
         "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8"
       ],
       "category": "UAE"
@@ -200,8 +200,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/SkyNewsArabia.ae.png",
       "streamUrls": [
         "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-        "https://stream.skynewsarabia.com/ott/ott.m3u8",
-        "https://stream.skynewsarabia.com/hls/sna.m3u8"
+        "https://stream.skynewsarabia.com/hls/sna.m3u8",
+        "https://stream.skynewsarabia.com/ott/ott.m3u8"
       ],
       "category": "UAE"
     },
@@ -339,7 +339,8 @@
       "name": "Star World Middle East",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/StarWorldMiddleEast.ae.png",
       "streamUrls": [
-        "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8"
+        "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+        "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8"
       ],
       "category": "UAE",
       "languages": []
@@ -370,16 +371,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBC3.ae.png",
       "streamUrls": [
         "http://185.9.2.18/chid_376/index.m3u8"
-      ],
-      "category": "UAE",
-      "languages": []
-    },
-    {
-      "id": "MBCPlusPower.ae",
-      "name": "MBC+ Power",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBCPlusPower.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
       ],
       "category": "UAE",
       "languages": []
@@ -465,31 +456,11 @@
       "languages": []
     },
     {
-      "id": "OSNMoviesHollywood.ae",
-      "name": "OSN Movies Hollywood",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNMoviesHollywood.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
-      ],
-      "category": "UAE",
-      "languages": []
-    },
-    {
       "id": "OSNMoviesPremiere.ae",
       "name": "OSN Movies Premiere",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNMoviesPremiere.ae.png",
       "streamUrls": [
         "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8"
-      ],
-      "category": "UAE",
-      "languages": []
-    },
-    {
-      "id": "OSNSeriesPrime.ae",
-      "name": "OSN Series Prime",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNSeriesPrime.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
       ],
       "category": "UAE",
       "languages": []
