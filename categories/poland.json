@@ -156,9 +156,9 @@
       "name": "TOP Barca",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TOPBarca.pl.png",
       "streamUrls": [
+        "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8",
         "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
-        "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8"
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -270,7 +270,7 @@
       "streamUrls": [
         "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
         "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
-        "http://213.91.179.28:8000/play/a04r"
+        "https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -292,8 +292,8 @@
       "name": "FILMBOX+ Hits",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
         "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
+        "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
         "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8"
       ],
       "category": "Poland",
@@ -316,9 +316,9 @@
       "name": "FILMBOX+ One",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/330px-Crime_%2B_Investigation_Logo_10.2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "http://88.212.7.14/live/filmbox_hungary/index.m3u8",
+        "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8",
         "http://88.212.15.50/live/test_filmbox/playlist.m3u8",
-        "http://213.91.179.28:8000/play/a06i"
+        "http://88.212.7.14/live/filmbox_hungary/index.m3u8"
       ],
       "category": "Poland",
       "languages": []
@@ -673,16 +673,6 @@
       "languages": []
     },
     {
-      "id": "TVPNauka.pl",
-      "name": "TVP Nauka",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVPNauka.pl.png",
-      "streamUrls": [
-        "https://tvpi.bartek.lol/tvpnauka.m3u8"
-      ],
-      "category": "Poland",
-      "languages": []
-    },
-    {
       "id": "EskaTV.pl",
       "name": "Eska TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/EskaTV.pl.png",
@@ -710,6 +700,28 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVP2.pl.png",
       "streamUrls": [
         "https://tvpi.bartek.lol/tvp2.m3u8"
+      ],
+      "country": "PL",
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "ParamountNetwork.pl",
+      "name": "Paramount Network",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/ParamountNetwork.pl.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8"
+      ],
+      "country": "PL",
+      "category": "Poland",
+      "languages": []
+    },
+    {
+      "id": "MusicTVPL.pl",
+      "name": "Music TV PL",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8"
       ],
       "country": "PL",
       "category": "Poland",
