@@ -47,6 +47,8 @@ http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 tvg-id="EuroTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/EuroTV.it.png" group-title="Italy [HD]",Euro TV [HD]
 https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
+#EXTINF:-1 tvg-id="GiornaleRadioTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/GiornaleRadioTV.it.png" group-title="Italy [HD]",Giornale Radio TV [HD]
+https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="GoldTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/GoldTV.it.png" group-title="Italy [SD]",Gold TV [SD]
 https://5a1178b42cc03.streamlock.net/golditalia/golditalia/playlist.m3u8
 #EXTINF:-1 tvg-id="HorseTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/HorseTV.it.png" group-title="Italy [HD]",Horse TV [HD]
@@ -137,8 +139,6 @@ https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tu
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/Rai3.it.png" group-title="Italy [FHD]",Rai 3 [FHD]
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
-#EXTINF:-1 tvg-id="ReggioTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/ReggioTV.it.png" group-title="Italy [HD]",ReggioTV [HD]
-https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rete8.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/Rete8.it.png" group-title="Italy [FHD]",Rete 8 [FHD]
 https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
 #EXTINF:-1 tvg-id="ReteTVItalia.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/ReteTVItalia.it.png" group-title="Italy [FHD]",Rete TV Italia [FHD]
@@ -334,9 +334,13 @@ https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
 #EXTINF:-1 tvg-id="VideoMediterraneo.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/VideoMediterraneo.it.png" group-title="Italy [FHD]",Video Mediterraneo [FHD]
 https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyDocumentaries.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyDocumentaries.it.png" group-title="Italy [HD]",Sky Documentaries [HD]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila1.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyPrimafila1.it.png" group-title="Italy [SD]",Sky Primafila 1 [SD]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila2.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyPrimafila2.it.png" group-title="Italy [SD]",Sky Primafila 2 [SD]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkySportTennis.it.png" group-title="Italy [FHD]",Sky Sport Tennis [FHD]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
 #EXTINF:-1 tvg-id="ZonaDAZN.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/ZonaDAZN.it.png" group-title="Italy [FHD]",Zona DAZN [FHD]
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-id="TeleRama.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/TeleRama.it.png" group-title="Italy [SD]",TeleRama [SD]
@@ -345,13 +349,15 @@ https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
 https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="RTMTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/RTMTV.it.png" group-title="Italy [FHD]",RTM TV [FHD]
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
-#EXTINF:-1 tvg-id="GiornaleRadioTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/GiornaleRadioTV.it.png" group-title="Italy [HD]",Giornale Radio TV [HD]
-https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyInvestigation.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyInvestigation.it.png" group-title="Italy [FHD]",Sky Investigation [FHD]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyCinemaComedy.it.png" group-title="Italy [HD]",Sky Cinema Comedy [HD]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyPrimafila18.it.png" group-title="Italy [SD]",Sky Primafila 18 [SD]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#EXTINF:-1 tvg-id="ReggioTV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/ReggioTV.it.png" group-title="Italy [HD]",ReggioTV [HD]
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="R101TV.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/R101TV.it.png" group-title="Italy [SD]",R101 TV [SD]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila1.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyPrimafila1.it.png" group-title="Italy [SD]",Sky Primafila 1 [SD]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
-#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkySportTennis.it.png" group-title="Italy [FHD]",Sky Sport Tennis [FHD]
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila4.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/SkyPrimafila4.it.png" group-title="Italy [SD]",Sky Primafila 4 [SD]
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
