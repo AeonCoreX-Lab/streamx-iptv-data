@@ -950,8 +950,8 @@
       "name": "Enlace",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/Enlace.cr.png",
       "streamUrls": [
-        "http://45.5.118.152:8000/play/a026/index.m3u8",
         "http://200.115.120.1:8000/play/ca114/index.m3u8",
+        "http://45.5.118.152:8000/play/a026/index.m3u8",
         "http://181.78.106.127:5000/play/ca042/index.m3u8"
       ],
       "category": "Religious",
@@ -1062,8 +1062,9 @@
       "name": "GOD TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/GODTV.uk.png",
       "streamUrls": [
+        "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8",
-        "https://cdn.pishow.tv/ott/live/1391/master.m3u8"
+        "https://ott.god.tv/live/us/master.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -1164,8 +1165,8 @@
       "name": "Guadalupe Media",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bz/GuadalupeMedia.bz.png",
       "streamUrls": [
-        "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
-        "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8"
+        "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8",
+        "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -1642,8 +1643,7 @@
       "name": "MISA TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/MISATV.ro.png",
       "streamUrls": [
-        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8",
-        "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
+        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
       ],
       "category": "Religious",
       "languages": []
@@ -2142,7 +2142,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/RhemaTV.gt.png",
       "streamUrls": [
         "http://45.166.93.156:9999/play/a0ff/index.m3u8",
-        "http://45.171.64.30:6060/play/a04k/index.m3u8",
         "https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8"
       ],
       "category": "Religious",
@@ -2707,8 +2706,8 @@
       "name": "JBN TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/JBNTV.hn.png",
       "streamUrls": [
-        "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
         "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
+        "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
         "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
       ],
       "category": "Religious",
@@ -5530,18 +5529,6 @@
       "languages": []
     },
     {
-      "id": "GodStandsKidsClubTV.pk",
-      "name": "God Stands Kids Club TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=godstands.tv",
-      "streamUrls": [
-        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8",
-        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
-        "https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8"
-      ],
-      "category": "Religious",
-      "languages": []
-    },
-    {
       "id": "HareKrsnaMusic.in",
       "name": "Hare Krsna Music",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
@@ -5753,6 +5740,16 @@
       "streamUrls": [
         "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
         "https://namdhari.tv/live/sbs1.m3u8"
+      ],
+      "category": "Religious",
+      "languages": []
+    },
+    {
+      "id": "AlImanTV.lb",
+      "name": "Al-Iman TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/lb/AlImanTV.lb.png",
+      "streamUrls": [
+        "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8"
       ],
       "category": "Religious",
       "languages": []
