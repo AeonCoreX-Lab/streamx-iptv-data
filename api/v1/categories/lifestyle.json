@@ -1089,9 +1089,9 @@
       "name": "Space Live powered by sen",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=sen.com",
       "streamUrls": [
+        "https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8",
         "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
-        "https://jmp2.uk/plu-69b1489b5828e7c242d83064.m3u8",
-        "https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8"
+        "https://jmp2.uk/plu-69b1489b5828e7c242d83064.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1111,8 +1111,8 @@
       "name": "TJC",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/TJC.uk.png",
       "streamUrls": [
-        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8",
-        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
+        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1144,16 +1144,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/TV5MondeStyle.fr.png",
       "streamUrls": [
         "https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8"
-      ],
-      "category": "Lifestyle",
-      "languages": []
-    },
-    {
-      "id": "TVSN.au",
-      "name": "TVSN",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/au/TVSN.au.png",
-      "streamUrls": [
-        "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1612,8 +1602,8 @@
       "name": "Chefi.ro",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=chefi.ro",
       "streamUrls": [
-        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
-        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8"
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8",
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
       ],
       "category": "Lifestyle",
       "languages": []
@@ -1694,8 +1684,8 @@
       "name": "Pluto TV Motor",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8",
         "https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8",
+        "https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8",
         "https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8"
       ],
       "country": "SE",
@@ -1748,8 +1738,8 @@
       "name": "Canal Motor",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/no/CanalMotor.no.png",
       "streamUrls": [
-        "https://digicom.hls.iptvdc.com/motorstv/index.m3u8",
-        "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8"
+        "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+        "https://digicom.hls.iptvdc.com/motorstv/index.m3u8"
       ],
       "country": "NO",
       "category": "Lifestyle",
@@ -2546,8 +2536,48 @@
       ],
       "category": "Lifestyle",
       "languages": []
+    },
+    {
+      "id": "AMCLiving.es",
+      "name": "AMC Living",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/AMCLiving.es.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "MedikaTV.ro",
+      "name": "Medika TV",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "streamUrls": [
+        "https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "TravelChannel.us",
+      "name": "Travel Channel",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/TravelChannel.us.png",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
+    },
+    {
+      "id": "Bravo.ca",
+      "name": "Bravo",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=citytvplus.ca",
+      "streamUrls": [
+        "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
+      ],
+      "category": "Lifestyle",
+      "languages": []
     }
   ],
-  "count": 246,
-  "generated_at": "2026-12-24T21:02:01.414307"
+  "count": 249,
+  "generated_at": "2026-12-25T04:45:15.444669"
 }

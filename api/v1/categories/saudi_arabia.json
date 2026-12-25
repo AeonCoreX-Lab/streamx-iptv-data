@@ -47,8 +47,8 @@
       "name": "Al Hadath",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AlHadath.sa.png",
       "streamUrls": [
-        "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
         "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+        "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
         "https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8"
       ],
       "category": "Saudi Arabia",
@@ -59,9 +59,9 @@
       "name": "Al Quran Al Kareem TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AlQuranAlKareemTV.sa.png",
       "streamUrls": [
-        "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
         "http://m.live.net.sa:1935/live/quran/playlist.m3u8",
-        "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+        "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
       ],
       "category": "Saudi Arabia",
       "languages": []
@@ -125,9 +125,9 @@
       "name": "Asharq News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/AsharqNews.sa.png",
       "streamUrls": [
-        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd",
         "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8",
-        "https://live-news.asharq.com/asharq.m3u8"
+        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd",
+        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8"
       ],
       "category": "Saudi Arabia",
       "languages": []
@@ -208,8 +208,8 @@
       "name": "MBC+ Drama",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sa/MBCPlusDrama.sa.png",
       "streamUrls": [
-        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
-        "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
+        "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
+        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
       ],
       "category": "Saudi Arabia",
       "languages": []
@@ -348,7 +348,7 @@
     {
       "id": "MBCMood.sa",
       "name": "MBC Mood",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=mbcmood.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/MBC_Group_Logo.svg/330px-MBC_Group_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
       ],
@@ -450,5 +450,5 @@
     }
   ],
   "count": 43,
-  "generated_at": "2026-12-24T21:02:01.447722"
+  "generated_at": "2026-12-25T04:45:15.305081"
 }
