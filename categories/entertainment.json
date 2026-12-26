@@ -1592,7 +1592,7 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/CentralTV.mn.png",
       "streamUrls": [
         "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8",
-        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd"
+        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -2400,6 +2400,7 @@
       "name": "DreamTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/DreamTV.mn.png",
       "streamUrls": [
+        "https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd",
         "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8"
       ],
       "category": "Entertainment",
@@ -9293,7 +9294,6 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
         "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
       ],
       "country": "MN",
@@ -11090,6 +11090,7 @@
       "name": "Ulzii TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UlziiTV.mn.png",
       "streamUrls": [
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
         "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd"
       ],
       "country": "MN",
@@ -12940,7 +12941,7 @@
       "name": "AsianBox",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/AsianBox.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd"
+        "https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -13571,16 +13572,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/AlRasheedTV.iq.png",
       "streamUrls": [
         "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "HLANDTV.kr",
-      "name": "HLAN-DTV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kr/HLANDTV.kr.png",
-      "streamUrls": [
-        "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -14531,16 +14522,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=oromartv.com",
       "streamUrls": [
         "https://stream.oromar.tv/hls/camriva/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "SolTV.gt",
-      "name": "Sol TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/SolTV.gt.png",
-      "streamUrls": [
-        "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -15521,6 +15502,7 @@
       "name": "Siglo XXI TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/SigloXXITV.bo.png",
       "streamUrls": [
+        "https://edge.enhdtv.com/sigloxxi/index.m3u8",
         "http://190.181.61.93:8000/play/a00b/index.m3u8"
       ],
       "category": "Entertainment",
@@ -16791,8 +16773,8 @@
       "name": "wedotv Amor",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
       "streamUrls": [
-        "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8",
-        "https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8"
+        "https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8",
+        "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17014,7 +16996,8 @@
       "name": "Canal C del Zulia",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/CanalCdelZulia.ve.png",
       "streamUrls": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ],
       "country": "VE",
       "category": "Entertainment",
@@ -17279,8 +17262,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/TCTelevision.ec.png",
       "streamUrls": [
         "http://177.234.218.66:8084/play/a089/index.m3u8",
-        "http://186.33.57.100:8000/play/a2bd/index.m3u8",
-        "http://186.33.57.100:8000/play/a2bn/index.m3u8"
+        "http://186.33.57.100:8000/play/a2bn/index.m3u8",
+        "http://186.33.57.100:8000/play/a2bd/index.m3u8"
       ],
       "country": "EC",
       "category": "Entertainment",
@@ -17303,20 +17286,9 @@
       "name": "Canal 10",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal10.sv.png",
       "streamUrls": [
-        "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
         "http://186.33.57.100:8000/play/a1xa/index.m3u8"
       ],
       "country": "SV",
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "13emeRue.fr",
-      "name": "13eme Rue",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/13emeRue.fr.png",
-      "streamUrls": [
-        "http://92.5.166.217:3000/direct/1295685361"
-      ],
       "category": "Entertainment",
       "languages": []
     },
@@ -17344,7 +17316,7 @@
     {
       "id": "TVN.do",
       "name": "TVN",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/TVN_logo_2024.svg/330px-TVN_logo_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8"
       ],
@@ -17508,16 +17480,6 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "TVCAJUIWEB.br",
-      "name": "TV CAJUI WEB",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17788,16 +17750,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=scifi.fr",
       "streamUrls": [
         "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "StudioPlusTV.ec",
-      "name": "Studio + TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=carjocosa.space",
-      "streamUrls": [
-        "https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -19927,6 +19879,17 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Telecanal28.do.png",
       "streamUrls": [
         "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "OliTV.in",
+      "name": "Oli TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/OliTV.in.png",
+      "streamUrls": [
+        "https://live.olidigital.in/olitv/olitv/index.m3u8",
+        "https://hlslive.olidigital.in/olitv/olitv/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
