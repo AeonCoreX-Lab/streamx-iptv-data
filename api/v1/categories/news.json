@@ -1347,7 +1347,8 @@
       "name": "ETV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/ETV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd"
+        "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd",
+        "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -7002,8 +7003,8 @@
       "name": "RNN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/RNN.do.png",
       "streamUrls": [
-        "https://live.obitv.com.do/canal27.m3u8",
-        "https://live.obitv.com.do/canal67.m3u8"
+        "https://live.obitv.com.do/canal67.m3u8",
+        "https://live.obitv.com.do/canal27.m3u8"
       ],
       "country": "DO",
       "category": "News",
@@ -7203,8 +7204,49 @@
       ],
       "category": "News",
       "languages": []
+    },
+    {
+      "id": "TTVNews.tw",
+      "name": "TTV News",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tw/TTVNews.tw.png",
+      "streamUrls": [
+        "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8"
+      ],
+      "country": "TW",
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "News24OnlineLivestream1.au",
+      "name": "News24 Online Livestream 1",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=news24.com.au",
+      "streamUrls": [
+        "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8"
+      ],
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "News24OnlineLivestream2.au",
+      "name": "News24 Online Livestream 2",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=news24.com.au",
+      "streamUrls": [
+        "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8"
+      ],
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "News24OnlineLivestream3.au",
+      "name": "News24 Online Livestream 3",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=news24.com.au",
+      "streamUrls": [
+        "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
+      ],
+      "category": "News",
+      "languages": []
     }
   ],
-  "count": 679,
-  "generated_at": "2026-12-26T23:25:50.533233"
+  "count": 683,
+  "generated_at": "2026-12-27T04:29:16.828329"
 }
