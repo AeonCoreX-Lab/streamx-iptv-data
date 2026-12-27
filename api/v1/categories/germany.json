@@ -6,9 +6,9 @@
       "name": "ARD-alpha",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/ARDalpha.de.png",
       "streamUrls": [
-        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
+        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
         "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
-        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8"
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -83,9 +83,9 @@
       "name": "BR Fernsehen",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/BRFernsehen.de.png",
       "streamUrls": [
-        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
         "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8",
-        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -157,8 +157,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/DW.de.png",
       "streamUrls": [
         "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8",
-        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-        "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
+        "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -168,6 +168,7 @@
       "name": "Das Erste",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/DasErste.de.png",
       "streamUrls": [
+        "https://s5.hopslan.com/ARD0/index.m3u8",
         "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8",
         "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
       ],
@@ -261,7 +262,7 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/GrjngoWesternMovies.de.png",
       "streamUrls": [
         "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
-        "https://amogonetworx-grjngo-3-no.samsung.wurl.tv/playlist.m3u8",
+        "https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8",
         "https://amogonetworx-grjngo-3-fi.samsung.wurl.tv/playlist.m3u8"
       ],
       "category": "Germany",
@@ -322,8 +323,8 @@
       "name": "KiKA",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/KiKA.de.png",
       "streamUrls": [
-        "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
         "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
+        "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
         "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
       ],
       "category": "Germany",
@@ -394,9 +395,9 @@
       "name": "NDR Fernsehen",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/NDRFernsehen.de.png",
       "streamUrls": [
-        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8",
-        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8",
-        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -498,8 +499,8 @@
       "name": "OK Stendal",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/OKStendal.de.png",
       "streamUrls": [
-        "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8",
-        "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8"
+        "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8",
+        "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -632,8 +633,8 @@
       "name": "RiC",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/RiC.de.png",
       "streamUrls": [
-        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8",
-        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8"
+        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8",
+        "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -827,8 +828,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/WDRFernsehen.de.png",
       "streamUrls": [
         "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
-        "https://wdrlokalzeit.akamaized.net/hls/live/2018023-b/wdrlz_duesseldorf/master.m3u8",
-        "https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8"
+        "https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8",
+        "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -869,8 +870,8 @@
       "name": "hr-fernsehen",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/de/hrfernsehen.de.png",
       "streamUrls": [
-        "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8",
         "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+        "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8",
         "https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8"
       ],
       "category": "Germany",
@@ -931,8 +932,8 @@
       "name": "Pluto TV Animals",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8",
-        "https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8"
+        "https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8",
+        "https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -940,7 +941,7 @@
     {
       "id": "PlutoTVCocina.de",
       "name": "Pluto TV Cocina",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Legend_station_logo_2023.svg/330px-Legend_station_logo_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8"
       ],
@@ -952,8 +953,8 @@
       "name": "Pluto TV Food",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8",
-        "https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8"
+        "https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8",
+        "https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -963,8 +964,8 @@
       "name": "Pluto TV Movies",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8",
-        "https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8"
+        "https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8",
+        "https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -972,11 +973,11 @@
     {
       "id": "PlutoTVTeen.de",
       "name": "Pluto TV Teen",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pluto_TV_logo_2024_black.svg/330px-Pluto_TV_logo_2024_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
-        "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
-        "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8"
+        "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8",
+        "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8"
       ],
       "category": "Germany",
       "languages": []
@@ -1074,7 +1075,7 @@
     {
       "id": "CCPlutoTV.de",
       "name": "CC Pluto TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "streamUrls": [
         "https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8"
       ],
@@ -1136,8 +1137,8 @@
       "name": "Pluto TV Retro Toons",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8",
-        "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8"
+        "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
+        "https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8"
       ],
       "country": "DE",
       "category": "Germany",
@@ -1146,7 +1147,7 @@
     {
       "id": "PlutoTVSerie.de",
       "name": "Pluto TV Serie",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pluto_TV_logo_2024_black.svg/330px-Pluto_TV_logo_2024_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8",
         "https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8"
@@ -1160,8 +1161,8 @@
       "name": "Pluto TV Sitcoms",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8",
-        "https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8"
+        "https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8",
+        "https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8"
       ],
       "country": "DE",
       "category": "Germany",
@@ -1172,8 +1173,8 @@
       "name": "Pluto TV Space",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8",
-        "https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8"
+        "https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8",
+        "https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8"
       ],
       "country": "DE",
       "category": "Germany",
@@ -1221,8 +1222,8 @@
       "name": "Pluto TV Crime",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8",
-        "https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8"
+        "https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8",
+        "https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8"
       ],
       "country": "DE",
       "category": "Germany",
@@ -1423,7 +1424,7 @@
     {
       "id": "NickJrClub.de",
       "name": "Nick Jr. Club",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_%28outline%29.svg/330px-Nick_Jr._logo_2023_%28outline%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8"
       ],
@@ -1483,7 +1484,7 @@
     {
       "id": "PlutoTVBudTerence.de",
       "name": "Pluto TV Bud & Terence",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/330px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8"
       ],
@@ -1543,7 +1544,7 @@
     {
       "id": "PlutoTVHistoire.de",
       "name": "Pluto TV Histoire",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Joanna_Miles_Larry_Keith_All_My_Children_1972.JPG/330px-Joanna_Miles_Larry_Keith_All_My_Children_1972.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8"
       ],
@@ -1593,7 +1594,7 @@
     {
       "id": "PlutoTVSuperKids.de",
       "name": "Pluto TV Super Kids",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pluto_TV_logo_2024_black.svg/330px-Pluto_TV_logo_2024_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8"
       ],
@@ -2166,5 +2167,5 @@
     }
   ],
   "count": 210,
-  "generated_at": "2026-12-27T04:29:16.813285"
+  "generated_at": "2026-12-27T15:04:56.002808"
 }
