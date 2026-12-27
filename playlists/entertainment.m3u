@@ -1665,8 +1665,6 @@ https://play.agenciastreaming.com:8081/tvalturalimalive/video.m3u8
 https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 #EXTINF:-1 tvg-id="DacTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/DacTV.pe.png" group-title="Entertainment [HD]",Dac TV [HD]
 https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="MediaTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/MediaTV.pe.png" group-title="Entertainment [HD]",Media TV [HD]
-https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
 #EXTINF:-1 tvg-id="NeoTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/NeoTV.pe.png" group-title="Entertainment [HD]",Neo TV [HD]
 https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLatinaSat.br" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=latinasat.com.br" group-title="Entertainment",TVLatinaSat
@@ -1778,7 +1776,7 @@ https://gpuserver3.tier1streams.com/GetTV/index.m3u8
 #EXTINF:-1 tvg-id="FomixTV.nl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/FomixTV.nl.png" group-title="Entertainment [FHD]",FomixTV [FHD]
 https://stream.fomixmedia.nl/FomixTV/video.m3u8
 #EXTINF:-1 tvg-id="TV9.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png" group-title="Entertainment [SD]",TV9 [SD]
-https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd
+https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8
 #EXTINF:-1 tvg-id="LaComarcaTV.cl" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Logo_Democracia_Ourensana.png/330px-Logo_Democracia_Ourensana.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [HD]",La Comarca TV [HD]
 https://v2.tustreaming.cl/lcomarcatv/index.m3u8
 #EXTINF:-1 tvg-id="RadioAncoaTV.cl" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=radioancoa.cl" group-title="Entertainment [HD]",Radio Ancoa TV [HD]
@@ -2233,6 +2231,8 @@ https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 http://stream.fs1.tv:8080/hls/webstream.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/TVKStella.pl.png" group-title="Entertainment",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:-1 tvg-id="5tv.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/5tv.ar.png" group-title="Entertainment [SD]",5tv [SD]
+http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="DemaisTV.br" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/DemaisTV.br.png" group-title="Entertainment",Demais TV
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVReality.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/330px-MTV_2021_%28brand_version%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment",MTV Reality
@@ -2491,6 +2491,10 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 https://stream.ottlive.co.in/zingabad/index.m3u8
 #EXTINF:-1 tvg-id="CSIMiamienespanol.us" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Entertainment",CSI: Miami en espanol
 https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8
+#EXTINF:-1 tvg-id="Canal9Link.ar" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=9link.com.ar" group-title="Entertainment [HD]",Canal 9 Link [HD]
+https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal9Resistencia.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal9Resistencia.ar.png" group-title="Entertainment [HD]",Canal 9 Resistencia [HD]
+http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Cineaventura.us" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Entertainment",Cine aventura
 https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
 #EXTINF:-1 tvg-id="Cineenespanol.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/UNIFE.jpg/330px-UNIFE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment",Cine en espanol
@@ -2721,8 +2725,6 @@ https://jmp2.uk/plu-68dfa1e7fae18f8db6218703.m3u8
 https://jmp2.uk/plu-68dfa160cc3c6cd90404d798.m3u8
 #EXTINF:-1 tvg-id="RobinsonEkspeditionen.se" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Entertainment",Robinson Ekspeditionen
 https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8
-#EXTINF:-1 tvg-id="SBN.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/SBN.mn.png" group-title="Entertainment [SD]",SBN [SD]
-https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/ClaroTelevisionDominicana.do.png" group-title="Entertainment",Claro Television Dominicana
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
 #EXTINF:-1 tvg-id="JARABACOATV.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/JARABACOATV.do.png" group-title="Entertainment [HD]",JARABACOA TV [HD]
@@ -2739,8 +2741,6 @@ https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 #EXTINF:-1 tvg-id="Insulanonstop.ro" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [SD]",Insula non stop [SD]
 https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
-#EXTINF:-1 tvg-id="ElNueve.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ElNueve.ar.png" group-title="Entertainment [FHD]",El Nueve [FHD]
-http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1 tvg-id="IVC.ve" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/IVC.ve.png" group-title="Entertainment",IVC
 http://200.59.191.177:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="TVFANB.ve" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/TVFANB.ve.png" group-title="Entertainment",TV FANB
@@ -2843,6 +2843,8 @@ https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/ontarioca/G2446_002/playlist.m3u8
 #EXTINF:-1 tvg-id="ScottsdaleChannel11.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/ScottsdaleChannel11.us.png" group-title="Entertainment [SD]",Scottsdale Channel 11 [SD]
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/scottsdale/G0040_007/chunklist.m3u8
+#EXTINF:-1 tvg-id="XtraTv.do" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=xtratvrd.com" group-title="Entertainment [FHD]",Xtra Tv [FHD]
+https://edge.essastream.com/xtratv/index.m3u8
 #EXTINF:-1 tvg-id="RTPAcores.pt" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pt/RTPAcores.pt.png" group-title="Entertainment [HD]",RTP Acores [HD]
 https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlIraqia.iq" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/AlIraqia.iq.png" group-title="Entertainment",Al Iraqia
@@ -2923,6 +2925,8 @@ https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
 #EXTINF:-1 tvg-id="NewTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/NewTV.pl.png" group-title="Entertainment [FHD]",NewTV [FHD]
 https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8
+#EXTINF:-1 tvg-id="XHTTGTDT.mx" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/XHTTGTDT.mx.png" group-title="Entertainment [HD]",XHTTG-TDT [HD]
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 #EXTINF:-1 tvg-id="GuberniaSamara.ru" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/GuberniaSamara.ru.png" group-title="Entertainment [SD]",Gubernia Samara [SD]
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HuachoPeruTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/HuachoPeruTV.pe.png" group-title="Entertainment",Huacho Peru TV
@@ -2949,6 +2953,8 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 #EXTINF:-1 tvg-id="SigloXXITV.bo" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/SigloXXITV.bo.png" group-title="Entertainment [HD]",Siglo XXI TV [HD]
 https://edge.enhdtv.com/sigloxxi/index.m3u8
+#EXTINF:-1 tvg-id="TVShowOruro.bo" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/TVShowOruro.bo.png" group-title="Entertainment [SD]",TV Show Oruro [SD]
+http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8
 #EXTINF:-1 tvg-id="ViiMEDIA.in" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=viimediatv.com" group-title="Entertainment [FHD]",Vii MEDIA [FHD]
 https://viimedia.akamaized.net/viimedia/master.m3u8
 #EXTINF:-1 tvg-id="VivaIstanbul.il" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Viva_Israel_2024.png/330px-Viva_Israel_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [SD]",Viva Istanbul [SD]
@@ -3019,9 +3025,9 @@ https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
 #EXTINF:-1 tvg-id="RadioBohemiaTV.cl" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Music [FHD]",Radio Bohemia TV [FHD]
 https://portalstream.cl:8080/bohemia1.m3u8
-#EXTINF:-1 tvg-id="RetrovisionTV.do" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=retrovisionmia.com" group-title="Entertainment [HD]",Retro vision TV [HD]
+#EXTINF:-1 tvg-id="RetrovisionTV.do" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Legend_station_logo_2023.svg/330px-Legend_station_logo_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [HD]",Retro vision TV [HD]
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
-#EXTINF:-1 tvg-id="TainoLiveTV.do" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com" group-title="Entertainment",Taino Live TV
+#EXTINF:-1 tvg-id="TainoLiveTV.do" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/ICRT.svg/330px-ICRT.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment",Taino Live TV
 https://tainolivetv.com/hls/taino2026.m3u8
 #EXTINF:-1 tvg-id="TeleAzul.do" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=dominicanchannels.com" group-title="Entertainment",Tele Azul
 https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
@@ -3029,12 +3035,14 @@ https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
 https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8
 #EXTINF:-1 tvg-id="FuengirolaTV.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/FuengirolaTV.es.png" group-title="Entertainment",Fuengirola TV
 https://streaming004.gestec-video.com/hls/FTV.m3u8
-#EXTINF:-1 tvg-id="RadioMir.by" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg/330px-%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Music [HD]",Radio Mir [HD]
+#EXTINF:-1 tvg-id="RadioMir.by" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=radiomir.by" group-title="Music [HD]",Radio Mir [HD]
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SolTV.gq" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gq/SolTV.gq.png" group-title="Entertainment",SolTV
 https://stream.solmediaeg.com/soltv/soltv.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/az/SpaceTV.az.png" group-title="Entertainment [HD]",Space TV [HD]
 https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="Swantham.in" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Swantham.in.png" group-title="Entertainment [SD]",Swantham [SD]
+http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
 #EXTINF:-1 tvg-id="TVGMiraRadioGalega.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/TVGMiraRadioGalega.es.png" group-title="Music",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZugloTV.hu" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hu/ZugloTV.hu.png" group-title="Entertainment [SD]",Zuglo TV [SD]
@@ -3089,12 +3097,10 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m
 http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8
 #EXTINF:-1 tvg-id="TooroTV.ug" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=toorotv.com" group-title="Entertainment [FHD]",Tooro TV [FHD]
 https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
-#EXTINF:-1 tvg-id="mditv.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/House1%262-Greys_3D_card_covers.jpg/330px-House1%262-Greys_3D_card_covers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment",mditv
+#EXTINF:-1 tvg-id="mditv.ro" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=mditv.ro" group-title="Entertainment",mditv
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="NayaritComunica.mx" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/NayaritComunica.mx.png" group-title="Entertainment",Nayarit Comunica
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sg/DiscoveryChannelSoutheastAsia.sg.png" group-title="Entertainment",Discovery Channel Southeast Asia
-http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-id="EcoTV.mz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mz/EcoTV.mz.png" group-title="Entertainment [HD]",EcoTV [HD]
 https://streaming.ecotv.co.mz/hls/index.m3u8
 #EXTINF:-1 tvg-id="ImagenUniversalTV.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/ImagenUniversalTV.do.png" group-title="Entertainment",Imagen Universal TV
@@ -3149,8 +3155,6 @@ https://tv.daabaaru.bj/hls/live.m3u8
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-id="MojTV.tr" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="NaranjaTV.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/NaranjaTV.do.png" group-title="Entertainment",Naranja TV
-https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
 #EXTINF:-1 tvg-id="Nattuvartha.in" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment",Nattuvartha
 https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [FHD]",Primired [FHD]
@@ -3163,10 +3167,6 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 #EXTINF:-1 tvg-id="Canal33Tijuana.mx" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/Canal33Tijuana.mx.png" group-title="Entertainment [FHD]",Canal 33 Tijuana [FHD]
 https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
-#EXTINF:-1 tvg-id="ERTCosmosCyprus.cy" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cy/ERTCosmosCyprus.cy.png" group-title="Entertainment",ERT Cosmos Cyprus
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
-#EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/AlbaCarolinaTV.ro.png" group-title="Entertainment [FHD]",Alba Carolina TV [FHD]
-https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 #EXTINF:-1 tvg-id="AsContenidos.bo" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=ascontenidos.com.bo" group-title="Entertainment [HD]",As Contenidos [HD]
 https://master.tucableip.com/ascontenido/index.m3u8
 #EXTINF:-1 tvg-id="Canal1Nuble.cl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/Canal1Nuble.cl.png" group-title="Entertainment [FHD]",Canal 1 Nuble [FHD]
@@ -3195,8 +3195,6 @@ https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv
 https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
 #EXTINF:-1 tvg-id="DistritoTV.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/DistritoTV.es.png" group-title="Entertainment",Distrito TV
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
-#EXTINF:-1 tvg-id="MulticableTVLasVegas.hn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/MulticableTVLasVegas.hn.png" group-title="Entertainment [FHD]",Multicable TV Las Vegas [FHD]
-https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
 #EXTINF:-1 tvg-id="MulticableTVMorazan.hn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/MulticableTVMorazan.hn.png" group-title="Entertainment [FHD]",Multicable TV Morazan [FHD]
 https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
 #EXTINF:-1 tvg-id="MulticableTVRioLindo.hn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/MulticableTVRioLindo.hn.png" group-title="Entertainment [FHD]",Multicable TV Rio Lindo [FHD]
@@ -3207,6 +3205,8 @@ https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
 https://twitch.n4ri.xyz/romantv__/index.m3u8
 #EXTINF:-1 tvg-id="TVMegaBrejo.br" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [HD]",TV Mega Brejo [HD]
 https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal7TeleValencia.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Canal7TeleValencia.es.png" group-title="Entertainment [SD]",Canal 7 TeleValencia [SD]
+https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 #EXTINF:-1 tvg-id="CaviTV.gn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gn/CaviTV.gn.png" group-title="Entertainment",Cavi TV
 https://broadlio.com/hls/tv/cavi-tv.m3u8
 #EXTINF:-1 tvg-id="GMDTV.gn" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=gmdtv.com" group-title="Entertainment [HD]",GMD TV [HD]
@@ -3255,8 +3255,6 @@ https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
 #EXTINF:-1 tvg-id="ConectatelTV.bo" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [FHD]",Conectatel TV [FHD]
 https://edge.enhdtv.com/conectatel/index.m3u8
-#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/ElBiladTV.dz.png" group-title="Entertainment [FHD]",El Bilad TV [FHD]
-http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/MegaTVYacuiba.bo.png" group-title="Entertainment [HD]",MegaTV Yacuiba [HD]
 https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/br/ConecTVBrasil.br.png" group-title="Entertainment",ConecTV Brasil
@@ -3282,7 +3280,7 @@ https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Teleunion.do.png" group-title="Entertainment [FHD]",Teleunion [FHD]
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/TCTelevision.ec.png" group-title="Entertainment",TC Television
-http://177.234.218.66:8084/play/a089/index.m3u8
+http://186.33.57.100:8000/play/a2bd/index.m3u8
 #EXTINF:-1 tvg-id="MegaVisionTV.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/MegaVisionTV.do.png" group-title="Entertainment [FHD]",MegaVision TV [FHD]
 http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal10.sv.png" group-title="Entertainment [FHD]",Canal 10 [FHD]
@@ -3519,8 +3517,6 @@ https://stream.fortistv.com/hls/fortis-news/index.m3u8
 https://tiquiciatv.com/hls/lstv.m3u8
 #EXTINF:-1 tvg-id="8TVCadiz.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/8TVCadiz.es.png" group-title="Entertainment [FHD]",8 TV Cadiz [FHD]
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
-#EXTINF:-1 tvg-id="CanalPulpoTV.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CanalPulpoTV.ar.png" group-title="Entertainment",Canal Pulpo TV
-https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="DeltaTV.bo" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/DeltaTV.bo.png" group-title="Entertainment",Delta TV
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="EretzNehederet.il" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Eretz_Nehederet.JPG/330px-Eretz_Nehederet.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [FHD]",Eretz Nehederet [FHD]
@@ -3561,8 +3557,6 @@ https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="truTV.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/truTV.us.png" group-title="Entertainment [FHD]",truTV [FHD]
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="AlBawadiTV.kw" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kw/AlBawadiTV.kw.png" group-title="Entertainment [HD]",Al-Bawadi TV [HD]
-http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-id="AlraiTV.kw" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kw/AlraiTV.kw.png" group-title="Entertainment [FHD]",Alrai TV [FHD]
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="CiudadesdelOcioTV.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/CiudadesdelOcioTV.es.png" group-title="Entertainment [HD]",Ciudades del Ocio TV [HD]
@@ -3613,16 +3607,12 @@ http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.no" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/no/DiscoveryChannel.no.png" group-title="Entertainment [FHD]",Discovery Channel [FHD]
 http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
-#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/eg/MixBelAraby.eg.png" group-title="Entertainment [HD]",Mix Bel Araby [HD]
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 #EXTINF:-1 tvg-id="MixOne.eg" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sky_Mix_2026.svg/330px-Sky_Mix_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [SD]",Mix One [SD]
 http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-id="REYTVCanal39.ec" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/REYTVCanal39.ec.png" group-title="Entertainment [HD]",REY TV Canal 39 [HD]
 https://cloudvideo.servers10.com:8081/8064/index.m3u8
 #EXTINF:-1 tvg-id="TeleRadioNorte.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/TeleRadioNorte.do.png" group-title="Music",TeleRadioNorte
 https://angelistic.live:3785/live/tvoficiallive.m3u8
-#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tn/TunisnaTV.tn.png" group-title="Entertainment [SD]",Tunisna TV [SD]
-http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/MCITelevision.co.png" group-title="Entertainment",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="TeleRama.it" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/TeleRama.it.png" group-title="Entertainment [SD]",TeleRama [SD]
@@ -3631,34 +3621,10 @@ https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
 https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniMas.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/UniMas.us.png" group-title="Entertainment [SD]",UniMas [SD]
 https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
-#EXTINF:-1 tvg-id="2MMENA.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/2MMENA.ma.png" group-title="Entertainment [SD]",2M MENA [SD]
-http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
-#EXTINF:-1 tvg-id="AMCBreak.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/AMCBreak.es.png" group-title="Entertainment [FHD]",AMC Break [FHD]
-http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
-#EXTINF:-1 tvg-id="BET.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/BET.us.png" group-title="Entertainment [FHD]",BET [FHD]
-http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
-#EXTINF:-1 tvg-id="Cuatro.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Cuatro.es.png" group-title="Entertainment [SD]",Cuatro [SD]
-http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
-#EXTINF:-1 tvg-id="DKISS.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/DKISS.es.png" group-title="Entertainment [FHD]",DKISS [FHD]
-http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
-#EXTINF:-1 tvg-id="LaSexta.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/LaSexta.es.png" group-title="Entertainment [FHD]",La Sexta [FHD]
-http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
-#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/LaayouneTV.ma.png" group-title="Entertainment [FHD]",Laayoune TV [FHD]
-http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
 #EXTINF:-1 tvg-id="MBCAction.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/MBCAction.ae.png" group-title="Entertainment [HD]",MBC Action [HD]
 http://185.9.2.18/chid_378/index.m3u8
-#EXTINF:-1 tvg-id="Neox.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Neox.es.png" group-title="Entertainment [HD]",Neox [HD]
-http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
 #EXTINF:-1 tvg-id="RTV21Sat.rs" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=rtv21.tv" group-title="Entertainment [HD]",RTV 21 Sat [HD]
 https://rtv21.tv/api/live/cdn/rtv21/index.m3u8
-#EXTINF:-1 tvg-id="TV1.dz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/TV1.dz.png" group-title="Entertainment [FHD]",TV1 [FHD]
-http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
-#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/TamazightTV.ma.png" group-title="Entertainment [SD]",Tamazight TV [SD]
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
-#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/TeleMaroc.ma.png" group-title="Entertainment [FHD]",Tele Maroc [FHD]
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
-#EXTINF:-1 tvg-id="Telecinco.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Telecinco.es.png" group-title="Entertainment [HD]",Telecinco [HD]
-http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 #EXTINF:-1 tvg-id="TeleMBotosani.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/TeleMBotosani.ro.png" group-title="Entertainment",TeleM Botosani
 http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="CrimePlusInvestigation.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/CrimePlusInvestigation.us.png" group-title="Entertainment [HD]",Crime + Investigation [HD]
@@ -3691,20 +3657,8 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 https://webtvstream.bhtelecom.ba/rts1.m3u8
 #EXTINF:-1 tvg-id="TeleRegencyTV.ng" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/b/bb/Three_NZ_2023.svg/330px-Three_NZ_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [SD]",Tele Regency TV [SD]
 https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
-#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sd/TaybaTV.sd.png" group-title="Entertainment [SD]",Tayba TV [SD]
-http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
-#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ss/SSBCTV.ss.png" group-title="Entertainment [FHD]",SSBC TV [FHD]
-http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
-#EXTINF:-1 tvg-id="beIN4K.qa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/beIN4K.qa.png" group-title="Entertainment [4K]",beIN 4K [4K]
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 tvg-id="AICTV.ye" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ye/AICTV.ye.png" group-title="Entertainment [SD]",AIC TV [SD]
-http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
-#EXTINF:-1 tvg-id="Kanal5.se" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/Kanal5.se.png" group-title="Entertainment [HD]",Kanal 5 [HD]
-http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [HD]",Cultura Fast [HD]
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
-#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=starzplay.com" group-title="Entertainment [HD]",MBC+ Etisalat [HD]
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/EchoroukTV.dz.png" group-title="Entertainment [FHD]",Echorouk TV [FHD]
 http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="AdenTV.ye" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ye/AdenTV.ye.png" group-title="Entertainment [FHD]",Aden TV [FHD]
@@ -3729,6 +3683,8 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 tvg-id="Mega.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Mega.es.png" group-title="Entertainment [HD]",Mega [HD]
 http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
+#EXTINF:-1 tvg-id="NGFederal.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/NGFederal.ar.png" group-title="Entertainment [HD]",NG Federal [HD]
+http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="OSNShowcase.ae" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/OSNShowcase.ae.png" group-title="Entertainment [FHD]",OSN Showcase [FHD]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 #EXTINF:-1 tvg-id="OSNShowcaseClassics.ae" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=osn.com" group-title="Entertainment [FHD]",OSN Showcase Classics [FHD]
@@ -3761,10 +3717,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="TheFilipinoChannel.ph" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=mytfc.com" group-title="Entertainment [HD]",The Filipino Channel [HD]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
-#EXTINF:-1 tvg-id="13Ulica.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/13Ulica.pl.png" group-title="Entertainment [FHD]",13 Ulica [FHD]
-http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8
-#EXTINF:-1 tvg-id="Bravo.ca" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=citytvplus.ca" group-title="Entertainment [HD]",Bravo [HD]
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
 #EXTINF:-1 tvg-id="DublinCommunityTelevision.ie" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ie/DublinCommunityTelevision.ie.png" group-title="Entertainment [FHD]",Dublin Community Television [FHD]
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
 #EXTINF:-1 tvg-id="EmpordaTV.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/EmpordaTV.es.png" group-title="Entertainment [HD]",Emporda TV [HD]
@@ -3775,12 +3727,10 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 https://streaming.onnethn.com/DTV/index.m3u8
 #EXTINF:-1 tvg-id="Fox.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/Fox.pl.png" group-title="Entertainment [FHD]",Fox [FHD]
 http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
-#EXTINF:-1 tvg-id="A7TV.do" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [FHD]",A7 TV [FHD]
+#EXTINF:-1 tvg-id="A7TV.do" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/KNXV_%282022%29.svg/330px-KNXV_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [FHD]",A7 TV [FHD]
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecanal28.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Telecanal28.do.png" group-title="Entertainment",Telecanal 28
 https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="OliTV.in" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/OliTV.in.png" group-title="Entertainment [FHD]",Oli TV [FHD]
-https://live.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DiscoveryChannel.ro.png" group-title="Entertainment",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 #EXTINF:-1 tvg-id="REDESBC.br" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=redesbc.com" group-title="Entertainment",REDE SBC
@@ -3793,69 +3743,109 @@ https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 https://falak.rst.ae/index.m3u8
 #EXTINF:-1 tvg-id="KasargodVision.in" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [SD]",Kasargod Vision [SD]
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
-#EXTINF:-1 tvg-id="MTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/MTV.pl.png" group-title="Entertainment [FHD]",MTV [FHD]
-http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8
-#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tn/NessmaElJadida.tn.png" group-title="Entertainment [HD]",Nessma El Jadida [HD]
-http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:-1 tvg-id="SmashRadioTT.tt" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/330px-Nickelodeon_2023_logo_%28outline%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Entertainment [SD]",Smash Radio TT [SD]
 https://nginx.smashradiott.com/hls/program/master.m3u8
 #EXTINF:-1 tvg-id="Cine5TV.tr" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Entertainment [HD]",Cine 5 TV [HD]
 https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
-#EXTINF:-1 tvg-id="DTVDenBosch.nl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVDenBosch.nl.png" group-title="Other [FHD]",DTV Den Bosch [FHD]
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-id="DTVMaashorst.nl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVMaashorst.nl.png" group-title="Other [FHD]",DTV Maashorst [FHD]
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-id="DTVOssBernheze.nl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVOssBernheze.nl.png" group-title="Other [FHD]",DTV Oss & Bernheze [FHD]
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="UBS.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UBS.mn.png" group-title="Other [HD]",UBS [HD]
 https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8
-#EXTINF:-1 tvg-id="La8Mediterraneo.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/La8Mediterraneo.es.png" group-title="Entertainment",La 8 Mediterraneo
-https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
+#EXTINF:-1 tvg-id="MediaTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/MediaTV.pe.png" group-title="Entertainment [HD]",Media TV [HD]
+https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV2.vn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/vn/HTV2.vn.png" group-title="Entertainment [SD]",HTV2 [SD]
 https://dethich.pw/htv2/index.m3u8
 #EXTINF:-1 tvg-id="HTV3.vn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/vn/HTV3.vn.png" group-title="Entertainment [SD]",HTV3 [SD]
 https://dethich.pw/htv3/index.m3u8
 #EXTINF:-1 tvg-id="TVenLinea.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/TVenLinea.pe.png" group-title="Entertainment [FHD]",TVenLinea [FHD]
 https://srt.tvdatta.com/tvenlinea/index.m3u8
-#EXTINF:-1 tvg-id="5tv.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/5tv.ar.png" group-title="Entertainment [SD]",5tv [SD]
-http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAire.py" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/TVAire.py.png" group-title="Entertainment [SD]",TV Aire [SD]
-https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-id="AsianBox.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/AsianBox.mn.png" group-title="Entertainment [SD]",AsianBox [SD]
 https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
-#EXTINF:-1 tvg-id="Canal9Link.ar" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=9link.com.ar" group-title="Entertainment [HD]",Canal 9 Link [HD]
-https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal9Resistencia.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal9Resistencia.ar.png" group-title="Entertainment [HD]",Canal 9 Resistencia [HD]
-http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAire.py" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/TVAire.py.png" group-title="Entertainment [SD]",TV Aire [SD]
+https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
+#EXTINF:-1 tvg-id="SBN.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/SBN.mn.png" group-title="Entertainment [SD]",SBN [SD]
+https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8
 #EXTINF:-1 tvg-id="Canal25Ayacucho.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/Canal25Ayacucho.pe.png" group-title="Entertainment [FHD]",Canal 25 Ayacucho [FHD]
 https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
-#EXTINF:-1 tvg-id="TVShowOruro.bo" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/TVShowOruro.bo.png" group-title="Entertainment [SD]",TV Show Oruro [SD]
-http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sg/DiscoveryChannelSoutheastAsia.sg.png" group-title="Entertainment",Discovery Channel Southeast Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-id="StarTV.mn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/StarTV.mn.png" group-title="Entertainment [SD]",Star TV [SD]
 https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8
+#EXTINF:-1 tvg-id="ElNueve.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/ElNueve.ar.png" group-title="Entertainment [FHD]",El Nueve [FHD]
+http://15.204.246.24:8080/elnueveHD/index.m3u8
+#EXTINF:-1 tvg-id="NaranjaTV.do" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/NaranjaTV.do.png" group-title="Entertainment",Naranja TV
+https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
 #EXTINF:-1 tvg-id="LatestTV.uk" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/LatestTV.uk.png" group-title="Entertainment [SD]",Latest TV [SD]
 https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
-#EXTINF:-1 tvg-id="XtraTv.do" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=xtratvrd.com" group-title="Entertainment [FHD]",Xtra Tv [FHD]
-https://edge.essastream.com/xtratv/index.m3u8
-#EXTINF:-1 tvg-id="XHTTGTDT.mx" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/XHTTGTDT.mx.png" group-title="Entertainment [HD]",XHTTG-TDT [HD]
-https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
-#EXTINF:-1 tvg-id="Swantham.in" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/Swantham.in.png" group-title="Entertainment [SD]",Swantham [SD]
-http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
+#EXTINF:-1 tvg-id="ERTCosmosCyprus.cy" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cy/ERTCosmosCyprus.cy.png" group-title="Entertainment",ERT Cosmos Cyprus
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
+#EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/AlbaCarolinaTV.ro.png" group-title="Entertainment [FHD]",Alba Carolina TV [FHD]
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
+#EXTINF:-1 tvg-id="MulticableTVLasVegas.hn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/MulticableTVLasVegas.hn.png" group-title="Entertainment [FHD]",Multicable TV Las Vegas [FHD]
+https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
+#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/ElBiladTV.dz.png" group-title="Entertainment [FHD]",El Bilad TV [FHD]
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="TVCentroHD.hn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/TVCentroHD.hn.png" group-title="Entertainment [HD]",TV Centro HD [HD]
 https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=americaestereo.com" group-title="Music [SD]",Radio America Estereo Tulcan [SD]
 https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal7TeleValencia.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Canal7TeleValencia.es.png" group-title="Entertainment [SD]",Canal 7 TeleValencia [SD]
-https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
+#EXTINF:-1 tvg-id="AlBawadiTV.kw" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kw/AlBawadiTV.kw.png" group-title="Entertainment [HD]",Al-Bawadi TV [HD]
+http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tn/TunisnaTV.tn.png" group-title="Entertainment [SD]",Tunisna TV [SD]
+http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+#EXTINF:-1 tvg-id="2MMENA.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/2MMENA.ma.png" group-title="Entertainment [SD]",2M MENA [SD]
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
+#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/LaayouneTV.ma.png" group-title="Entertainment [FHD]",Laayoune TV [FHD]
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
+#EXTINF:-1 tvg-id="TV1.dz" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/TV1.dz.png" group-title="Entertainment [FHD]",TV1 [FHD]
+http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
+#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/TamazightTV.ma.png" group-title="Entertainment [SD]",Tamazight TV [SD]
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
 #EXTINF:-1 tvg-id="AlIttihadTV.lb" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/lb/AlIttihadTV.lb.png" group-title="Entertainment [SD]",Al Ittihad TV [SD]
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
-#EXTINF:-1 tvg-id="RTNBTV.bi" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bi/RTNBTV.bi.png" group-title="Entertainment [SD]",RTNB TV [SD]
-https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="CanalPulpoTV.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CanalPulpoTV.ar.png" group-title="Entertainment",Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
+#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sd/TaybaTV.sd.png" group-title="Entertainment [SD]",Tayba TV [SD]
+http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
+#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ss/SSBCTV.ss.png" group-title="Entertainment [FHD]",SSBC TV [FHD]
+http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
+#EXTINF:-1 tvg-id="beIN4K.qa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/beIN4K.qa.png" group-title="Entertainment [4K]",beIN 4K [4K]
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ye/AICTV.ye.png" group-title="Entertainment [SD]",AIC TV [SD]
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 tvg-id="Kanal5.se" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/Kanal5.se.png" group-title="Entertainment [HD]",Kanal 5 [HD]
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/CanalCHD.co.png" group-title="Entertainment [HD]",Canal CHD [HD]
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
-#EXTINF:-1 tvg-id="NGFederal.ar" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/NGFederal.ar.png" group-title="Entertainment [HD]",NG Federal [HD]
-http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/eg/MixBelAraby.eg.png" group-title="Entertainment [HD]",Mix Bel Araby [HD]
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="AMCBreak.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/AMCBreak.es.png" group-title="Entertainment [FHD]",AMC Break [FHD]
+http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
+#EXTINF:-1 tvg-id="BET.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/BET.us.png" group-title="Entertainment [FHD]",BET [FHD]
+http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Cuatro.es.png" group-title="Entertainment [SD]",Cuatro [SD]
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DKISS.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/DKISS.es.png" group-title="Entertainment [FHD]",DKISS [FHD]
+http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
+#EXTINF:-1 tvg-id="LaSexta.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/LaSexta.es.png" group-title="Entertainment [FHD]",La Sexta [FHD]
+http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
+#EXTINF:-1 tvg-id="Neox.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Neox.es.png" group-title="Entertainment [HD]",Neox [HD]
+http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ma/TeleMaroc.ma.png" group-title="Entertainment [FHD]",Tele Maroc [FHD]
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/Telecinco.es.png" group-title="Entertainment [HD]",Telecinco [HD]
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=starzplay.com" group-title="Entertainment [HD]",MBC+ Etisalat [HD]
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
+#EXTINF:-1 tvg-id="13Ulica.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/13Ulica.pl.png" group-title="Entertainment [FHD]",13 Ulica [FHD]
+http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.ca" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=citytvplus.ca" group-title="Entertainment [HD]",Bravo [HD]
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
 #EXTINF:-1 tvg-id="RedDigital.py" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/RedDigital.py.png" group-title="Entertainment [SD]",Red Digital [SD]
 https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
+#EXTINF:-1 tvg-id="OliTV.in" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/OliTV.in.png" group-title="Entertainment [FHD]",Oli TV [FHD]
+https://live.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="CanalNets.co" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/CanalNets.co.png" group-title="Entertainment",Canal Nets
 https://movil.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tn/NessmaElJadida.tn.png" group-title="Entertainment [HD]",Nessma El Jadida [HD]
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
+#EXTINF:-1 tvg-id="MTV.pl" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pl/MTV.pl.png" group-title="Entertainment [FHD]",MTV [FHD]
+http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8

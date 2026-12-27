@@ -2191,36 +2191,6 @@
       "languages": []
     },
     {
-      "id": "DTVDenBosch.nl",
-      "name": "DTV Den Bosch",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVDenBosch.nl.png",
-      "streamUrls": [
-        "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live"
-      ],
-      "category": "Other",
-      "languages": []
-    },
-    {
-      "id": "DTVMaashorst.nl",
-      "name": "DTV Maashorst",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVMaashorst.nl.png",
-      "streamUrls": [
-        "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live"
-      ],
-      "category": "Other",
-      "languages": []
-    },
-    {
-      "id": "DTVOssBernheze.nl",
-      "name": "DTV Oss & Bernheze",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/DTVOssBernheze.nl.png",
-      "streamUrls": [
-        "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live"
-      ],
-      "category": "Other",
-      "languages": []
-    },
-    {
       "id": "DaliTV.tw",
       "name": "Dali TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tw/DaliTV.tw.png",
@@ -9281,8 +9251,8 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
-        "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -10130,16 +10100,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/NukaTV.ec.png",
       "streamUrls": [
         "https://cloudvideo.servers10.com:8081/8118/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "La8Mediterraneo.es",
-      "name": "La 8 Mediterraneo",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/es/La8Mediterraneo.es.png",
-      "streamUrls": [
-        "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -11065,7 +11025,8 @@
       "name": "Ulzii TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UlziiTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -15839,7 +15800,7 @@
     {
       "id": "RetrovisionTV.do",
       "name": "Retro vision TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=retrovisionmia.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Legend_station_logo_2023.svg/330px-Legend_station_logo_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8"
       ],
@@ -15849,7 +15810,7 @@
     {
       "id": "TainoLiveTV.do",
       "name": "Taino Live TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/ICRT.svg/330px-ICRT.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://tainolivetv.com/hls/taino2026.m3u8"
       ],
@@ -15889,7 +15850,7 @@
     {
       "id": "RadioMir.by",
       "name": "Radio Mir",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg/330px-%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=radiomir.by",
       "streamUrls": [
         "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
       ],
@@ -16200,7 +16161,7 @@
     {
       "id": "mditv.ro",
       "name": "mditv",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/House1%262-Greys_3D_card_covers.jpg/330px-House1%262-Greys_3D_card_covers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=mditv.ro",
       "streamUrls": [
         "http://91.235.165.117:8001/play/a01p/index.m3u8"
       ],
@@ -16937,8 +16898,7 @@
       "name": "Canal C del Zulia",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/CanalCdelZulia.ve.png",
       "streamUrls": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
       ],
       "country": "VE",
       "category": "Entertainment",
@@ -17202,9 +17162,8 @@
       "name": "TC Television",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/TCTelevision.ec.png",
       "streamUrls": [
-        "http://177.234.218.66:8084/play/a089/index.m3u8",
-        "http://186.33.57.100:8000/play/a2bn/index.m3u8",
-        "http://186.33.57.100:8000/play/a2bd/index.m3u8"
+        "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+        "http://186.33.57.100:8000/play/a2bn/index.m3u8"
       ],
       "country": "EC",
       "category": "Entertainment",
@@ -18249,16 +18208,6 @@
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Animation_disc.svg/330px-Animation_disc.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "RTNBTV.bi",
-      "name": "RTNB TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bi/RTNBTV.bi.png",
-      "streamUrls": [
-        "https://tv1-stream.rtnb.bi/hls/master.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -19787,7 +19736,7 @@
     {
       "id": "A7TV.do",
       "name": "A7 TV",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/KNXV_%282022%29.svg/330px-KNXV_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8"
       ],
