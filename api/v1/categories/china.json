@@ -322,7 +322,7 @@
       "streamUrls": [
         "https://0472.org/hls/cgtn.m3u8",
         "https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8",
-        "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+        "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
       ],
       "category": "China",
       "languages": []
@@ -343,8 +343,8 @@
       "name": "CGTN Documentary",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CGTNDocumentary.cn.png",
       "streamUrls": [
-        "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
         "https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8",
+        "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
         "https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8"
       ],
       "category": "China",
@@ -355,9 +355,9 @@
       "name": "CGTN French",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CGTNFrench.cn.png",
       "streamUrls": [
-        "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
         "https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8",
-        "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
+        "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8"
       ],
       "category": "China",
       "languages": []
@@ -377,8 +377,8 @@
       "name": "CGTN Russian",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CGTNRussian.cn.png",
       "streamUrls": [
-        "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
-        "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+        "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+        "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8"
       ],
       "category": "China",
       "languages": []
@@ -389,8 +389,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/CGTNSpanish.cn.png",
       "streamUrls": [
         "http://45.186.106.147:8880/play/a06f/index.m3u8",
-        "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
-        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
+        "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+        "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8"
       ],
       "category": "China",
       "languages": []
@@ -583,7 +583,8 @@
       "name": "Nei Monggol TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/NeiMonggolTV.cn.png",
       "streamUrls": [
-        "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+        "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8"
       ],
       "category": "China",
       "languages": []
@@ -902,8 +903,18 @@
       "country": "CN",
       "category": "China",
       "languages": []
+    },
+    {
+      "id": "HarbinLifestyleChannel.cn",
+      "name": "Harbin Lifestyle Channel",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/HarbinLifestyleChannel.cn.png",
+      "streamUrls": [
+        "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8"
+      ],
+      "category": "China",
+      "languages": []
     }
   ],
-  "count": 88,
-  "generated_at": "2026-12-27T20:22:41.843669"
+  "count": 89,
+  "generated_at": "2026-12-28T04:54:18.515487"
 }
