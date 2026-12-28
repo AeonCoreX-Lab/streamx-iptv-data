@@ -485,16 +485,6 @@
       "languages": []
     },
     {
-      "id": "AmericasVoice.us",
-      "name": "America's Voice",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=americasvoice.org",
-      "streamUrls": [
-        "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "AnshunComprehensiveNewsChannel.cn",
       "name": "Anshun Comprehensive News Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/AnshunComprehensiveNewsChannel.cn.png",
@@ -1315,7 +1305,7 @@
       "name": "ETV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/ETV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd"
+        "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6499,16 +6489,6 @@
       "languages": []
     },
     {
-      "id": "EnnaharTV.dz",
-      "name": "Ennahar TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/EnnaharTV.dz.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "RepublikaNewsTV.ro",
       "name": "RepublikaNews TV",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/330px-Russia-today-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6615,16 +6595,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sd/AlzargaTV.sd.png",
       "streamUrls": [
         "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
-      "id": "EchoroukNews.dz",
-      "name": "Echorouk News",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/dz/EchoroukNews.dz.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -6875,52 +6845,12 @@
       "languages": []
     },
     {
-      "id": "AlQaheraNews.eg",
-      "name": "Al Qahera News",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/eg/AlQaheraNews.eg.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
-      "id": "AlSafwa.ae",
-      "name": "Al Safwa",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ae/AlSafwa.ae.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
-      "id": "ExtraLive.eg",
-      "name": "Extra Live",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/eg/ExtraLive.eg.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
-      "id": "ExtraNews.eg",
-      "name": "Extra News",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/eg/ExtraNews.eg.png",
-      "streamUrls": [
-        "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "RNN.do",
       "name": "RNN",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/RNN.do.png",
       "streamUrls": [
-        "https://live.obitv.com.do/canal67.m3u8",
-        "https://live.obitv.com.do/canal27.m3u8"
+        "https://live.obitv.com.do/canal27.m3u8",
+        "https://live.obitv.com.do/canal67.m3u8"
       ],
       "country": "DO",
       "category": "News",

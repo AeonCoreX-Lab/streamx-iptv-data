@@ -4638,16 +4638,6 @@
       "languages": []
     },
     {
-      "id": "MadTV.gr",
-      "name": "Mad TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gr/MadTV.gr.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8"
-      ],
-      "category": "Music",
-      "languages": []
-    },
-    {
       "id": "TheIndieBeatTelevision.us",
       "name": "The Indie Beat Television",
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
@@ -4662,7 +4652,7 @@
       "name": "Trace Christmas",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/GreatChristmasUK.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "streamUrls": [
-        "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8"
+        "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8"
       ],
       "category": "Music",
       "languages": []
@@ -4715,6 +4705,17 @@
       "streamUrls": [
         "https://nginx.smashradiott.com/hls/program/master.m3u8"
       ],
+      "category": "Music",
+      "languages": []
+    },
+    {
+      "id": "FarraPlay.py",
+      "name": "Farra Play",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/FarraPlay.py.png",
+      "streamUrls": [
+        "https://stream.farra.com.py/live/farra_low.m3u8"
+      ],
+      "country": "PY",
       "category": "Music",
       "languages": []
     }
