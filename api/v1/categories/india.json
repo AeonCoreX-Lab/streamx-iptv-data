@@ -2928,8 +2928,8 @@
       "name": "TNP News",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/TNPNews.in.png",
       "streamUrls": [
-        "https://stream.ottlive.co.in/tnpnews/index.m3u8",
-        "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8"
+        "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
+        "https://stream.ottlive.co.in/tnpnews/index.m3u8"
       ],
       "category": "India",
       "languages": []
@@ -4502,9 +4502,9 @@
       "name": "Sana Plus",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/SanaPlus.in.png",
       "streamUrls": [
-        "https://stream.ottlive.co.in/sanaplus/index.m3u8",
         "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
-        "https://galaxyott.live/hls/sanaplus.m3u8"
+        "https://galaxyott.live/hls/sanaplus.m3u8",
+        "https://stream.ottlive.co.in/sanaplus/index.m3u8"
       ],
       "country": "IN",
       "category": "India",
@@ -4739,7 +4739,7 @@
     {
       "id": "ShreeSanatanTV.in",
       "name": "Shree Sanatan TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Morari_Bapu.png/330px-Morari_Bapu.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jagannath_Temple%2C_Digha_-_%E0%A6%9C%E0%A6%97%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0%2C_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BE-%E0%A7%AA.jpg/330px-Jagannath_Temple%2C_Digha_-_%E0%A6%9C%E0%A6%97%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0%2C_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BE-%E0%A7%AA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "http://sanatan.valamtv.in/hls/shree/bhattji.m3u8"
       ],
@@ -5705,7 +5705,7 @@
       "name": "Discovery Science",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/DiscoveryScience.in.png",
       "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+        "http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8"
       ],
       "category": "India",
       "languages": []
@@ -5773,8 +5773,50 @@
       ],
       "category": "India",
       "languages": []
+    },
+    {
+      "id": "AnimalPlanet.in",
+      "name": "Animal Planet",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/AnimalPlanet.in.png",
+      "streamUrls": [
+        "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8",
+        "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8"
+      ],
+      "category": "India",
+      "languages": []
+    },
+    {
+      "id": "DiscoveryKids.in",
+      "name": "Discovery Kids",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/DiscoveryKids.in.png",
+      "streamUrls": [
+        "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8"
+      ],
+      "category": "India",
+      "languages": []
+    },
+    {
+      "id": "DiscoveryTurbo.in",
+      "name": "Discovery Turbo",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/DiscoveryTurbo.in.png",
+      "streamUrls": [
+        "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8"
+      ],
+      "category": "India",
+      "languages": []
+    },
+    {
+      "id": "InvestigationDiscovery.in",
+      "name": "Investigation Discovery",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/InvestigationDiscovery.in.png",
+      "streamUrls": [
+        "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8",
+        "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8"
+      ],
+      "category": "India",
+      "languages": []
     }
   ],
-  "count": 544,
-  "generated_at": "2026-12-28T04:54:18.465803"
+  "count": 548,
+  "generated_at": "2026-12-28T18:35:05.665261"
 }
