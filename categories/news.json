@@ -1304,7 +1304,8 @@
       "name": "ETV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/ETV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd"
       ],
       "category": "News",
       "languages": []
@@ -3625,8 +3626,8 @@
       "name": "UNE TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hn/UNETV.hn.png",
       "streamUrls": [
-        "https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8",
-        "http://45.166.93.156:9999/play/a0jo/index.m3u8"
+        "http://45.166.93.156:9999/play/a0jo/index.m3u8",
+        "https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -5675,16 +5676,6 @@
       "languages": []
     },
     {
-      "id": "EkamraBharatOdia.in",
-      "name": "Ekamra Bharat Odia",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://live.ekamraott.com/bharat/bharat/index.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "TOIGlobal.in",
       "name": "TOI Global",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/in/TOIGlobal.in.png",
@@ -6902,16 +6893,6 @@
       "languages": []
     },
     {
-      "id": "ObshchestvennoeNezavisimoeTelevidenie.ua",
-      "name": "Obshchestvennoe Nezavisimoe Televidenie",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ua/ObshchestvennoeNezavisimoeTelevidenie.ua.png",
-      "streamUrls": [
-        "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8"
-      ],
-      "category": "News",
-      "languages": []
-    },
-    {
       "id": "AlertTV.gr",
       "name": "Alert TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gr/AlertTV.gr.png",
@@ -7030,6 +7011,17 @@
         "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
       ],
       "country": "KW",
+      "category": "News",
+      "languages": []
+    },
+    {
+      "id": "SleutelstadTV.nl",
+      "name": "Sleutelstad TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/nl/SleutelstadTV.nl.png",
+      "streamUrls": [
+        "https://tv.sleutelstad.nl/hls/stream.m3u8",
+        "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
+      ],
       "category": "News",
       "languages": []
     }
