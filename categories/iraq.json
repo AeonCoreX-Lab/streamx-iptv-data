@@ -188,8 +188,8 @@
       "name": "Rudaw TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/RudawTV.iq.png",
       "streamUrls": [
-        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
-        "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
       ],
       "category": "Iraq",
       "languages": []
@@ -301,8 +301,9 @@
     {
       "id": "AVAMedia.iq",
       "name": "AVA Media",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/AVAMedialogo.jpg/330px-AVAMedialogo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ava.news",
       "streamUrls": [
+        "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
         "https://ava002.xyz/upload/images/1080.m3u8"
       ],
       "category": "Iraq",
@@ -435,6 +436,39 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/iq/KarbalaDocumentary.iq.png",
       "streamUrls": [
         "https://ktvlive.online/stream/hls/ch3.m3u8"
+      ],
+      "category": "Iraq",
+      "languages": []
+    },
+    {
+      "id": "ImamHusseinTV2Arabic.iq",
+      "name": "Imam Hussein TV2 Arabic",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=imamhussein2.tv",
+      "streamUrls": [
+        "https://live.imamhossaintv.com/live/ih2.m3u8",
+        "http://ar.imamhossaintv.com/live/ih2.m3u8"
+      ],
+      "category": "Iraq",
+      "languages": []
+    },
+    {
+      "id": "ImamHusseinTV3English.iq",
+      "name": "Imam Hussein TV3 English",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=imamhussein3.tv",
+      "streamUrls": [
+        "https://live.imamhossaintv.com/live/ih3.m3u8",
+        "http://en.imamhossaintv.com/live/ih3.m3u8"
+      ],
+      "category": "Iraq",
+      "languages": []
+    },
+    {
+      "id": "ImamHusseinTV4Urdu.iq",
+      "name": "Imam Hussein TV4 Urdu",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=imamhussein4.tv",
+      "streamUrls": [
+        "https://live.imamhossaintv.com/live/ih4.m3u8",
+        "http://ur.imamhossaintv.com/live/ih4.m3u8"
       ],
       "category": "Iraq",
       "languages": []
