@@ -1007,9 +1007,9 @@
       "name": "NOW",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Now_channel.svg/330px-Now_channel.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
-        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
         "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8",
-        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8"
       ],
       "category": "Turkey",
       "languages": []
@@ -1017,7 +1017,7 @@
     {
       "id": "KayiTV.tr",
       "name": "Kayi TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FairchildTVRHStudio.JPG/330px-FairchildTVRHStudio.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=kayitv.tv",
       "streamUrls": [
         "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
       ],
@@ -1248,8 +1248,18 @@
       ],
       "category": "Turkey",
       "languages": []
+    },
+    {
+      "id": "AlZahraTVTurkish.tr",
+      "name": "Al Zahra TV Turkish",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=alzahra.tv",
+      "streamUrls": [
+        "https://live.al-zahratv.com/live/playlist.m3u8"
+      ],
+      "category": "Turkey",
+      "languages": []
     }
   ],
-  "count": 123,
-  "generated_at": "2026-12-29T02:46:32.829197"
+  "count": 124,
+  "generated_at": "2026-12-29T12:00:33.257152"
 }

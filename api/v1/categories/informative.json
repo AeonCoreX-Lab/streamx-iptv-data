@@ -102,9 +102,9 @@
       "name": "BBC Earth",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/BBCEarth.uk.png",
       "streamUrls": [
-        "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
         "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8"
+        "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+        "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -945,8 +945,8 @@
       "name": "Yaslyk",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/Yaslyk.tm.png",
       "streamUrls": [
-        "https://alpha.tv.online.tm/hls/ch002.m3u8",
-        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8"
+        "https://alpha.tv.online.tm/legacyhls/ch002.m3u8",
+        "https://alpha.tv.online.tm/hls/ch002.m3u8"
       ],
       "category": "Informative",
       "genre": "Informative"
@@ -1144,7 +1144,7 @@
       "streamUrls": [
         "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
         "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
-        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8"
+        "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1155,9 +1155,9 @@
       "name": "History Hit",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/HistoryHit.uk.png",
       "streamUrls": [
-        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8",
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
-        "https://lds-timeline-vizio.amagi.tv/playlist.m3u8"
+        "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+        "https://lds-timeline-vizio.amagi.tv/playlist.m3u8",
+        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": [],
@@ -1455,7 +1455,8 @@
       "name": "National Geographic Wild",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/NationalGeographicWild.ro.png",
       "streamUrls": [
-        "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+        "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
       ],
       "country": "RO",
       "category": "Informative",
@@ -2186,8 +2187,8 @@
       "name": "wedotv Big Stories",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=wedotv.com",
       "streamUrls": [
-        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8",
-        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8"
       ],
       "category": "Informative",
       "languages": []
@@ -2378,26 +2379,6 @@
       "languages": []
     },
     {
-      "id": "NationalGeographic.se",
-      "name": "National Geographic",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/NationalGeographic.se.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
-      "id": "TV4Fakta.se",
-      "name": "TV4 Fakta",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/se/TV4Fakta.se.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8"
-      ],
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "AmericanHeroesChannel.us",
       "name": "American Heroes Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/AmericanHeroesChannel.us.png",
@@ -2448,39 +2429,6 @@
       "languages": []
     },
     {
-      "id": "NationalGeographicMiddleEast.uk",
-      "name": "National Geographic Middle East",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/NationalGeographicMiddleEast.uk.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8"
-      ],
-      "country": "UK",
-      "category": "Informative",
-      "languages": []
-    },
-    {
-      "id": "NationalGeographicWildMiddleEast.uk",
-      "name": "National Geographic Wild Middle East",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/NationalGeographicWildMiddleEast.uk.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8"
-      ],
-      "country": "UK",
-      "category": "Informative",
-      "languages": []
-    },
-    {
-      "id": "AnimalPlanetEurope.uk",
-      "name": "Animal Planet Europe",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/AnimalPlanetEurope.uk.png",
-      "streamUrls": [
-        "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8"
-      ],
-      "country": "UK",
-      "category": "Informative",
-      "languages": []
-    },
-    {
       "id": "RyongnamsanTelevision.kp",
       "name": "Ryongnamsan Television",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kp/RyongnamsanTelevision.kp.png",
@@ -2521,8 +2469,18 @@
       ],
       "category": "Informative",
       "languages": []
+    },
+    {
+      "id": "MidpenMediaCenterChannel28.us",
+      "name": "Midpen Media Center Channel 28",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/MidpenMediaCenterChannel28.us.png",
+      "streamUrls": [
+        "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8"
+      ],
+      "category": "Informative",
+      "languages": []
     }
   ],
-  "count": 240,
-  "generated_at": "2026-12-29T02:46:32.812100"
+  "count": 236,
+  "generated_at": "2026-12-29T12:00:33.367417"
 }
