@@ -9210,6 +9210,7 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
+        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
         "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
       ],
       "country": "MN",
@@ -9730,16 +9731,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=lx.com",
       "streamUrls": [
         "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "ATNBanglaUK.uk",
-      "name": "ATN Bangla UK",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/ATNBanglaUK.uk.png",
-      "streamUrls": [
-        "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -10943,7 +10934,8 @@
       "name": "Ulzii TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UlziiTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -12352,8 +12344,8 @@
       "name": "Are You The One?",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8",
         "https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8",
+        "https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8",
         "https://jmp2.uk/plu-61c1db8ed6d97900076ea15c.m3u8"
       ],
       "country": "SE",
@@ -12375,7 +12367,7 @@
     {
       "id": "GeordieShore.se",
       "name": "Geordie Shore",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Geordie_shore.png/330px-Geordie_shore.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8",
         "https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8",
@@ -12477,38 +12469,6 @@
       "streamUrls": [
         "https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8",
         "https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "GeordieShore.de",
-      "name": "Geordie Shore",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Geordie_shore.png/330px-Geordie_shore.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "streamUrls": [
-        "https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8",
-        "https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVDrag.us",
-      "name": "MTV Drag",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
-        "https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "PlutoTVAdventure.us",
-      "name": "Pluto TV Adventure",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -12845,16 +12805,6 @@
       "languages": []
     },
     {
-      "id": "PlutoTVAmoryMentiras.us",
-      "name": "Pluto TV Amor y Mentiras",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-698a45156dc3c71eb1ba6599.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "NingTV.la",
       "name": "Ning TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/la/NingTV.la.png",
@@ -12926,16 +12876,6 @@
       "languages": []
     },
     {
-      "id": "CSIMiamienespanol.us",
-      "name": "CSI: Miami en espanol",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "Canal9Link.ar",
       "name": "Canal 9 Link",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=9link.com.ar",
@@ -12951,76 +12891,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/Canal9Resistencia.ar.png",
       "streamUrls": [
         "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Cineaventura.us",
-      "name": "Cine aventura",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Cineenespanol.us",
-      "name": "Cine en espanol",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "GermanyShore.de",
-      "name": "Germany Shore",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "HotBench.us",
-      "name": "Hot Bench",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVConMiEx.us",
-      "name": "MTV Con Mi Ex",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-638693db857364000781b471.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "BigBrother.us",
-      "name": "Big Brother",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "LiveMusic.us",
-      "name": "Live Music",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -13148,16 +13018,6 @@
       "languages": []
     },
     {
-      "id": "FairgroundAICreatorTV.us",
-      "name": "Fairground AI Creator TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=fairground.tv",
-      "streamUrls": [
-        "https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "SoloTV.cl",
       "name": "Solo TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/SoloTV.cl.png",
@@ -13173,16 +13033,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/TVArad.ro.png",
       "streamUrls": [
         "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "OnePaschima.in",
-      "name": "One Paschima",
-      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
-      "streamUrls": [
-        "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -13834,31 +13684,11 @@
       "languages": []
     },
     {
-      "id": "16AnnieIncinta.de",
-      "name": "16 Anni e Incinta",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "AnadoluNetTV.tr",
       "name": "Anadolu Net TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tr/AnadoluNetTV.tr.png",
       "streamUrls": [
         "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "BIGBROTHERCLASSIC.de",
-      "name": "BIG BROTHER CLASSIC",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -13879,56 +13709,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "JudgeJudy.de",
-      "name": "Judge Judy",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVJerseyShore.us",
-      "name": "MTV Jersey Shore",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVJerseys.de",
-      "name": "MTV Jerseys",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "PlutoTVGoreSlasher.de",
-      "name": "Pluto TV Gore & Slasher",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "PlutoTVInside.de",
-      "name": "Pluto TV Inside",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -13985,16 +13765,6 @@
       "languages": []
     },
     {
-      "id": "CSINYenespanol.us",
-      "name": "CSI: NY en espanol",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "DengulesofamedAllanSindberg.se",
       "name": "Den gule sofa med Allan Sindberg",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
@@ -14020,46 +13790,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-61c18f62f5acaf0007f83135.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVEmbarazadaalos16.de",
-      "name": "MTV Embarazada a los 16",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "MTVShore.us",
-      "name": "MTV Shore",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "PlutoTVFrenchCollection.de",
-      "name": "Pluto TV French Collection",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "PlutoTVShore.de",
-      "name": "Pluto TV Shore",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -14137,7 +13867,7 @@
     {
       "id": "RobinsonEkspeditionen.se",
       "name": "Robinson Ekspeditionen",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jens_Romundstad_%28self-potrait%29.jpg/330px-Jens_Romundstad_%28self-potrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8"
       ],
@@ -15156,16 +14886,6 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/PhillyCAM.us.png",
       "streamUrls": [
         "https://livestream.telvue.com/phillycam1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Public4KTV.np",
-      "name": "Public 4K TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=publictv.com.np",
-      "streamUrls": [
-        "http://103.180.240.141:8080/hls/main1/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -16370,16 +16090,6 @@
       "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
       "streamUrls": [
         "https://mojhls.wns.live/hls/stream.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "NaranjaTV.do",
-      "name": "Naranja TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/NaranjaTV.do.png",
-      "streamUrls": [
-        "https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -18801,16 +18511,6 @@
       "languages": []
     },
     {
-      "id": "SohailTV.ca",
-      "name": "Sohail TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/SohailTV.ca.png",
-      "streamUrls": [
-        "https://iptv.sohailtv.com/sohail/playlist/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "PCTV28.us",
       "name": "PCTV 28",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/PCTV28.us.png",
@@ -18847,19 +18547,6 @@
       "streamUrls": [
         "https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8"
       ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "KantipurTV.np",
-      "name": "Kantipur TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/np/KantipurTV.np.png",
-      "streamUrls": [
-        "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8",
-        "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8",
-        "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_720/chunks.m3u8"
-      ],
-      "country": "NP",
       "category": "Entertainment",
       "languages": []
     },
@@ -19170,16 +18857,6 @@
       "languages": []
     },
     {
-      "id": "FujianStraitsTV.cn",
-      "name": "Fujian Straits TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cn/FujianStraitsTV.cn.png",
-      "streamUrls": [
-        "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "RaiItalia.it",
       "name": "Rai Italia",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/RaiItalia.it.png",
@@ -19350,8 +19027,38 @@
       ],
       "category": "Entertainment",
       "languages": []
+    },
+    {
+      "id": "ApnaPunjabTV.ca",
+      "name": "Apna Punjab TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/ApnaPunjabTV.ca.png",
+      "streamUrls": [
+        "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "NMMediaChannelHD.in",
+      "name": "NM Media Channel HD",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "https://live.skystream.in/live/newmedia2924/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "viaTelePaese.fr",
+      "name": "viaTelePaese",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/fr/viaTelePaese.fr.png",
+      "streamUrls": [
+        "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
     }
   ],
-  "count": 1873,
-  "generated_at": "2026-12-29T19:51:42.169654"
+  "count": 1844,
+  "generated_at": "2026-12-30T01:12:23.409027"
 }
