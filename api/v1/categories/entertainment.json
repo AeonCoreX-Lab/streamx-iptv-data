@@ -9208,7 +9208,6 @@
       "name": "TV9",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV9.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
         "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8"
       ],
       "country": "MN",
@@ -10932,7 +10931,6 @@
       "name": "Ulzii TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UlziiTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
         "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd"
       ],
       "country": "MN",
@@ -12344,8 +12342,8 @@
       "name": "Camp Kulinaris",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-61c1dce2fb9ae40007d0ac15.m3u8",
-        "https://jmp2.uk/plu-6400bf66dff38e00083f4ee8.m3u8"
+        "https://jmp2.uk/plu-6400bf66dff38e00083f4ee8.m3u8",
+        "https://jmp2.uk/plu-61c1dce2fb9ae40007d0ac15.m3u8"
       ],
       "country": "SE",
       "category": "Entertainment",
@@ -13329,7 +13327,8 @@
       "name": "Star TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/StarTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd"
+        "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd",
+        "https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -13607,16 +13606,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "VH1QueensofReality.us",
-      "name": "VH1 Queens of Reality",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
-      "streamUrls": [
-        "https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -15548,16 +15537,6 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=mditv.ro",
       "streamUrls": [
         "http://91.235.165.117:8001/play/a01p/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "NayaritComunica.mx",
-      "name": "Nayarit Comunica",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mx/NayaritComunica.mx.png",
-      "streamUrls": [
-        "https://live.iplanay.gob.mx/hls/nayarittv.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -17700,16 +17679,6 @@
       "languages": []
     },
     {
-      "id": "FortisTV.ng",
-      "name": "Fortis TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ng/FortisTV.ng.png",
-      "streamUrls": [
-        "https://stream.fortistv.com/hls/fortis-news/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "LosSantosTV.cr",
       "name": "Los Santos TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/LosSantosTV.cr.png",
@@ -17785,7 +17754,7 @@
       "name": "ONTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/ONTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/ONTV/DASH-FTA/ONTV.mpd"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -18615,16 +18584,6 @@
       "languages": []
     },
     {
-      "id": "CityChannelHD.in",
-      "name": "City Channel HD",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Olympic_Channel_logo.png/330px-Olympic_Channel_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "streamUrls": [
-        "https://live.skystream.in/live/citytv2924/index.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "DiscoveryChannel.ru",
       "name": "Discovery Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/DiscoveryChannel.ru.png",
@@ -18856,8 +18815,120 @@
       ],
       "category": "Entertainment",
       "languages": []
+    },
+    {
+      "id": "APlusGuate.gt",
+      "name": "A+ Guate",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gt/APlusGuate.gt.png",
+      "streamUrls": [
+        "http://45.130.161.15:8000/play/a012/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "AdultSwimLatinAmerica.us",
+      "name": "Adult Swim Latin America",
+      "logoUrl": "https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png",
+      "streamUrls": [
+        "http://45.130.161.15:8000/play/a01u/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "Canal8Sincelejo.co",
+      "name": "Canal 8 Sincelejo",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/Canal8Sincelejo.co.png",
+      "streamUrls": [
+        "http://181.78.21.38:8000/play/a0df/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "CircleCountry.us",
+      "name": "Circle Country",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=circlecountry.com",
+      "streamUrls": [
+        "https://circle-samsung.amagi.tv/playlist.m3u8",
+        "https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8",
+        "https://circle-xumo.amagi.tv/playlist.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "CorrientesTV.ar",
+      "name": "Corrientes TV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/CorrientesTV.ar.png",
+      "streamUrls": [
+        "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "GRPVERATV.it",
+      "name": "GRP VERATV",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/it/GRPVERATV.it.png",
+      "streamUrls": [
+        "https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_output_0.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "NERYTV.br",
+      "name": "NERY TV",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=neryfm.com.br",
+      "streamUrls": [
+        "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "Pearl.hk",
+      "name": "Pearl",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/hk/Pearl.hk.png",
+      "streamUrls": [
+        "http://27.41.251.17:1080/hls/568/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "TreceCostaRicaTelevision.cr",
+      "name": "Trece Costa Rica Television",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/TreceCostaRicaTelevision.cr.png",
+      "streamUrls": [
+        "http://45.130.161.15:8000/play/a00q/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "UniversalReality.us",
+      "name": "Universal Reality",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/UniversalReality.us.png",
+      "streamUrls": [
+        "http://45.130.161.15:8000/play/a03h/index.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "aurLifeHD.pk",
+      "name": "aurLife HD",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pk/aurLifeHD.pk.png",
+      "streamUrls": [
+        "https://live.msnetworks.net/aur-life/master.m3u8"
+      ],
+      "category": "Entertainment",
+      "languages": []
     }
   ],
-  "count": 1826,
-  "generated_at": "2026-12-30T11:34:33.164521"
+  "count": 1833,
+  "generated_at": "2026-12-30T19:04:29.862456"
 }
