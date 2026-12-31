@@ -625,17 +625,6 @@
       "languages": []
     },
     {
-      "id": "AltynAsyr.tm",
-      "name": "Altyn Asyr",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/AltynAsyr.tm.png",
-      "streamUrls": [
-        "https://alpha.tv.online.tm/hls/ch001.m3u8",
-        "https://alpha.tv.online.tm/legacyhls/ch001.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "AmericaTV.ar",
       "name": "America TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ar/AmericaTV.ar.png",
@@ -705,7 +694,8 @@
       "name": "Antena SUR",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/AntenaSUR.pe.png",
       "streamUrls": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -815,17 +805,6 @@
       "languages": []
     },
     {
-      "id": "ArkadagTV.tm",
-      "name": "Arkadag TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/ArkadagTV.tm.png",
-      "streamUrls": [
-        "https://alpha.tv.online.tm/hls/ch000.m3u8",
-        "https://alpha.tv.online.tm/legacyhls/ch000.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "Armenia1.am",
       "name": "Armenia 1",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/am/Armenia1.am.png",
@@ -845,17 +824,6 @@
         "https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8"
       ],
       "category": "Entertainment",
-      "languages": []
-    },
-    {
-      "id": "Asgabat.tm",
-      "name": "Asgabat",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/Asgabat.tm.png",
-      "streamUrls": [
-        "https://alpha.tv.online.tm/hls/ch006.m3u8",
-        "https://alpha.tv.online.tm/legacyhls/ch006.m3u8"
-      ],
-      "category": "Other",
       "languages": []
     },
     {
@@ -1588,8 +1556,9 @@
       "name": "Central TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/CentralTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8",
-        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8"
+        "https://cdn1.skygo.mn/live/disk1/Ekh_Oron/HLS-FTA/Ekh_Oron.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd",
+        "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -2366,7 +2335,6 @@
       "name": "DreamTV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/DreamTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8",
         "https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd"
       ],
       "category": "Entertainment",
@@ -2407,7 +2375,6 @@
       "name": "ERT Cosmos",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/gr/ERTCosmos.gr.png",
       "streamUrls": [
-        "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd",
         "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
       ],
       "category": "Entertainment",
@@ -2501,8 +2468,8 @@
       "name": "Ecuador TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/EcuadorTV.ec.png",
       "streamUrls": [
-        "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
-        "http://186.33.57.100:8000/play/a19h/index.m3u8"
+        "http://186.33.57.100:8000/play/a19h/index.m3u8",
+        "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -3976,6 +3943,7 @@
       "name": "Lana TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/lb/LanaTV.lb.png",
       "streamUrls": [
+        "https://cdn.bestream.io/ltv1/ltv1.m3u8",
         "https://cdn.streamlane.tv/hls/ltv/master.m3u8"
       ],
       "category": "Other",
@@ -4344,6 +4312,8 @@
       "name": "MNB",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/MNB.mn.png",
       "streamUrls": [
+        "https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8",
+        "https://cdn4.skygo.mn/live/disk1/MNB/DASH-FTA/MNB.mpd",
         "https://live.mnb.mn/hls/mnb.stream.m3u8"
       ],
       "category": "Other",
@@ -5133,8 +5103,8 @@
       "name": "ORBIT TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/ORBITTV.do.png",
       "streamUrls": [
-        "https://edge.essastream.com/orbittv/index.m3u8",
-        "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8"
+        "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
+        "https://edge.essastream.com/orbittv/index.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -5699,8 +5669,8 @@
       "name": "Qatar Television",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/QatarTelevision.qa.png",
       "streamUrls": [
-        "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
-        "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+        "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+        "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -5710,9 +5680,9 @@
       "name": "Qatar Television 2",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/qa/QatarTelevision2.qa.png",
       "streamUrls": [
-        "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
         "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
-        "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8"
+        "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8",
+        "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -5722,9 +5692,9 @@
       "name": "Qazaqstan",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kz/Qazaqstan.kz.png",
       "streamUrls": [
-        "https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8",
         "http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0",
-        "https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv"
+        "https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8",
+        "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8"
       ],
       "category": "Other",
       "languages": []
@@ -6917,9 +6887,7 @@
       "name": "TV8",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/TV8.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8",
-        "https://cdn4.skygo.mn/live/disk1/TV8HD/DASH-FTA/TV8HD.mpd",
-        "https://cdn1.skygo.mn/live/disk1/TV8HD/HLS-FTA/TV8HD.m3u8"
+        "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -7543,7 +7511,7 @@
       "streamUrls": [
         "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8",
         "https://amg00654-itv-amg00654c14-samsung-gb-2308.playouts.now.amagi.tv/playlist.m3u8",
-        "https://jmp2.uk/plu-66e06576abec540008cc17a9.m3u8"
+        "https://jmp2.uk/plu-6915ddcb0d121b44ad1b6bf2.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -7612,17 +7580,6 @@
       "languages": []
     },
     {
-      "id": "Turkmenistan.tm",
-      "name": "Turkmenistan",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tm/Turkmenistan.tm.png",
-      "streamUrls": [
-        "https://alpha.tv.online.tm/legacyhls/ch007.m3u8",
-        "https://alpha.tv.online.tm/hls/ch007.m3u8"
-      ],
-      "category": "Other",
-      "languages": []
-    },
-    {
       "id": "TvoeTV.ru",
       "name": "Tvoe TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ru/TvoeTV.ru.png",
@@ -7649,7 +7606,6 @@
       "name": "UBS",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/UBS.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/UBSHD/DASH-FTA/UBSHD.mpd",
         "https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8"
       ],
       "category": "Other",
@@ -8006,9 +7962,9 @@
       "name": "Zee One",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/ZeeOne.uk.png",
       "streamUrls": [
-        "https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8",
+        "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8",
         "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
-        "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8"
+        "https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -8156,7 +8112,8 @@
       "name": "TN8",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ni/TN8.ni.png",
       "streamUrls": [
-        "https://streamingcws30.com/tn8/videotn8/playlist.m3u8"
+        "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
+        "http://190.61.101.11:7050/play/a07j/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -8782,7 +8739,7 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/NTV.mn.png",
       "streamUrls": [
         "https://xykt-fix.github.io/channel/ottliv-036/index.m3u8",
-        "https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd"
+        "https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -9020,8 +8977,8 @@
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
         "https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8",
-        "https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8",
-        "https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8"
+        "https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8",
+        "https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -9063,7 +9020,7 @@
       "streamUrls": [
         "https://rtp.noxun.net/hls/stream.m3u8",
         "https://rtp.noxun.net/hls720/stream3.m3u8",
-        "http://186.33.57.100:8000/play/a2sn/index.m3u8"
+        "https://rtp.noxun.net/hls480/stream2.m3u8"
       ],
       "country": "BO",
       "category": "Entertainment",
@@ -9236,7 +9193,7 @@
     {
       "id": "RadioCentro.bo",
       "name": "Radio Centro",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=grupocentro.com.bo",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/KECY_Fox_9_2020.webp/330px-KECY_Fox_9_2020.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8"
       ],
@@ -9384,8 +9341,8 @@
       "name": "Bio Bio TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cl/BioBioTV.cl.png",
       "streamUrls": [
-        "https://jireh-7-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
-        "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8"
+        "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+        "https://jireh-7-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8"
       ],
       "category": "News",
       "languages": []
@@ -9435,8 +9392,8 @@
       "name": "Nativa",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/Nativa.pe.png",
       "streamUrls": [
-        "http://187.102.210.46/NATIVATV/index.m3u8",
         "http://190.93.224.42/NATIVA-TV/index.m3u8",
+        "http://187.102.210.46/NATIVATV/index.m3u8",
         "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8"
       ],
       "country": "PE",
@@ -9490,9 +9447,9 @@
       "name": "Ayaz TV",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ayaztv.com",
       "streamUrls": [
-        "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8",
         "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
-        "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8"
+        "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8",
+        "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -9654,7 +9611,7 @@
     {
       "id": "VipaTV.th",
       "name": "Vipa TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Pond_Ponlawit_2025-05-09.jpg/330px-Pond_Ponlawit_2025-05-09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vipa.me",
       "streamUrls": [
         "https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8"
       ],
@@ -9919,6 +9876,7 @@
       "name": "Canal 4 RD",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Canal4RD.do.png",
       "streamUrls": [
+        "http://45.130.161.15:8000/play/a03z/index.m3u8",
         "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8"
       ],
       "country": "DO",
@@ -10022,8 +9980,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/kp/KoreanCentralTelevision.kp.png",
       "streamUrls": [
         "https://live.koryocdn.org/kctv/index.m3u8",
-        "https://stream.intchoson.com/kctv/main_stream.m3u8",
-        "https://stream.intchoson.com/kctv/index.m3u8"
+        "https://stream.intchoson.com/kctv/index.m3u8",
+        "https://stream.intchoson.com/kctv/main_stream.m3u8"
       ],
       "country": "KP",
       "category": "Entertainment",
@@ -10702,7 +10660,7 @@
     {
       "id": "CoyhaiqueTV.cl",
       "name": "Coyhaique TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=coyhaique-tv.cl",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/330px-Canal_13_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://v2.tustreaming.cl/coyhaiquetv/index.m3u8"
       ],
@@ -11159,7 +11117,7 @@
       "name": "Edutainment TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/EdutainmentTV.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd"
+        "https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -11222,8 +11180,8 @@
       "name": "Ajyal TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ps/AjyalTV.ps.png",
       "streamUrls": [
-        "http://htvmada.mada.ps:8888/ajyal/index.m3u8",
-        "http://htvajyal.mada.ps:8888/ajyal/index.m3u8"
+        "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+        "http://htvmada.mada.ps:8888/ajyal/index.m3u8"
       ],
       "country": "PS",
       "category": "Entertainment",
@@ -12202,9 +12160,9 @@
       "name": "Televen",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/Televen.ve.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a2pz/index.m3u8",
         "http://200.59.191.177:8000/play/a00k/index.m3u8",
-        "http://38.134.250.110:8000/play/a02i/index.m3u8"
+        "http://186.33.57.100:8000/play/a2pz/index.m3u8",
+        "http://181.78.8.199:8000/play/a09j/index.m3u8"
       ],
       "country": "VE",
       "category": "Entertainment",
@@ -12236,8 +12194,8 @@
       "name": "¡OPA!",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/OPA.cr.png",
       "streamUrls": [
-        "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
-        "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8"
+        "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8",
+        "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8"
       ],
       "country": "CR",
       "category": "Entertainment",
@@ -12292,7 +12250,7 @@
       "streamUrls": [
         "https://edge.enhdtv.com/global/index.m3u8",
         "http://190.181.61.93:8000/play/1910/index.m3u8",
-        "http://190.181.61.93:8000/play/1913/index.m3u8"
+        "http://190.181.61.93:8000/play/1909/index.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -12302,9 +12260,9 @@
       "name": "Best of MTV",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
+        "https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8",
         "https://jmp2.uk/plu-632afc466699570007ed1106.m3u8",
-        "https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8",
-        "https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8"
+        "https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8"
       ],
       "country": "SE",
       "category": "Entertainment",
@@ -12315,9 +12273,9 @@
       "name": "The Millers",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
+        "https://jmp2.uk/plu-69afef233bd16a4ed07108e9.m3u8",
         "https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8",
-        "https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8",
-        "https://jmp2.uk/plu-69afef233bd16a4ed07108e9.m3u8"
+        "https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8"
       ],
       "country": "SE",
       "category": "Entertainment",
@@ -12374,8 +12332,8 @@
       "name": "Auction Hunters",
       "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=pluto.tv",
       "streamUrls": [
-        "https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8",
-        "https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8"
+        "https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8",
+        "https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -12641,7 +12599,8 @@
       "name": "AsianBox",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/AsianBox.mn.png",
       "streamUrls": [
-        "https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd"
+        "https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd",
+        "https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8"
       ],
       "country": "MN",
       "category": "Entertainment",
@@ -12956,7 +12915,7 @@
     {
       "id": "ONVieDramas.vn",
       "name": "ON Vie Dramas",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/ON_Vie_DRAMAS.png/330px-ON_Vie_DRAMAS.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vtvcab.vn",
       "streamUrls": [
         "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd"
       ],
@@ -13643,16 +13602,6 @@
       "languages": []
     },
     {
-      "id": "JARABACOATV.do",
-      "name": "JARABACOA TV",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/JARABACOATV.do.png",
-      "streamUrls": [
-        "https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8"
-      ],
-      "category": "Entertainment",
-      "languages": []
-    },
-    {
       "id": "DiscoveryChannel.bg",
       "name": "Discovery Channel",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bg/DiscoveryChannel.bg.png",
@@ -13732,7 +13681,6 @@
       "name": "IVC",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/IVC.ve.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a25t/index.m3u8",
         "http://200.59.191.177:8000/play/a00j/index.m3u8"
       ],
       "category": "Entertainment",
@@ -13773,7 +13721,6 @@
       "name": "TVes",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/TVes.ve.png",
       "streamUrls": [
-        "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8",
         "http://45.226.205.96:48000/play/a0dn/index.m3u8"
       ],
       "country": "VE",
@@ -13947,8 +13894,8 @@
       "name": "Globovision",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ve/Globovision.ve.png",
       "streamUrls": [
-        "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
         "http://200.59.191.177:8000/play/a0lh/index.m3u8",
+        "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
         "http://181.78.8.199:8000/play/a09k/index.m3u8"
       ],
       "category": "Entertainment",
@@ -14807,7 +14754,6 @@
       "name": "Siglo XXI TV",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/SigloXXITV.bo.png",
       "streamUrls": [
-        "https://edge.enhdtv.com/sigloxxi/index.m3u8",
         "http://190.181.61.93:8000/play/a00b/index.m3u8"
       ],
       "category": "Entertainment",
@@ -15172,7 +15118,7 @@
     {
       "id": "RetrovisionTV.do",
       "name": "Retro vision TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=retrovisionmia.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Legend_station_logo_2023.svg/330px-Legend_station_logo_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8"
       ],
@@ -15182,7 +15128,7 @@
     {
       "id": "TainoLiveTV.do",
       "name": "Taino Live TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/ICRT.svg/330px-ICRT.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
       "streamUrls": [
         "https://tainolivetv.com/hls/taino2026.m3u8"
       ],
@@ -15915,7 +15861,7 @@
     {
       "id": "AsContenidos.bo",
       "name": "As Contenidos",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/UNIFE.jpg/330px-UNIFE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ascontenidos.com.bo",
       "streamUrls": [
         "https://master.tucableip.com/ascontenido/index.m3u8"
       ],
@@ -15945,7 +15891,7 @@
     {
       "id": "GorjTV.ro",
       "name": "Gorj TV",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/TVR_logo_2022.svg/330px-TVR_logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=gorjtv.ro",
       "streamUrls": [
         "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
       ],
@@ -16136,7 +16082,7 @@
     {
       "id": "GMDTV.gn",
       "name": "GMD TV",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=gmdtv.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Deutsche_Welle.jpg/330px-Deutsche_Welle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://srv1964792.hstgr.cloud/tv/index.m3u8"
       ],
@@ -16146,7 +16092,7 @@
     {
       "id": "RadioRomaniaTarguMures.ro",
       "name": "Radio Romania Targu Mures",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=radiomures.ro",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sighi%C5%9Foara_178.jpg/330px-Sighi%C5%9Foara_178.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8"
       ],
@@ -16441,7 +16387,7 @@
     {
       "id": "KTV.rs",
       "name": "KTV",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=ktv.rs",
       "streamUrls": [
         "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8"
       ],
@@ -16493,8 +16439,8 @@
       "name": "Teleunion",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/do/Teleunion.do.png",
       "streamUrls": [
-        "http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8",
-        "http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8"
+        "http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8",
+        "http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8"
       ],
       "country": "DO",
       "category": "Entertainment",
@@ -16505,8 +16451,8 @@
       "name": "TC Television",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ec/TCTelevision.ec.png",
       "streamUrls": [
-        "http://186.33.57.100:8000/play/a2bn/index.m3u8",
         "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+        "http://186.33.57.100:8000/play/a2bn/index.m3u8",
         "http://177.234.218.66:8084/play/a089/index.m3u8"
       ],
       "country": "EC",
@@ -16530,6 +16476,7 @@
       "name": "Canal 10",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/sv/Canal10.sv.png",
       "streamUrls": [
+        "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
         "http://186.33.57.100:8000/play/a1xa/index.m3u8"
       ],
       "country": "SV",
@@ -16560,7 +16507,7 @@
     {
       "id": "TVN.do",
       "name": "TVN",
-      "logoUrl": "https://www.google.com/s2/favicons?sz=128&domain=vivalivetv.com",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/TVN_logo_2024.svg/330px-TVN_logo_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "streamUrls": [
         "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8"
       ],
@@ -17950,8 +17897,8 @@
       "name": "El Watania 2",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/tn/ElWatania2.tn.png",
       "streamUrls": [
-        "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
-        "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR"
+        "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+        "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8"
       ],
       "category": "Entertainment",
       "languages": []
@@ -18627,7 +18574,7 @@
       "name": "4seven",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/4seven.uk.png",
       "streamUrls": [
-        "http://94.130.33.171:8089/29/index.m3u8"
+        "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd"
       ],
       "category": "Entertainment",
       "languages": []
@@ -18924,6 +18871,17 @@
       "streamUrls": [
         "https://live.msnetworks.net/aur-life/master.m3u8"
       ],
+      "category": "Entertainment",
+      "languages": []
+    },
+    {
+      "id": "Canal13.gt",
+      "name": "Canal 13",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/330px-Canal_13_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "streamUrls": [
+        "http://190.61.101.11:7050/play/a07f/index.m3u8"
+      ],
+      "country": "GT",
       "category": "Entertainment",
       "languages": []
     }
