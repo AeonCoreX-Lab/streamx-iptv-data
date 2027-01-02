@@ -625,6 +625,8 @@ https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 tvg-id="RadiolaTV.co" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/co/RadiolaTV.co.png" group-title="Music",Radiola TV
 http://158.172.217.18:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-id="LosAngelesTVRadio.py" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/LosAngelesTVRadio.py.png" group-title="Music [HD]",Los Angeles TV Radio [HD]
+https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="Mas23TV.pa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pa/Mas23TV.pa.png" group-title="Music",Mas23 TV
 https://movil.ejeserver.com/live/mas23tv.m3u8
 #EXTINF:-1 tvg-id="HighVisionTV.us" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/HighVisionTV.us.png" group-title="Music [SD]",High Vision TV [SD]
@@ -635,8 +637,6 @@ http://45.171.64.30:6060/play/a012/index.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TarimaTV.do" tvg-logo="https://raw.githubusercontent.com/iptv-org/api/master/data/categories/no-logo.png" group-title="Music",Tarima TV
 http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8
-#EXTINF:-1 tvg-id="MTVFlowLatino.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/330px-MTV_2021_%28brand_version%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Music",MTV Flow Latino
-https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
 #EXTINF:-1 tvg-id="VMLatino.cr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/VMLatino.cr.png" group-title="Music [HD]",VM Latino [HD]
 http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="TropicalMoonUrbanTV.pa" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pa/TropicalMoonUrbanTV.pa.png" group-title="Music",Tropical Moon Urban TV
@@ -869,6 +869,8 @@ http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 https://tv.theindiebeat.fm/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=botflix.tv" group-title="Music [SD]",Pleasant Programming – The Robot Meditation Channel [SD]
 https://hls.botflix.tv/pleasant-programming/index.m3u8
+#EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Music",Balcan Music TV
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8
 #EXTINF:-1 tvg-id="RadyoGunes.tr" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=radyogunes.com" group-title="Music",Radyo Gunes
 https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-id="RadioTicinoChannel.ch" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=radioticino.com" group-title="Music [FHD]",Radio Ticino Channel [FHD]
@@ -899,17 +901,13 @@ http://91.235.165.117:8001/play/a091/index.m3u8
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="RadioRumbaTV.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/RadioRumbaTV.pe.png" group-title="Music [HD]",Radio Rumba TV [HD]
 https://tv.sistemasandinos.org/rumbatv/video.m3u8
-#EXTINF:-1 tvg-id="LosAngelesTVRadio.py" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/py/LosAngelesTVRadio.py.png" group-title="Music [HD]",Los Angeles TV Radio [HD]
-https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cr/VideoTourChannel.cr.png" group-title="Music [HD]",Video Tour Channel [HD]
 http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 #EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/pe/MetropolitanadelCuzco.pe.png" group-title="Music [HD]",Metropolitana del Cuzco [HD]
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTeleHit.ht" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ht/RadioTeleHit.ht.png" group-title="Music [SD]",Radio Tele Hit [SD]
 https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
-#EXTINF:-1 tvg-id="MusicBox.vn" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=intheboxtv.eu" group-title="Music",Music Box
-http://antm.dynu.net:14285/rtp/232.84.3.144:9588
-#EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DTX_Logo.png/330px-DTX_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="Music",Balcan Music TV
-https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8
 #EXTINF:-1 tvg-id="MarosvasarhelyiRadioRomania.ro" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=marosvasarhelyiradio.ro" group-title="Music [HD]",Marosvasarhelyi Radio Romania [HD]
 https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVFlowLatino.us" tvg-logo="https://www.google.com/s2/favicons?sz=128&domain=pluto.tv" group-title="Music",MTV Flow Latino
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
