@@ -481,7 +481,7 @@ We reserve the right to update this legal disclaimer at any time. Changes will b
 | **Bug Reports** | Open a GitHub Issue |
 | **DMCA / Legal** | contact@aeoncorex.eu.cc |
 | **Business / Licensing** | contact@aeoncorex.eu.cc |
-| **Security Issues** | contact@aeoncorex.eu.cc |
+| **Security Issues** | security@aeoncorex.eu.cc |
 
 **Response Time:** 24-48 hours for standard inquiries; 24 hours for legal/security issues.
 
