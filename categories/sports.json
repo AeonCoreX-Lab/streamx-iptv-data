@@ -46,9 +46,9 @@
       "name": "Belarus-5",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/by/Belarus5.by.png",
       "streamUrls": [
+        "https://streaming.thestream.cyou/live/7001.m3u8",
         "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
-        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
-        "https://streaming.thestream.cyou/live/7001.m3u8"
+        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -261,8 +261,7 @@
       "name": "MNB Sport",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/mn/MNBSport.mn.png",
       "streamUrls": [
-        "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
-        "https://cdn4.skygo.mn/live/disk1/MNBSport/HLSv3-FTA/MNBSport.m3u8"
+        "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
       ],
       "category": "Sports",
       "genre": "Sports"
@@ -934,9 +933,9 @@
       "name": "Strongman Champions League",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/StrongmanChampionsLeague.uk.png",
       "streamUrls": [
-        "https://rightsboosterltd-scl-1-fi.samsung.wurl.tv/playlist.m3u8",
-        "https://cb4748b76e2c4b11bb5790666256964b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_StrongmanChampionsLeague/playlist.m3u8",
-        "https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8"
+        "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8",
+        "https://rightsboosterltd-scl-1-nl.samsung.wurl.tv/playlist.m3u8",
+        "https://rightsboosterltd-scl-1-no.samsung.wurl.tv/playlist.m3u8"
       ],
       "category": "Sports",
       "languages": []
@@ -1084,8 +1083,8 @@
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bo/TigoSports.bo.png",
       "streamUrls": [
         "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
-        "http://186.33.57.100:8000/play/a1vl/index.m3u8",
-        "http://186.33.57.100:8000/play/a1az/index.m3u8"
+        "http://186.33.57.100:8000/play/a1az/index.m3u8",
+        "http://186.33.57.100:8000/play/a1vl/index.m3u8"
       ],
       "country": "BO",
       "category": "Sports",
@@ -1243,9 +1242,9 @@
       "name": "FIFA+",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/FIFAPlus.uk.png",
       "streamUrls": [
-        "https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8",
+        "https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8",
         "https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8",
-        "https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8"
+        "https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8"
       ],
       "country": "UK",
       "category": "Sports",
@@ -1350,8 +1349,8 @@
       "name": "Sport2",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/cz/Sport2.cz.png",
       "streamUrls": [
-        "http://88.212.15.50/live/test_sport_2/playlist.m3u8",
-        "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8"
+        "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
+        "http://88.212.15.50/live/test_sport_2/playlist.m3u8"
       ],
       "country": "CZ",
       "category": "Sports",
@@ -2275,17 +2274,6 @@
       "languages": []
     },
     {
-      "id": "DigiSport1.ro",
-      "name": "Digi Sport 1",
-      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport1.ro.png",
-      "streamUrls": [
-        "https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp"
-      ],
-      "country": "RO",
-      "category": "Sports",
-      "languages": []
-    },
-    {
       "id": "DigiSport2.ro",
       "name": "Digi Sport 2",
       "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ro/DigiSport2.ro.png",
@@ -2409,6 +2397,17 @@
       "streamUrls": [
         "http://15.204.22.117/stream/1531/index.m3u8"
       ],
+      "category": "Sports",
+      "languages": []
+    },
+    {
+      "id": "SkySportsFootball.uk",
+      "name": "Sky Sports Football",
+      "logoUrl": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/uk/SkySportsFootball.uk.png",
+      "streamUrls": [
+        "http://15.204.22.117/stream/837/index.m3u8"
+      ],
+      "country": "UK",
       "category": "Sports",
       "languages": []
     }
