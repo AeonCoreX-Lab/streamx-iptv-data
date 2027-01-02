@@ -407,7 +407,7 @@ We respect intellectual property rights and comply with the **Digital Millennium
 | Method | Details |
 |--------|---------|
 | **GitHub Issue** | Open a new issue with title `[DMCA] Content Removal Request` |
-| **Email** | aeoncorexbd@gmail.com |
+| **Email** | contact@aeoncorex.eu.cc |
 | **Required Info** | Full legal name, contact info, specific URLs, statement of good faith |
 
 **Step 3: Verification & Action**
@@ -479,9 +479,9 @@ We reserve the right to update this legal disclaimer at any time. Changes will b
 |---------|---------|
 | **General Questions** | Open a GitHub Discussion |
 | **Bug Reports** | Open a GitHub Issue |
-| **DMCA / Legal** | aeoncorexbd@gmail.com |
-| **Business / Licensing** | aeoncorexbd@gmail.com |
-| **Security Issues** | aeoncorexbd@gmail.com |
+| **DMCA / Legal** | contact@aeoncorex.eu.cc |
+| **Business / Licensing** | contact@aeoncorex.eu.cc |
+| **Security Issues** | contact@aeoncorex.eu.cc |
 
 **Response Time:** 24-48 hours for standard inquiries; 24 hours for legal/security issues.
 
